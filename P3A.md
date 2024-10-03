@@ -1416,6 +1416,12 @@ _`Brave.Core.PagesLoaded.OtherSearchDefault`_ **[D]** **[A]**
 5. 501-1000
 6. Greater than 1000 pages
 
+### Q178. If you enabled Sync this week, did you create a new chain or join an existing chain?
+`Brave.Sync.JoinType` **[D]** **[A]** **[iOS]**
+
+1. Created new chain
+2. Joined existing chain
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
