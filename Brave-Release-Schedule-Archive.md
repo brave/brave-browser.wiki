@@ -274,3 +274,12 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.58.x  | 117               | June 20, 2023       |                                           |
 | 1.59.x  | 118               | August 8, 2023      |                                           |
 | 1.60.x  | 119               | September 5, 2023   |                                           |
+| 1.61.x  | 120               | October 4, 2023     |                                           |
+| 1.62.x  | 121               | October 25, 2023    |                                           |
+| 1.63.x  | 122               | November 29, 2023   |                                           |
+| 1.64.x  | 123               | January 17, 2024    |                                           |
+| 1.65.x  | 124               | February 14, 2024   |                                           |
+| 1.66.x  | 125               | March 13, 2024      |                                           |
+| 1.67.x  | 126               | April 10, 2024      |                                           |
+| 1.68.x  | 127               | May 8, 2024         |                                           |
+| 1.69.x  | 128               | June 5, 2024        |                                           |
