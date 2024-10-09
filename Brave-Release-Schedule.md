@@ -79,10 +79,6 @@ The following is our automated schedule for creating and uploading builds to our
 |:---------------:|:-------------------------:|---------------------------------------------
 | 1.70.x - 1.71.x | 28 days                   |                                            |
 | 1.71.x - 1.72.x | 28 days                   |                                            |
-| Version         | # of days between releases| Comments                                   |
-|:---------------:|:-------------------------:|---------------------------------------------
-| 1.70.x - 1.71.x | 28 days                   |                                            |
-| 1.71.x - 1.72.x | 28 days                   |                                            |
 | 1.72.x - 1.73.x | 56 days                   |                                            |
 | 1.73.x - 1.74.x | 28 days                   |                                            |
 | 1.74.x - 1.75.x | 28 days                   |                                            |
