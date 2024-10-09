@@ -100,6 +100,20 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.56.x  |    115   | N/A                 | August 3, 2023      | Maintenance Release. Originally scheduled for `August 2, 2023`. Moved to see if a new minor `C115` is pushed|
 | 1.57.x  |    116   | August 8, 2023      | August 15, 2023     |                                            |
 | 1.57.x  |    116   | N/A                 | August 30, 2023     | Maintenance Release                        |
+| 1.58.x  |    117   | September 6, 2023   | September 14, 2023  | Release delayed. Originally scheduled to release on `September 12, 2023`. |             
+| 1.58.x  |    117   | N/A                 | September 27, 2023  | Maintenance Release                        |
+| 1.59.x  |    118   | October 4, 2023     | October 11, 2023    | Release delayed due to US/CA Holiday on `October 9, 2023`. Originally scheduled to release on `October 10, 2023`. |
+| 1.60.x  |    119   | October 25, 2023    | November 2, 2023    | Release delayed. Originally scheduled to release on `October 31, 2023`. |
+| 1.60.x  |    119   | N/A                 | November 15, 2023   | Maintenance Release                        |
+| 1.61.x  |    120   | November 29, 2023   | December 6, 2023    | Release delayed. Originally scheduled to release on `December 5, 2023`. |
+| 1.62.x  |    121   | January 17, 2024    | January 25, 2024    | Release delayed. Originally scheduled to release on `January 23, 2024`. |                                  
+| 1.63.x  |    122   | February 14, 2024   | February 22, 2024   | Release delayed. Originally scheduled to release on `February 20, 2024`. |
+| 1.64.x  |    123   | March 13, 2024      | March 20, 2024      | Release delayed. Originally scheduled to release on `March 19, 2024`. |
+| 1.65.x  |    124   | April 10, 2024      | April 17, 2024      | Release delayed. Originally scheduled to release on `April 16, 2024`. |
+| 1.66.x  |    125   | May 8, 2024         | May 16, 2024        | Release delayed. Originally scheduled to release on `May 14, 2024`. |
+| 1.67.x  |    126   | June 5, 2024        | June 13, 2024       | Release delayed. Originally scheduled to release on `June 11, 2024`. |
+| 1.68.x  |    127   | July 17, 2024       | July 24, 2024       |                                            |
+| 1.69.x  |    128   | August 14, 2024     | August 22, 2024     | Release delayed. Originally scheduled to release on `August 20, 2024`. |
 
 ### Number of days between each release on Release channel
 
