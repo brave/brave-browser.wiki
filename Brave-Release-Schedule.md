@@ -51,20 +51,20 @@ The following is our automated schedule for creating and uploading builds to our
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
 | 1.70.x  |    129   | September 11, 2024  | September 19, 2024  | Release delayed. Originally scheduled to release on `September 17, 2024`. |
-| 1.71.x  |    130   | October 9, 2024     | October 17, 2024    | Release delayed. Originally scheduled to release on `September 15, 2024`. |
-| 1.72.x  |    131   | November 6, 2024    | November 12, 2024   |                                            |
-| 1.73.x  |    132   | December 11, 2024    | January 7, 2025    |                                            |
-| 1.74.x  |    133   | January 29, 2025     | February 4, 2025   |                                            |
-| 1.75.x  |    134   | February 26, 2025    | March 4, 2025      |                                            |
-| 1.76.x  |    135   | March 26, 2025       | April 1, 2025      |                                            |
-| 1.77.x  |    136   | April 23, 2025       | April 29, 2025     |                                            |
-| 1.78.x  |    137   | May 21, 2025         | May 27, 2025       |                                            |
-| 1.79.x  |    138   | June 18, 2025        | June 24, 2025      |                                            |
-| 1.80.x  |    139   | July 30, 2025        | August 5, 2025     |                                            |
-| 1.81.x  |    140   | August 27, 2025      | September 2, 2025  |                                            |
-| 1.82.x  |    141   | September 24, 2025   | September 30, 2025 |                                            |
-| 1.83.x  |    142   | October 22, 2025     | October 28, 2025   |                                            |
-| 1.84.x  |    143   | November 19, 2025    | December 2, 2025   |                                            |
+| 1.71.x  |    130   | October 9, 2024     | October 17, 2024    | Release delayed. Originally scheduled to release on `October 15, 2024`. |
+| 1.72.x  |    131   | November 6, 2024    | November 12, 2024   |                                           |
+| 1.73.x  |    132   | December 11, 2024   | January 7, 2025    |                                            |
+| 1.74.x  |    133   | January 29, 2025    | February 4, 2025   |                                            |
+| 1.75.x  |    134   | February 26, 2025   | March 4, 2025      |                                            |
+| 1.76.x  |    135   | March 26, 2025      | April 1, 2025      |                                            |
+| 1.77.x  |    136   | April 23, 2025      | April 29, 2025     |                                            |
+| 1.78.x  |    137   | May 21, 2025        | May 27, 2025       |                                            |
+| 1.79.x  |    138   | June 18, 2025       | June 24, 2025      |                                            |
+| 1.80.x  |    139   | July 30, 2025       | August 5, 2025     |                                            |
+| 1.81.x  |    140   | August 27, 2025     | September 2, 2025  |                                            |
+| 1.82.x  |    141   | September 24, 2025  | September 30, 2025 |                                            |
+| 1.83.x  |    142   | October 22, 2025    | October 28, 2025   |                                            |
+| 1.84.x  |    143   | November 19, 2025   | December 2, 2025   |                                            |
 
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
 
