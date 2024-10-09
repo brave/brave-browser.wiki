@@ -50,9 +50,9 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
-| 1.70.x  |    129   | September 11, 2024  | September 19, 2024  | Release delayed. Originally scheduled to release on `September 17, 2024`. |
-| 1.71.x  |    130   | October 9, 2024     | October 17, 2024    | Release delayed. Originally scheduled to release on `October 15, 2024`. |
-| 1.72.x  |    131   | November 6, 2024    | November 12, 2024   |                                           |
+| 1.70.x  |    129   | September 11, 2024  | September 19, 2024 | Release delayed. Originally scheduled to release on `September 17, 2024`. |
+| 1.71.x  |    130   | October 9, 2024     | October 17, 2024   | Release delayed. Originally scheduled to release on `October 15, 2024`. |
+| 1.72.x  |    131   | November 6, 2024    | November 12, 2024  |                                            |
 | 1.73.x  |    132   | December 11, 2024   | January 7, 2025    |                                            |
 | 1.74.x  |    133   | January 29, 2025    | February 4, 2025   |                                            |
 | 1.75.x  |    134   | February 26, 2025   | March 4, 2025      |                                            |
