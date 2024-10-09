@@ -97,20 +97,22 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Target Chromium   | Migration Date      | Comments                                  |
 |:-------:|:-----------------:|---------------------|-------------------------------------------|
-| 1.60.x  | 119               | October 4, 2023     |                                           |
-| 1.61.x  | 120               | October 25, 2023    |                                           |
-| 1.62.x  | 121               | November 29, 2023   |                                           |
-| 1.63.x  | 122               | January 17, 2024    |                                           |
-| 1.64.x  | 123               | February 14, 2024   |                                           |
-| 1.65.x  | 124               | March 13, 2024      |                                           |
-| 1.66.x  | 125               | April 10, 2024      |                                           |
-| 1.67.x  | 126               | May 8, 2024         |                                           |
-| 1.68.x  | 127               | June 5, 2024        |                                           |
-| 1.69.x  | 128               | July 17, 2024       |                                           |
 | 1.70.x  | 129               | August 14, 2024     |                                           |
 | 1.71.x  | 130               | September 11, 2024  |                                           |
 | 1.72.x  | 131               | October 9, 2024     |                                           |
 | 1.73.x  | 132               | November 6, 2024    |                                           |
+| 1.74.x  | 133               | December 11, 2024   |                                           |
+| 1.75.x  | 134               | January 29, 2025    |                                           |
+| 1.76.x  | 135               | February 26, 2025   |                                           |
+| 1.77.x  | 136               | March 26, 2025      |                                           |
+| 1.78.x  | 137               | April 23, 2025      |                                           |
+| 1.79.x  | 138               | May 21, 2025        |                                           |
+| 1.80.x  | 139               | June 18, 2025       |                                           |
+| 1.81.x  | 140               | July 30, 2025       |                                           |
+| 1.82.x  | 141               | August 27, 2025     |                                           |
+| 1.83.x  | 142               | September 24, 2025  |                                           |
+| 1.84.x  | 143               | October 22, 2025    |                                           |
+| 1.85.x  | 144               | November 19, 2025   |                                           |
 
 - CI does builds for Beta channel happen twice a week.
 - Updates are released as there are builds as long as tests pass.
