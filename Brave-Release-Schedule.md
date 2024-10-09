@@ -65,7 +65,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.68.x  |    127   | July 17, 2024       | July 24, 2024       |                                            |
 | 1.69.x  |    128   | August 14, 2024     | August 22, 2024     | Release delayed. Originally scheduled to release on `August 20, 2024`. |
 | 1.70.x  |    129   | September 11, 2024  | September 19, 2024  | Release delayed. Originally scheduled to release on `September 17, 2024`. |
-| 1.71.x  |    130   | October 9, 2024     | October 15, 2024    |                                            |
+| 1.71.x  |    130   | October 9, 2024     | October 17, 2024    | Release delayed. Originally scheduled to release on `September 15, 2024`. |
 | 1.72.x  |    131   | November 6, 2024    | November 12, 2024   |                                            |
 
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
