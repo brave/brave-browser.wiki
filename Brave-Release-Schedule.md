@@ -123,20 +123,23 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Target Chromium   | Migration Date      | Comments                                  |
 |:-------:|:-----------------:|---------------------|-------------------------------------------|
-| 1.61.x  | 120               | October 4, 2023     |                                           |
-| 1.62.x  | 121               | October 25, 2023    |                                           |
-| 1.63.x  | 122               | November 29, 2023   |                                           |
-| 1.64.x  | 123               | January 17, 2024    |                                           |
-| 1.65.x  | 124               | February 14, 2024   |                                           |
-| 1.66.x  | 125               | March 13, 2024      |                                           |
-| 1.67.x  | 126               | April 10, 2024      |                                           |
-| 1.68.x  | 127               | May 8, 2024         |                                           |
-| 1.69.x  | 128               | June 5, 2024        |                                           |
 | 1.70.x  | 129               | July 17, 2024       |                                           |
 | 1.71.x  | 130               | August 14, 2024     |                                           |
 | 1.72.x  | 131               | September 11, 2024  |                                           |
 | 1.73.x  | 132               | October 9, 2024     |                                           |
 | 1.74.x  | 133               | November 6, 2024    |                                           |
+| 1.75.x  | 134               | December 11, 2024   |                                           |
+| 1.76.x  | 135               | January 29, 2025    |                                           |
+| 1.77.x  | 136               | February 26, 2025   |                                           |
+| 1.78.x  | 137               | March 26, 2025      |                                           |
+| 1.79.x  | 138               | April 23, 2025      |                                           |
+| 1.80.x  | 139               | May 21, 2025        |                                           |
+| 1.81.x  | 140               | June 18, 2025       |                                           |
+| 1.82.x  | 141               | July 30, 2025       |                                           |
+| 1.83.x  | 142               | August 27, 2025     |                                           |
+| 1.84.x  | 143               | September 24, 2025  |                                           |
+| 1.85.x  | 144               | October 22, 2025    |                                           |
+| 1.86.x  | 145               | November 19, 2025   |                                           |
 
 - Nightly builds will be made from master for this channel.
 - This means that within a day of any change you can start testing it.
