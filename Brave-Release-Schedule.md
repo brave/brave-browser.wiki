@@ -50,23 +50,21 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
-| 1.58.x  |    117   | September 6, 2023   | September 14, 2023  | Release delayed. Originally scheduled to release on `September 12, 2023`. |             
-| 1.58.x  |    117   | N/A                 | September 27, 2023  | Maintenance Release                        |
-| 1.59.x  |    118   | October 4, 2023     | October 11, 2023    | Release delayed due to US/CA Holiday on `October 9, 2023`. Originally scheduled to release on `October 10, 2023`. |
-| 1.60.x  |    119   | October 25, 2023    | November 2, 2023    | Release delayed. Originally scheduled to release on `October 31, 2023`. |
-| 1.60.x  |    119   | N/A                 | November 15, 2023   | Maintenance Release                        |
-| 1.61.x  |    120   | November 29, 2023   | December 6, 2023    | Release delayed. Originally scheduled to release on `December 5, 2023`. |
-| 1.62.x  |    121   | January 17, 2024    | January 25, 2024    | Release delayed. Originally scheduled to release on `January 23, 2024`. |                                  
-| 1.63.x  |    122   | February 14, 2024   | February 22, 2024   | Release delayed. Originally scheduled to release on `February 20, 2024`. |
-| 1.64.x  |    123   | March 13, 2024      | March 20, 2024      | Release delayed. Originally scheduled to release on `March 19, 2024`. |
-| 1.65.x  |    124   | April 10, 2024      | April 17, 2024      | Release delayed. Originally scheduled to release on `April 16, 2024`. |
-| 1.66.x  |    125   | May 8, 2024         | May 16, 2024        | Release delayed. Originally scheduled to release on `May 14, 2024`. |
-| 1.67.x  |    126   | June 5, 2024        | June 13, 2024       | Release delayed. Originally scheduled to release on `June 11, 2024`. |
-| 1.68.x  |    127   | July 17, 2024       | July 24, 2024       |                                            |
-| 1.69.x  |    128   | August 14, 2024     | August 22, 2024     | Release delayed. Originally scheduled to release on `August 20, 2024`. |
 | 1.70.x  |    129   | September 11, 2024  | September 19, 2024  | Release delayed. Originally scheduled to release on `September 17, 2024`. |
 | 1.71.x  |    130   | October 9, 2024     | October 17, 2024    | Release delayed. Originally scheduled to release on `September 15, 2024`. |
 | 1.72.x  |    131   | November 6, 2024    | November 12, 2024   |                                            |
+| 1.73.x  |    132   | December 11, 2024    | January 7, 2025    |                                            |
+| 1.74.x  |    133   | January 29, 2025     | February 4, 2025   |                                            |
+| 1.75.x  |    134   | February 26, 2025    | March 4, 2025      |                                            |
+| 1.76.x  |    135   | March 26, 2025       | April 1, 2025      |                                            |
+| 1.77.x  |    136   | April 23, 2025       | April 29, 2025     |                                            |
+| 1.78.x  |    137   | May 21, 2025         | May 27, 2025       |                                            |
+| 1.79.x  |    138   | June 18, 2025        | June 24, 2025      |                                            |
+| 1.80.x  |    139   | July 30, 2025        | August 5, 2025     |                                            |
+| 1.81.x  |    140   | August 27, 2025      | September 2, 2025  |                                            |
+| 1.82.x  |    141   | September 24, 2025   | September 30, 2025 |                                            |
+| 1.83.x  |    142   | October 22, 2025     | October 28, 2025   |                                            |
+| 1.84.x  |    143   | November 19, 2025    | December 2, 2025   |                                            |
 
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
 
@@ -79,20 +77,24 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version         | # of days between releases| Comments                                   |
 |:---------------:|:-------------------------:|---------------------------------------------
-| 1.58.x - 1.59.x | 29 days                   |                                            |
-| 1.59.x - 1.60.x | 21 days                   |                                            |
-| 1.60.x - 1.61.x | 35 days                   |                                            |
-| 1.61.x - 1.62.x | 49 days                   |                                            |
-| 1.62.x - 1.63.x | 28 days                   |                                            |
-| 1.63.x - 1.64.x | 28 days                   |                                            |
-| 1.64.x - 1.65.x | 28 days                   |                                            |
-| 1.65.x - 1.66.x | 28 days                   |                                            |
-| 1.66.x - 1.67.x | 28 days                   |                                            |
-| 1.67.x - 1.68.x | 42 days                   |                                            |
-| 1.68.x - 1.69.x | 28 days                   |                                            |
-| 1.69.x - 1.70.x | 28 days                   |                                            |
 | 1.70.x - 1.71.x | 28 days                   |                                            |
 | 1.71.x - 1.72.x | 28 days                   |                                            |
+| Version         | # of days between releases| Comments                                   |
+|:---------------:|:-------------------------:|---------------------------------------------
+| 1.70.x - 1.71.x | 28 days                   |                                            |
+| 1.71.x - 1.72.x | 28 days                   |                                            |
+| 1.72.x - 1.73.x | 56 days                   |                                            |
+| 1.73.x - 1.74.x | 28 days                   |                                            |
+| 1.74.x - 1.75.x | 28 days                   |                                            |
+| 1.75.x - 1.76.x | 28 days                   |                                            |
+| 1.76.x - 1.77.x | 28 days                   |                                            |
+| 1.77.x - 1.78.x | 28 days                   |                                            |
+| 1.78.x - 1.79.x | 28 days                   |                                            |
+| 1.79.x - 1.80.x | 42 days                   |                                            |
+| 1.80.x - 1.81.x | 28 days                   |                                            |
+| 1.81.x - 1.82.x | 28 days                   |                                            |
+| 1.82.x - 1.83.x | 28 days                   |                                            |
+| 1.83.x - 1.84.x | 35 days                   |                                            |
 ---
 
 # Beta channel migration dates:
