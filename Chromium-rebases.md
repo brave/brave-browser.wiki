@@ -311,8 +311,8 @@ In order to test a delta update on Windows, do the following:
    - Open brave://version
    - Verify that correct version is installed
    - Close the browser
-1. In the Windows registry, set `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\BraveSoftware\UpdateDev\url` to `https://updates.brave.com/service/update2`
-1. In the Windows registry, set `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\BraveSoftware\Update\ClientState\{C6CB981E-DB30-4876-8639-109F8933582C}\ap` to the appropriate channel name (e.g., `cr-bump-update-tests-x64`)
+1. In the Windows registry, set `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\BraveSoftware\UpdateDev\url` to `https://updates-panel.brave.com/service/update2`
+1. In the Windows registry, set `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\BraveSoftware\Update\ClientState\{C6CB981E-DB30-4876-8639-109F8933582C}\ap` to the appropriate channel name (e.g., `nightly`)
 1. Launch the browser and visit brave://settings/help
 1. Verify that the browser downloads and installs the delta update
 
