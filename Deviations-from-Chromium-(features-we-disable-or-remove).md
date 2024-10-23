@@ -31,7 +31,7 @@ After the gclient sync runs and fetches all the code (including `brave-core`), t
 ## What Chromium features are removed for privacy/security reasons?
 
 ### Services & Features We Disable Entirely
-
+- Chrome Privacy Sandbox. There are several APIs bundled together in Privacy Sandbox and we aim to disable all [given our concerns](https://brave.com/web-standards-at-brave/6-privacy-sandbox-concerns/).
 - [Google accounts integration ("<abbr title="Google Accounts and ID Administration">GAIA</abbr>") is disabled](https://github.com/brave/brave-core/pull/512)
 - [All features that send data to Google are removed from settings](https://github.com/brave/brave-core/pull/244)
 - [DNS prefetching is disabled](https://github.com/brave/brave-core/pull/340)
