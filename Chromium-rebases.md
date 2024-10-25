@@ -75,7 +75,10 @@ Do a commit for the updated source strings, `grd` files with the comment `Update
 * For Mac, check `mac_sdk_min` in `src/build/config/mac/mac_sdk_overrides.gni` for the SDK version, the comment above `MAC_BINARIES_TAG` and `MAC_MINIMUM_OS_VERSION` in `src/build/mac_toolchain.py` for the XCode version and the OS version,
 * For Windows check `MSVS_VERSIONS` in `src/build/vs_toolchain.py` (`CURRENT_DEFAULT_TOOLCHAIN_VERSION` in `src/build/win_toolchain.py` prior to C75) for Visual Studio versions.
 
-Update your tool chain if needed and alert dev and CI teams on tool chain changes. 
+Update your tool chain (only needed if not using the hermetic toolchain, which should be rare). Alert dev-ops and CI teams on tool chain changes, so they can update and deploy the new hermetic tool chains. After they do, you will need to update brave-core:
+
+* For updates to the Mac hermetic tool chain, you will need to update `//brave/build/mac/download_hermetic_xcode.py`
+* For updates to the Windows hermetic tool chain, you will need to update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
 
 ## Fix the build
 
