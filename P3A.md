@@ -456,18 +456,6 @@ _`Brave.Today.LastUsageTime`_ **[D]** **[A]** **[iOS]**
 5) 28 - 59 days ago
 6) 60 days ago or more
 
-### Q56: As an opted in Brave News user, how many days did I use Brave News in the last 30 days?
-_`Brave.Today.DaysInMonthUsedCount`_ **[D]** **[A]** **[iOS]**
-
-0) 0 days
-1) 1 day
-2) 2 days
-3) 3 to 5 days
-4) 6 to 10 days
-5) 11 to 15 days
-6) 16 to 20 days
-7) More than 20 days
-
 ### Q57: As a first time user of Brave News this week, did I return again to use it during the first 7 day period?
 _`Brave.Today.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 
