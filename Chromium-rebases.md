@@ -77,10 +77,10 @@ Do a commit for the updated source strings, `grd` files with the comment `Update
 
 Update your toolchain (this is only needed if not using the hermetic toolchain, which should be rare). Alert dev-ops and CI teams on toolchain changes, so they can update and deploy the new hermetic toolchains. Note that we automated the process for updating the Mac hermetic toolchain, which can be run here: https://ci.brave.com/job/xcode-hermetic-toolchain-build/.
 
-After they do, you will need to update brave-core:
+After they do, you will need to update brave-core to use the new toolchain:
 
-* For updates to the Mac hermetic toolchain, you will need to update `//brave/build/mac/download_hermetic_xcode.py`.
-* For updates to the Windows hermetic toolchain, you will need to update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
+* For updates to the Mac hermetic toolchain, update `//brave/build/mac/download_hermetic_xcode.py`.
+* For updates to the Windows hermetic toolchain, update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
 
 ## Fix the build
 
