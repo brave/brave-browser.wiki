@@ -16,6 +16,14 @@ gnrt currently expects to be invoked from the top-level (chromium) `src` directo
 
 To reduce code duplication, please try to always move toward unifying different versions of dependencies, and make use of any packages already included in upstream chromium whenever possible.
 
+### Testing an unreleased version of a dependency
+
+`gnrt` generally only allows you to use published releases from https://crates.io for dependencies. For dependencies maintained by Brave, it may be desired to test releases on a local build before publishing an "official" release.
+
+In this case, you can modify `brave/third_party/rust/chromium_crates_io/Cargo.toml` to add a patch section for your dependency. Then you can use a `path` or `git` directive to point to one of your local checkouts on disk, or a git repository, respectively.
+
+Running `gnrt gen` will update your source tree to use the correct dependency versions. Note that the code from the vendored version of your crate will _not_ be updated (even when running `gnrt vendor`), you will still need to manually copy your code changes in.
+
 ### Details for manual review
 
 If you're interested in the details, or need to hack something until the automation can be improved to handle it, the general scheme is:
