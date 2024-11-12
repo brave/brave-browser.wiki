@@ -8,9 +8,9 @@ On iOS, TLS connections are handled by the Operating System.
 
 # Root Store
 
-On each platform that we support, except for iOS, we use the same default root store as Chrome.
+On each platform that we support, except for iOS, we use the same default root store as Chrome. See <https://chromium.googlesource.com/chromium/src/+/main/net/data/ssl/chrome_root_store/faq.md>.
 
-On iOS, we rely on the Apple root store.
+On iOS, we rely on the [Apple root store](https://www.apple.com/certificateauthority/ca_program.html).
 
 # Root pinning and HSTS preloading
 
