@@ -22,6 +22,6 @@ You can confirm that it is working in your browser using these test domains:
 
 # Certificate Transparency
 
-On iOS, we rely on Apple's CT policy and the CT support in Webkit.
+On iOS, we rely on [Apple's CT policy](https://support.apple.com/en-us/103214) and the CT support in Webkit.
 
-On desktop & Android, we follow Chrome's CT policy and started enforcement in 1.56 (https://github.com/brave/brave-core/pull/17944). SCT auditing is disabled.
+On desktop & Android, we follow [Chrome's CT policy](https://googlechrome.github.io/CertificateTransparency/ct_policy.html) and started enforcement in 1.56 (https://github.com/brave/brave-core/pull/17944). SCT auditing is disabled.
