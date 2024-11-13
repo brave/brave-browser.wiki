@@ -53,7 +53,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.70.x  |    129   | September 11, 2024  | September 19, 2024 | Release delayed. Originally scheduled to release on `September 17, 2024`. |
 | 1.71.x  |    130   | October 9, 2024     | October 17, 2024   | Release delayed. Originally scheduled to release on `October 15, 2024`. |
 | 1.72.x  |    N/A   | N/A                 | N/A                | https://community.brave.com/t/channel-migrations-update/579281 |
-| 1.73.x  |    131   | November 6, 2024    | November 12, 2024  | Release delayed. Originally scheduled to release on `November 13, 2024`. |
+| 1.73.x  |    131   | November 6, 2024    | November 13, 2024  | Release delayed. Originally scheduled to release on `November 12, 2024`. |
 | 1.74.x  |    132   | January 8, 2025     | January 14, 2025    |                                            |
 | 1.75.x  |    133   | January 29, 2025    | February 4, 2025   |                                            |
 | 1.76.x  |    134   | February 26, 2025   | March 4, 2025      |                                            |
