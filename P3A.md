@@ -975,6 +975,7 @@ _`Brave.AIChat.AcquisitionSource`_ **[D]**
 3. Toolbar button
 4. App menu item
 5. Omnibox command
+6. 'Open in Leo' search engine result action
 
 ### Q124: Do you have Web Discovery Project & notification ads enabled?
 _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
@@ -1382,6 +1383,7 @@ Answers range from 0 to 30 days.
 3. Toolbar button
 4. App menu item
 5. Omnibox command
+6. 'Open in Leo' search engine result action
 
 ### Q176: If you are a first-time user this week and you viewed at least one page, how long after the install time did you view your first web page?
 `Brave.Core.FirstPageLoadTime` **[D]** **[A]**
