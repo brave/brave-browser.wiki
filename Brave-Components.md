@@ -4,7 +4,7 @@ Component extensions (or, more simply, components) allow Brave to receive asynch
 
 # Installation and Updates
 
-On startup, Brave installs its registered components via `https://go-updater.brave.com/extensions`. If already installed, Brave verifies that the components are up-to-date. Once installed/verified, Brave checks for new updates every 5 hours.
+On startup, Brave installs its registered components via `https://go-updater.brave.com/extensions`. If already installed, Brave verifies that the components are up-to-date. Once installed/verified, Brave checks for new updates every 5 hours. The sponsored image components for NTP are checked for updates every 15 minutes ([see `kSIComponentUpdateCheckInterval` here](https://github.com/brave/brave-core/blob/6d3b61b3342cf80f680e63c5d57395e7f4435981/components/ntp_background_images/browser/ntp_background_images_service.cc#L47)).
 
 # Performing an On-Demand Update Check
 
