@@ -1,6 +1,6 @@
-# When is a security review needed?
+# When is a security/privacy review needed?
 
-If a code change (pull request, commit, etc.) satisfies ANY of the following, it requires a security review before it can be merged (even if behind a flag or only for certain channels). We prefer to review things at the design/spec stage and then again at the implementation stage.
+If a code change (pull request, commit, etc.) satisfies ANY of the following, it requires a security/privacy review before it can be merged (even if behind a flag or only for certain channels). We prefer to review things at the design/spec stage and then again at the implementation stage.
 
 1. It is a major feature that touches many parts of the code or required work from multiple teams.
 2. [Browser-only] It modifies or adds network requests, or it rewrites URLs (including internal requests like those with the `brave://` scheme).
