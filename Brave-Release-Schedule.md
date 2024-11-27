@@ -70,7 +70,6 @@ The following is our automated schedule for creating and uploading builds to our
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
 
 - All dates are approximate and are subject to change.
-- `Maintenance releases` are tentative and subject to change. 
 - `Migration Date` is also the cutoff date to add strings that need to be translated for the release. 
 - Updates will be released as requested only.
 
