@@ -1007,7 +1007,7 @@ Answers range from 0 to 30 days.
 2. Joined existing chain
 
 ### If you used the VPN NTP widget in the past week, how many actions did you perform within the widget in the past week?
-`Brave.VPN.WidgetUsage`
+`Brave.VPN.WidgetUsage` **[D]**
 
 0. 1
 1. 2-10
@@ -1015,7 +1015,7 @@ Answers range from 0 to 30 days.
 3. 21+
 
 ### Did you hide the VPN widget this week?
-`Brave.VPN.HideWidget`
+`Brave.VPN.HideWidget` **[D]**
 
 1. Yes
 
