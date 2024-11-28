@@ -91,20 +91,6 @@ _`Brave.Shields.UsageStatus`_ **[D]**
 2. Clicked on it, shut off shields for one or more sites
 3. Clicked on it, changed Shields defaults or per-site shield settings in addition to (or in place of) shutting off shields on one or more sites
 
-### Have you ever used a private window?
-_`Brave.Core.LastTimeIncognitoUsed`_ **[D]**
-1. Used in last 24h
-2. Used in last week but not 24h
-3. Used in last 28 days but not week
-4. Ever used but not in last 28 days
-5. Never used
-
-### Have you ever used a Tor private window?
-_`Brave.Core.TorEverUsed`_ **[D]**
-
-0. Yes
-1. No
-
 ### How much BAT, excluding grants, is in your wallet?
 _`Brave.Rewards.WalletBalance.3`_ **[D]** **[A]**
 1. No wallet created
@@ -165,20 +151,6 @@ _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
 7. Ecosia
 8. Brave Search
 
-### How much data did Brave save you last week?
-Note: this is based on a predictive algorithm running strictly client-side
-
-`Brave.Savings.BandwidthSavingsMB` **[D]** **[A]** **[iOS]**
-
-1. 0
-2. \>0-50mb
-3. 51-100mb
-4. 101-200mb
-5. 201-400mb 
-6. 401-700mb
-7. 701-1500mb
-8. more than 1501mb
-
 ### Is crash reporting enabled?
 Note: Records the corresponding preference (`"Help improve Brave's features and performance
 "`) state during a startup.
@@ -187,25 +159,6 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 
 1. no
 2. yes
-
-### Have you used SpeedReader?
-
-`Brave.SpeedReader.Enabled` **[D]**
-
-1. Never Used
-2. Used but not recently (in reporting interval)
-3. Used within the last week
-
-### Number of times user clicked on SpeedReader button to toggle the feature?
-
-`Brave.SpeedReader.ToggleCount` **[D]**
-
-1. 0
-2. 1-5
-3. 5-10
-4. 10-20
-5. 20-30
-6. 30+
 
 ### In the past week, what was the highest amount of New Tab Pages created in a day?
 
@@ -228,18 +181,6 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 1. Images only
 2. Images and videos
 
-### In the past week, on the day where you created the most tabs, how many of the New Tab Pages were sponsored?
-
-`Brave.NTP.SponsoredNewTabsCreated.2` **[D]** **[A]** **[iOS]**
-
-0. 0%
-1. &gt; 0% and < 10%
-2. 10% to < 20%
-3. 20% to < 30%
-4. 30% to < 40%
-5. 40% to < 50%
-6. 50% or more
-
 ### On the New Tab Page, did you click the Customize Settings icon?
 
 `Brave.NTP.CustomizeUsageStatus.2` **[D]**
@@ -247,42 +188,6 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 0. No
 1. Yes, but I didn't make any changes
 2. Yes, and I did make a change
-
-
-### Is IPFS Companion installed?
-
-`Brave.IPFS.IPFSCompanionInstalled` **[D]**
-
-0. No
-1. Yes
-
-### How many lifetime times are IPFS detection prompts shown without installing
-
-`Brave.IPFS.DetectionPromptCount` **[D]**
-
-0. 0 times
-1. 1 time
-3. 2-5 times
-4. 5+ times or more
-
-### How does IPFS resolve ipfs/ipns protocol?
-
-`Brave.IPFS.GatewaySetting` **[D]**
-
-0. Ask
-1. Gateway
-2. Local Node
-3. Disabled
-
-
-### How long did the daemon run?
-
-`Brave.IPFS.DaemonRunTime` **[D]**
-
-0. 0-5min
-1. 5-60min
-3. 1h-24h
-4. 24h+
 
 ### Have you ever used Brave Today?
 
@@ -305,18 +210,8 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 
 _* Refers to the issue whereby stats won't be reset or updated if the corresponding feature is not used in the next time period._
 
-### Was reset sync progress marker procedure ever done?
-_`Brave.Sync.ProgressTokenEverReset`_ **[D]** **[A]**
-1. 0-Normal reset of progress marker due to 7th failure
-2. 1-Reset progress marker due to 7th failure happening twice in a row in less than 30 minutes
-
 ### Have you used the wallet in this month?
 _`Brave.Wallet.UsageMonthly`_ **[D]** **[A]**
-
-1. Yes
-
-### How you used the wallet this week?
-_`Brave.Wallet.UsageWeekly`_ **[D]** **[A]**
 
 1. Yes
 
@@ -336,19 +231,6 @@ _`Brave.Search.SwitchEngine`_ **[D]** **[A]** **[iOS]**
 5. Yes, from DuckDuckGo to Brave
 6. Yes, from Other to Brave
 7. Yes, from Other to Other
-
-### Has the Wallet keyring been created?
-`Brave.Wallet.KeyringCreated` **[D]** **[A]**
-
-0. No
-1. Yes
-
-### Was the IPFS local node installed? If so, is it still used?
-`Brave.IPFS.LocalNodeRetention` **[D]** **[A]**
-
-0. Never installed
-1. Installed, in use
-2. Installed, but disabled
 
 ### If you have rewards enabled, which ad types do you have enabled?
 `Brave.Rewards.AdTypesEnabled` **[D]** **[A]**
@@ -371,18 +253,6 @@ _`Brave.Shields.FingerprintBlockSetting`_ **[D]** **[A]** **[iOS]**
 0. Disabled
 1. Standard
 2. Aggressive
-
-### How many external feeds did you add last week?
-_`Brave.Today.WeeklyAddedDirectFeedsCount`_ **[D]** **[A]** **[iOS]**
-
-0. None
-1. 1 feed
-2. 2 feeds
-3. 3 feeds
-4. 4 feeds
-5. 5 feeds
-6. 6 to 10 feeds
-7. More than 10 feeds
 
 ### As a Brave News user this month, how many external feeds do you have in total?
 _`Brave.Today.DirectFeedsTotal.3`_ **[D]** **[A]** **[iOS]**
@@ -418,26 +288,6 @@ _`Brave.Shields.DomainAdsSettingsBelowGlobal`_ **[D]** **[A]** **[iOS]**
 
 ### On how many domains has the user set the adblock setting to be higher (block more) than the default?
 _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
-
-0) 0
-1) 1-5
-2) 6-10
-3) 11-20
-4) 21-30
-5) 31+
-
-### On how many domains has the user set the FP setting to be lower (block less) than the default?
-_`Brave.Shields.DomainFingerprintSettingsBelowGlobal`_ **[D]** **[A]** **[iOS]**
-
-0) 0
-1) 1-5
-2) 6-10
-3) 11-20
-4) 21-30
-5) 31+
-
-### On how many domains has the user set the FP setting to be higher (block more) than the default?
-_`Brave.Shields.DomainFingerprintSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 
 0) 0
 1) 1-5
@@ -508,18 +358,6 @@ _`Brave.VPN.LastUsageTime`_ **[D]** **[A]** **[iOS]**
 5) 28 - 59 days ago
 6) 60 days ago or more
 
-### As Brave VPN user, how many different days did I enable the Brave VPN in the last 30 days?
-_`Brave.VPN.DaysInMonthUsed`_ **[D]** **[A]** **[iOS]**
-
-0) 0 days
-1) 1 day
-2) 2 days
-3) 3 to 5 days
-4) 6 to 10 days
-5) 11 to 15 days
-6) 16 to 20 days
-7) More than 20 days
-
 ### As a first time user of the Brave VPN this week, did I enable it again the following day?
 _`Brave.VPN.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 
@@ -535,40 +373,11 @@ _`Brave.Search.WebDiscoveryEnabled`_ **[D]**
 0) No
 1) Yes
 
-### If you have viewed the cookie consent block prompt, how did you react?
-_`Brave.Shields.CookieListPrompt`_ **[D]** **[A]** **[iOS]**
-
-0. Have not seen the prompt
-1. Have seen the prompt, but did not react
-2. Clicked "No thanks" on the prompt
-3. Clicked "Block cookie notices" on the prompt
-
 ### Do you have cookie consent notice blocking enabled?
 _`Brave.Shields.CookieListEnabled`_ **[D]** **[A]** **[iOS]**
 
 0. No
 1. Yes
-
-### What is your preferred Ethereum/Solana provider?
-_`Brave.Wallet.EthProvider.4`_ and _`Brave.Wallet.SolProvider.2`_ **[D]**
-
-0. None, because no wallet is setup
-1. None, because the default provider setting is set to "Extensions (no fallback)"
-2. Brave Wallet (wallet is setup, no installed extension; setting is "Extensions (Brave Wallet fallback)")
-3. Brave Wallet (wallet is setup, an extension may potentially be installed but cannot override native provider; setting is "Brave Wallet")
-4. Third-party extension (not overriding a setup Brave Wallet; setting is most likely "Extensions (Brave Wallet fallback)", but could be "Extensions (no fallback)")
-5. Third-party extension (overriding a setup Brave Wallet; setting is "Extensions (Brave Wallet fallback)")
-
-### As a user with Brave as the default search engine, how many pages did you load in the past week?
-_`Brave.Core.PagesLoaded.BraveSearchDefault`_ **[D]** **[A]**
-
-0. 0 pages
-1. 1-10
-2. 11-50
-3. 51-100
-4. 101-500
-5. 501-1000
-6. Greater than 1000 pages
 
 ### How many unique domains did you load in the past week?
 _`Brave.Core.DomainsLoaded`_ **[D]** **[A]**
@@ -582,13 +391,13 @@ _`Brave.Core.DomainsLoaded`_ **[D]** **[A]**
 6. Greater than 100 domains
 
 ### If you have ever sent a transaction, have you sent one in the past 7 days?
-_`Brave.Wallet.EthTransactionSent`_, _`Brave.Wallet.SolTransactionSent`_, _`Brave.Wallet.BtcTransactionSent`_, _`Brave.Wallet.ZecTransactionSent`_ and _`Brave.Wallet.FilTransactionSent`_ [D] [A]
+_`Brave.Wallet.EthTransactionSent`_, _`Brave.Wallet.SolTransactionSent`_, _`Brave.Wallet.BtcTransactionSent`_, _`Brave.Wallet.ZecTransactionSent`_ [D] [A]
 
 0) No
 1) Yes
 
-### As an active ETH/SOL/FIL/BTC/ZEC user (that currently has an active account, or previously has had one), how many accounts do you have with a non-zero balance?
-_`Brave.Wallet.ActiveEthAccounts`_, _`Brave.Wallet.ActiveSolAccounts`_ and _`Brave.Wallet.ActiveFilAccounts`_, _`Brave.Wallet.ActiveBtcAccounts`_, _`Brave.Wallet.ActiveZecAccounts`_ [D] [A]
+### As an active ETH/SOL/BTC/ZEC user (that currently has an active account, or previously has had one), how many accounts do you have with a non-zero balance?
+_`Brave.Wallet.ActiveEthAccounts`_, _`Brave.Wallet.ActiveSolAccounts`_, _`Brave.Wallet.ActiveBtcAccounts`_, _`Brave.Wallet.ActiveZecAccounts`_ [D] [A]
 
 0) 0 accounts
 1) 1 account
@@ -596,42 +405,6 @@ _`Brave.Wallet.ActiveEthAccounts`_, _`Brave.Wallet.ActiveSolAccounts`_ and _`Bra
 3) 3 accounts
 4) 4-7 accounts
 5) 8+ accounts
-
-### As a Brave Wallet user, when was the last time I unlocked the wallet?
-_`Brave.Wallet.LastUsageTime`_ **[D]** **[A]**
-
-1) Within the last 6 days
-2) 7 - 13 days ago
-3) 14 - 20 days ago
-4) 21 - 27 days ago
-5) 28 - 59 days ago
-6) 60 days ago or more
-
-### What menu functionality group do you use the most?
-_`Brave.Toolbar.FrequentMenuGroup`_ **[D]**
-
-0) Tab & window actions (new tab/new window)
-1) Brave features (Wallet, Rewards, Sync)
-2) Browser views (History, Bookmarks, Extensions, Settings)
-
-### How often is the menu triggered and dismissed without an action taken in the past week?
-_`Brave.Toolbar.MenuDismissRate`_ **[D]**
-
-0) Menu was not opened in the past week
-1) Less than 25% (exclusive) of opens
-2) Between 25% (inclusive) and 50% (exclusive) of opens
-3) Between 50% (inclusive) and 75% (exclusive) of opens
-4) More than 75% of opens
-
-### How many times was the menu opened in the past 7 days?
-_`Brave.Toolbar.MenuOpens`_ **[D]** **[iOS]**
-
-0) 0
-1) 1-5
-2) 6-15
-3) 16-29
-4) 30-49
-5) 50+
 
 ### As a rewards or non-rewards user, how many News ads have I viewed in the past 7 days?
 _`Brave.Today.RewardsAdViews`_ or _`Brave.Today.NonRewardsAdViews`_ **[D]** **[A]** **[iOS]**
@@ -672,11 +445,6 @@ _`Brave.Rewards.EnabledSource`_ **[D]**
 0) Inline tip button
 1) BAT icon in the address bar
 2) Rewards card on NTP
-
-### If rewards are disabled, did you click on the inline [Tip] button this week?
-_`Brave.Rewards.InlineTipTrigger`_ **[D]**
-
-1) Yes
 
 ### If rewards are disabled, did you click on the BAT icon in the URL this week?
 _`Brave.Rewards.ToolbarButtonTrigger`_ **[D]**
@@ -792,48 +560,6 @@ _`Brave.Wallet.NewUserBalance`_ **[D]** **[A]**
 
 1) Yes
 
-### Do you have iOS display zoom enabled?
-_`Brave.Accessibility.DisplayZoomEnabled`_ **[iOS]**
-
-0. No
-1. Yes
-
-### Which location Bottom bar being used?
-_`Brave.General.BottomBarLocation`_ **[iOS]**
-
-0. Top
-1. Bottom
-
-### How many times did you use reader mode in the last 7 days?
-_`Brave.ReaderMode.NumberReaderModeActivated`_ **[iOS]**
-
-0. 0
-1. 1-5
-2. 6-20
-3. 21-50
-4. 51+
-
-### What is the document directory size in MB?
-_`Brave.Core.DocumentsDirectorySizeMB`_ **[iOS]**
-0. 0-50
-1. 50-200
-2. 200-500
-3. 500-1000
-4. 1000+
-
-### Do you have privacy report enabled?
-_`Brave.PrivacyHub.IsEnabled`_ **[A]**
-
-1. Yes
-
-### If you opened privacy report in the past 30 days, how many times did you open it?
-_`Brave.PrivacyHub.Views`_ **[A]**
-
-0) 1
-1) 2-10
-2) 11-20
-3) 21+
-
 ### As a user with vertical tabs enabled, what is the max amount of open tabs this week?
 _`Brave.VerticalTabs.OpenTabs`_ **[D]**
 
@@ -896,31 +622,10 @@ _`Brave.Wallet.NFTCount`_ **[D]** **[A]**
 2. 5 - 20
 3. More than 20
 
-### Did you use the NFT gallery for the first time this week?
-_`Brave.Wallet.NFTNewUser`_ **[D]** **[A]**
-
-1. Yes
-
-### As a user that has used the wallet at least once, do you have NFT discovery enabled?
-_`Brave.Wallet.NFTDiscoveryEnabled`_ **[D]** **[A]**
-
-0. No
-1. Yes
-
 ### Do you have the Sidebar setting set to "Always" or "On mouseover"?
 _`Brave.Sidebar.Enabled`_ **[D]**
 
 1. Yes
-
-### As a phone user, in the past 7 days, what % of your navigation button actions consist of forward navigation?
-_`Brave.Toolbar.ForwardNavigationAction`_ **[iOS]**
-
-0. 0-1%
-1. 1-3%
-2. 3-5%
-3. 5-10%
-4. 10-20%
-5. 20-100%
 
 ### If you switched search engines this week from Brave Search to something else, how many queries did you do before switching? (via address bar only)
 _`Brave.Search.QueriesBeforeChurn`_ **[D]** **[A]**
@@ -989,22 +694,6 @@ _`Brave.Extensions.AdBlock`_ **[D]**
 0. No
 1. Yes
 
-### In the past week, how often are address bar entries/queries performed in new tabs compared to existing tabs?
-_`Brave.Core.LocationNewEntries`_ **[A]** **[iOS]**
-
-0. Less than 25% of total address bar entries performed in new tabs
-1. 25% -50% of total address bar entries performed in new tabs
-2. 50% -75% of total address bar entries performed in new tabs
-3. More than 75% of total address bar entries performed in new tabs
-
-### In the past week, when creating new tabs, how often do you use the [+] button compared to the tab switcher button?
-_`Brave.Core.NewTabMethods`_ **[A]** **[iOS]**
-
-0. Less than 25% of total new tabs created using [+] button
-1. 25% -50% of total new tabs created using [+] button
-2. 50% -75% of total new tabs created using [+] button
-3. More than 75% of total new tabs created using [+] button
-
 ### If you triggered the Rewards panel as a non-rewards user or a new Rewards user this week, did you enable Rewards?
 _`Brave.Rewards.MobileConversion`_ **[A]**
 
@@ -1023,36 +712,6 @@ _`Brave.Rewards.MobilePanelCount`_ **[A]**
 _`Brave.WebTorrent.UsageWeekly`_ **[D]**
 
 1. Yes
-
-### How many times have you been presented the Request-OTR interstitial in the past month?
-_`Brave.RequestOTR.InterstitialShown`_ **[D]**
-
-0) 0
-1) 1
-2) 2
-3) 3-5
-4) 6-10
-5) 11+
-
-### How many times has the user opted into Request-OTR mode on a site in the past month?
-_`Brave.RequestOTR.SessionCount`_ **[D]**
-
-0) 0
-1) 1
-2) 2
-3) 3-5
-4) 6-10
-5) 11+
-
-### If Request-OTR interstitial was shown at least once in the past month, how long did the user view the page, on average?
-_`Brave.RequestOTR.InterstitialDuration`_ **[D]**
-
-0) Less than or equal to 5 seconds
-1) Greater than 5, but less than or equal to 10 seconds
-2) Greater than 10, but less than or equal to 15 seconds
-3) Greater than 15, but less than or equal to 30 seconds
-4) Greater than 30, but less than or equal to 60 seconds
-5) Greater than 60 sec
 
 ### Did you use Leo this month?
 _`Brave.AIChat.UsageMonthly`_ **[D]** **[A]**
@@ -1105,12 +764,6 @@ _`Brave.Core.PrimaryLang`_ **[D]** **[A]** **[iOS]**
 
 See https://github.com/brave/brave-core/blob/master/components/misc_metrics/language_metrics.cc#L26-L210 for an ordered list of answers.
 
-### Do you have a payment method saved in your autofill settings?
-`Brave.Autofill.PaymentMethodPresent` **[D]** **[A]**
-
-0. No
-1. Yes
-
 ### How many pages did you reload in the past week?
 `Brave.Core.PagesReloaded` **[D]** **[A]**
 
@@ -1121,18 +774,6 @@ See https://github.com/brave/brave-core/blob/master/components/misc_metrics/lang
 4. 101-500
 5. 501-1000
 6. Greater than 1000 pages
-
-### If you have a custom position configured for ads notifications, what area is it in?
-_`Brave.Rewards.CustomNotificationAdPosition`_  **[D]**
-
-1. Top left
-2. Top center
-3. Top right
-4. Center left
-5. Center right
-6. Bottom left
-7. Bottom center
-8. Bottom right
 
 ### Is it likely that you have made Brave the default browser on iOS?
 _`Brave.IOS.IsLikelyDefault`_ **[iOS]**
@@ -1191,13 +832,6 @@ _`Brave.Today.SidebarFilterUsages`_ **[D]** **[A]**
 3. 8-10
 4. 11+
 
-### If you filed a web compatibility report this week, how did you file it?
-
-_`Brave.Webcompat.UISource`_ **[D]** **[A]**
-
-0. Via the Shields panel
-1. Via the app menu (desktop only)
-
 ### If your "upgrade connections to HTTPS" setting is set to "standard" or "strict", how many page requests failed the auto-upgrade to HTTPS this week?
 _`Brave.Core.FailedHTTPSUpgrades.2`_  **[D]** **[A]**
 
@@ -1247,42 +881,29 @@ _`Brave.DayZero.A.InstallTime`_ or _`Brave.DayZero.B.InstallTime`_  **[D]** **[A
 Answers range from 0 to 30 days.
 
 ### As a "sidebar enabled" experiment participant, do you have Leo enabled?
-`Brave.AIChat.Enabled.SidebarEnabledA` or `Brave.AIChat.Enabled.SidebarEnabledB` **[D]**
+`Brave.AIChat.Enabled.SidebarEnabledA` **[D]**
 
 1. Yes, as a free user
 2. Yes, as a premium user
 
 ### As a "sidebar enabled" experiment participant, did you use Leo in the past day?
-`Brave.AIChat.UsageDaily.SidebarEnabledA` or `Brave.AIChat.UsageDaily.SidebarEnabledB` **[D]**
+`Brave.AIChat.UsageDaily.SidebarEnabledA` **[D]**
 
 1. Yes, as a free user
 2. Yes, as a premium user
 
 ### As a "sidebar enabled" experiment participant, did you use Leo in the past week?
-`Brave.AIChat.UsageWeekly.SidebarEnabledA` or `Brave.AIChat.UsageWeekly.SidebarEnabledB` **[D]**
+`Brave.AIChat.UsageWeekly.SidebarEnabledA` **[D]**
 
 1. Yes, as a free user
 2. Yes, as a premium user
 
 ### As a "sidebar enabled" experiment participant, did you change the Sidebar settings?
-`Brave.Sidebar.SettingChange.SidebarEnabledA` or `Brave.Sidebar.SettingChange.SidebarEnabledB` **[D]**
+`Brave.Sidebar.SettingChange.SidebarEnabledA` **[D]**
 
 0. No
 1. Yes, I changed Show Sidebar to "On mouse over"
 2. Yes, I changed Show Sidebar to "Never"
-
-### Did you temporarily allow/block individual scripts this week?
-`Brave.Shields.AllowScriptOnce` **[D]**
-
-1. Yes
-
-### Which extra ad-block filter lists do you have enabled this month?
-`Brave.Shields.FilterLists` **[D]** **[A]**
-
-0. None
-1. One or more hardcoded filter lists
-2. One or more custom filter lists
-3. Both hardcoded & custom filter lists
 
 ### Do you have the "forget me when I close this site" setting enabled?
 `Brave.Shields.ForgetFirstParty` **[D]** **[A]**
@@ -1320,11 +941,6 @@ Answers range from 0 to 30 days.
 
 1. Yes
 
-### If you are a Rewards user, did you view the 30-day Ads history page in the past week? 
-`Brave.Rewards.AdsHistoryView` **[D]**
-
-1. Yes
-
 ### If you used the search widget in the past 7 days, how many queries did you perform this week?
 `Brave.Search.WidgetUsage` **[D]**
 
@@ -1348,19 +964,6 @@ Answers range from 0 to 30 days.
 ### Did you delete your Brave Ads Data this week?
 `Brave.Ads.ClearData` **[D]** **[A]** **[iOS]**
 
-1. Yes
-
-### What color mode are you using?
-`Brave.Theme.BrowserColorScheme` **[D]**
-
-0. OS default
-1. Dark
-2. Light
-
-### Are you using the default theme colors?
-`Brave.Theme.ThemeColorDefault` **[D]**
-
-0. No
 1. Yes
 
 ### Do you have "Show search suggestions" enabled?
@@ -1394,17 +997,6 @@ Answers range from 0 to 30 days.
 3. 1 hour - 4 hours
 4. 4 hours - 1 day
 5. Greater than a day
-
-### As a user with a non-Brave default search engine, how many pages did you load in the past week?
-_`Brave.Core.PagesLoaded.OtherSearchDefault`_ **[D]** **[A]**
-
-0. 0 pages
-1. 1-10
-2. 11-50
-3. 51-100
-4. 101-500
-5. 501-1000
-6. Greater than 1000 pages
 
 ### If you enabled Sync this week, did you create a new chain or join an existing chain?
 `Brave.Sync.JoinType` **[D]** **[A]** **[iOS]**
