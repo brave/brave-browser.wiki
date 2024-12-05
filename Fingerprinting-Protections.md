@@ -35,11 +35,11 @@ Visit a site like https://browserleaks.com/canvas, note the fingerprint, and the
 4. In a different profile
 5. (In Brave Nightly) After clearing storage for the site
 
-You should get a different fingerprint each time. For a comprehensive test suite for all the APIs we protect, see the [test website we maintain](https://dev-pages.brave.software/fingerprinting/farbling.html).
+You should get a different fingerprint each time. 
 
 ## Fingerprinting methods randomized
 
-You can see a complete list of completed anti-fingerprinting work [here](https://github.com/brave/brave-browser/issues?q=label%3Afeature%2Fshields%2Ffingerprint%20is%3Aclosed%20label%3AQA%2FYes).
+You can see a complete list of completed anti-fingerprinting work [here](https://github.com/brave/brave-browser/issues?q=label%3Afeature%2Fshields%2Ffingerprint%20is%3Aclosed%20label%3AQA%2FYes). For a comprehensive test suite for all the APIs we protect, see the [test website we maintain](https://dev-pages.brave.software/fingerprinting/farbling.html).
 
 
 ## Further reading
