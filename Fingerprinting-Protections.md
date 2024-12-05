@@ -21,13 +21,13 @@ More information about Brave's "privacy through randomization" systems can be fo
 
 ## Why does [fingerprint.com](https://fingerprint.com/) or some other site say that I am fingerprintable?
 
-Though their methods are not open source, the fingerprint.com product demo website appears to compare new browsing data to previously stored patterns. It gives extra weight to factors like how long it’s been since the demo site was last visited. This approach creates an impressive-looking demo but is less effective for real-world scenarios where users visit sites over multiple days.
+Though their methods are not open source, the [fingerprint.com](https://fingerprint.com/) product demo website appears to compare new browsing data to previously stored patterns. It gives extra weight to factors like how long it’s been since the demo site was last visited. This approach creates an impressive-looking demo but is less effective for real-world scenarios where users visit sites over multiple days.
 
 We also suspect that the demo prioritizes generating "consistent" fingerprints over accuracy. This means many users could be assigned the same fingerprint, leading to a high false-positive rate. While this is acceptable for Fingerprint.com's use cases, like [anti-bot](https://fingerprint.com/blog/bot-detection-powered-application-firewall/) and [anti-abuse](https://fingerprint.com/blog/tutorial-how-to-protect-accounts-from-brute-force-attacks/) tools, where a CAPTCHA or login request can handle errors in recognition, it makes their system unreliable for tracking individual users across sites and over time. These issues are amplified on larger platforms and websites.
 
-Brave actively blocks requests to fingerprint.com and other known fingerprinting services as part of our broader anti-tracking features. This is in addition to the best-in-class fingerprinting protections described on this page.
+Brave actively blocks requests to [fingerprint.com](https://fingerprint.com/) and other known fingerprinting services as part of our broader anti-tracking features. This is in addition to the best-in-class fingerprinting protections described on this page.
 
-For an unbiased evaluation of fingerprinting resistance, we recommend tools like the Electronic Frontier Foundation’s [Cover Your Tracks](https://coveryourtracks.eff.org/). Unlike product demos that aim to sell a service, tools like Cover Your Tracks are built to inform and empower users.
+For an unbiased evaluation of fingerprinting resistance, we recommend tools like the Electronic Frontier Foundation’s [Cover Your Tracks](https://coveryourtracks.eff.org/). Unlike product demos that aim to sell a service, tools like Cover Your Tracks are built to inform and empower users. We also recommend checking out [privacytests.org](https://privacytests.org/) for a broader evaluation of browsers for privacy.
 
 ## How to check that Brave's fingerprinting protections are working
 
