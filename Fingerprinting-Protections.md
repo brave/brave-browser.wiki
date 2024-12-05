@@ -25,16 +25,17 @@ TBD
 
 
 
-## How to check that it's working
+## How to check that Brave's fingerprinting protections are working
 
-Visit a site like https://browserleaks.com/canvas, and then visit the same site in:
+Visit a site like https://browserleaks.com/canvas, note the fingerprint, and then visit the same site in:
 
 1. Private Window
-2. After restarting the browser
-3. In a different profile
-4. (Starting in Nightly) After clearing storage
+2. Private Window with Tor
+3. After restarting the browser
+4. In a different profile
+5. (In Brave Nightly) After clearing storage for the site
 
-Between all these tests, you should get a different fingerprint.
+You should get a different fingerprint each time. For a comprehensive test suite for all the APIs we protect, see the [test website we maintain](https://dev-pages.brave.software/fingerprinting/farbling.html).
 
 ## Fingerprinting methods randomized
 
