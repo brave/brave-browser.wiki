@@ -24,3 +24,7 @@ In addition to this, the user may choose to provide the following optional detai
 - **Screenshot of the viewport:** It gives visual context to the problem faced by the user and can provide valuable clues for resolution.
 
 User reports are deleted from Brave's servers after 30 days.
+
+## Sharing
+
+Brave may share domains (never full URLs) and approximate timestamps from Web compatibility reports with third parties such as researchers and adblock filter list providers to assist Brave in fixing site issues and improve the adblocking ecosystem overall. If you would like to request this data, please send an email to [webcompat@brave.com](mailto:webcompat@brave.com), and we will review your request for legitimate interest.
