@@ -15,7 +15,7 @@ If a code change (pull request, commit, etc.) satisfies ANY of the following, it
 11. [Browser-only] It has to do with a new window API. Please see https://docs.google.com/document/d/1BfJbLCvwToPqXHzsKqQgDuluwVDtGhzFR1BclqVzqaA/edit first.
 12. [Browser-only] Adds any "content scripts" which run in the main world or an isolated world, AKA any scripts which interact with in-page JavaScript.
 13. It adds a new way of collecting data from A/B tests (not through Griffin or Crash Reports).
-14. It saves data on a user's device and later retrieves it for purposes that are not strictly necessary (such as analytics).
+14. It saves data on a user's device and/or later retrieves it for purposes that are not strictly necessary (such as analytics). Further guidance on this is coming but please message Yan/Pat in the meantime if you need clarity.
 15. [Browser-only] It involves adding or updating mojo APIs / IPC, or adding new WebUIs such as chrome:// or chrome-untrusted:// pages.
 
 If you are not sure whether you need a security review, you should probably ask for one just to play it safe.
