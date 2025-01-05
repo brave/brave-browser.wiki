@@ -16,6 +16,8 @@ The following is a list of data that Brave may collect from user-submitted Web C
 - **User-configured languages:** The languages that a user had configured in their browser settings.
 - **Language farbling status:** Whether or not the "language farbling" privacy-enhancing feature was enabled.
 - **Brave VPN connection status (if any):** If the user was connected to the Brave VPN at the time, if the user is a subscriber to Brave VPN.
+- **Cookie policy setting:** The configured type of cookie policy.
+- **Script blocking:** Is the user has script blocking enabled or no.
 
 In addition to this, the user may choose to provide the following optional details:
 
