@@ -202,3 +202,43 @@ def _TearDownEnvironment(self, original_method):
 
 
 To look for other examples just search for helper names from `override_utils` across codebase.
+
+## Patching `ts` files
+
+Until recently (the end of 2024) we didn't have an easy way to patch Typescript/Javascript files which resulted in the `brave_overrides` pattern used by settings.
+
+Since then we've added support for `chromium_src` overrides like we have in other languages. Add a file to `chromium_src` at the same path it is upstream. You can import upstream's files to modify or replace them with `import './<filename>-chromium.js'`.
+
+To reexport everything from the upstream file you can write:
+
+```ts
+import { getName as getNameChromium, getGreeting } from './foo-chromium.js'
+
+// Everything from upstream will be exported
+export * from './foo-chromium.js'
+
+
+// replaces the chromium version
+export function getName() {
+  return `Brave`
+}
+
+// Export markdown string crossing out the old name
+export function getGreeting() {
+  return `Hi ~~${getNameChromium()}~~ ${getName()}`
+}
+```
+
+When overriding Typescript you need to know whether the upstream file is using Polymer or Lit (they're very gradually migrating to Lit) as we have different utilities for overriding each.
+
+`//resources/brave/lit_overriding.js` has our Lit overriding utilities
+`//resources/brave/polymer_overriding.js` has our Polymer overriding utilities
+
+### Accessing private methods
+
+In general we prefer to avoid patching, but Chromium makes a lot of class methods private. You can normally access these methods via an `as any` cast, because the `private` keyword only exists at compile time. If they use JavaScript native private methods you will need a more custom approach.
+
+```ts
+const classWeNeedInternalsFrom = new UpstreamClass();
+(classWeNeedInternalsFrom as any).callPrivateMethod();
+```
