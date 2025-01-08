@@ -1,6 +1,6 @@
 # System Requirements
 
-Before you begin, ensure your system satisfies the [system requirements](https://chromium.googlesource.com/chromium/src/+/master/docs/linux/build_instructions.md#system-requirements).
+Before you begin, ensure your system satisfies the [system requirements](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_build_instructions.md#System-requirements).
 
 # Install additional build dependencies
 
@@ -15,12 +15,10 @@ apt-get install build-essential python-setuptools python3-distutils
 You are now ready to clone and initialize this repo. After `npm run init` is finished, there is one final step to finish installing build dependencies. This shell script only works on Debian and Ubuntu but check [system requirements](https://github.com/chromium/chromium/blob/master/docs/linux/build_instructions.md#system-requirements) for other distros: 
 
 ```
-./src/build/install-build-deps.sh # for Linux
+./src/build/install-build-deps.sh --android # for Android
 ```
 
-You might also want to try `./src/build/install-build-deps.sh --unsupported` if above command gives an error about using a non supported Linux distribution. 
-
-Use `./src/build/install-build-deps.sh --android` for Android builds.
+You might also want to try `./src/build/install-build-deps.sh --unsupported` if above command gives an error about using a non supported Linux distribution.
 
 # Build Acceleration
 
@@ -32,7 +30,7 @@ Please refer to [this document](https://github.com/brave/brave-browser/wiki/Buil
 
 # Troubleshooting
 
-Check out the upstream [Checking out and building Chromium on Linux](https://chromium.googlesource.com/chromium/src/+/main/docs/linux/build_instructions.md) docs before filing an issue.
+Check out the upstream [Checking out and building Chromium for Android on Linux](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_build_instructions.md) docs before filing an issue.
 
 ## Known issues
 On debug build for Android lint may crash with error `java.lang.OutOfMemoryError: Java heap space`. Solution is to set environment variable `export JAVA_OPTS="-Xmx10G -Xms1G"`.
