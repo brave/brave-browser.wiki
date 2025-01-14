@@ -74,6 +74,7 @@ After the gclient sync runs and fetches all the code (including `brave-core`), t
 - [Disables kOptimizationGuideFetchingForSRP](https://github.com/brave/brave-core/pull/19457)
 - [Disable Web Environment Integrity](https://github.com/brave/brave-core/pull/19476)
 - [Disable Popular Sites](https://github.com/brave/brave-core/pull/24511)
+- [Disable Trust Tokens / Private State Tokens](https://github.com/brave/brave-core/pull/8039)
 
 ### Services We Proxy Through Brave Servers
 
