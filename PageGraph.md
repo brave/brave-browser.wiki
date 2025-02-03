@@ -56,7 +56,7 @@ The PageGraph-enabled browser can be run manually like a normal build of Brave, 
 
 ## Publications Using PageGraph
 
-- [[Web Execution Bundles: Reproducible, Accurate, and Archivable Web Measurements](https://brave.com/research/reproduceable-and-accurate-web-measurements/), Florian Hantke, Peter Snyder, Hamed Haddadi, and Ben Stock, **USENIX 2025**
+- [Web Execution Bundles: Reproducible, Accurate, and Archivable Web Measurements](https://brave.com/research/reproduceable-and-accurate-web-measurements/), Florian Hantke, Peter Snyder, Hamed Haddadi, and Ben Stock, **USENIX 2025**
 - [Blocked Or Broken? Automatically Detecting When Privacy Interventions Break Websites](https://arxiv.org/abs/2203.03528), Michael Smith, Peter Snyder, Moritz Haller, Ben Livshits, Hamed Haddadi, Deian Stefan, **PETS 2022**
 - [Measuring the Privacy vs. Compatibility Trade-off in Preventing Third-Party Stateful Tracking](https://www.peteresnyder.com/static/papers/storage-policies-www-2022.pdf), Jordan Jueckstock, Peter Snyder, Shaown Sarker, Alexandros Kapravelos, Ben Livshits, **WWW 2022**
 - [SugarCoat: Programmatically Generating Privacy-Preserving, Web-Compatible Resource Replacements For Content Blocking](https://www.peteresnyder.com/static/papers/sugarcoat-ccs-2021.pdf), Michael Smith, Peter Snyder, Ben Livshits, Deian Stefan, **CCS 2021**
