@@ -179,4 +179,4 @@ Until a [built-in debugging interface](https://github.com/brave/brave-browser/is
 - `/home/<username>/.config/BraveSoftware/Brave-Browser-Beta/afalakplffnnnlkncjhbmahjfjhmlkal/<version>/1/debounce.json` on Linux
 - `/c/Users/.../AppData/Local/BraveSoftware/Brave-Browser-Nightly/User Data/afalakplffnnnlkncjhbmahjfjhmlkal/[version]/1/debounce.json` on Windows
 
-and then restart the browser profile.
+and then restart the browser profile passing `--bypass-component-contents-verifier` on the command line to disable [component integrity protection](https://github.com/brave/brave-browser/issues/42274).
