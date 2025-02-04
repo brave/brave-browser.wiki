@@ -60,14 +60,15 @@ _`Brave.Importer.ImporterSource.2`_ **[D]**
 
 ### How many bookmarks do you have?
 _`Brave.Core.BookmarkCount`_ **[D]** **[A]** **[iOS]**
-1. 0-5
+0. 0
+1. 1-5
 2. 6-20
 3. 21-100
 4. 101-500
 5. 501-1000
 6. 1001-5000
 7. 5001-10000
-9. More than 10000
+8. More than 10000
 
 ### How many open windows do you have?
 _`Brave.Core.WindowCount.2`_ **[D]**
