@@ -18,7 +18,7 @@ Submission of STAR-encoded reports is controlled by the `BraveP3AConstellation` 
 
 ## Metric attributes/metadata
 
-Metrics will include a preconfigured combination of one or more of the following attributes within the report:
+Each metric will have a preconfigured list of one or more of the following attributes to include within each report:
 
 - Browser version
 - Year of install
