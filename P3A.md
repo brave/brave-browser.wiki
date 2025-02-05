@@ -16,6 +16,22 @@ Metric reports encoded using the [STAR protocol](https://brave.com/privacy-updat
 
 Submission of STAR-encoded reports is controlled by the `BraveP3AConstellation` feature flag [added in 1.52](https://github.com/brave/brave-core/pull/14399) and enabled by default [in 1.62](https://github.com/brave/brave-core/pull/20264). Parallel submission of metrics without STAR is suppressed by the `BraveP3ATypicalJSONDeprecation` feature flag for weekly-cadence questions and `BraveP3AOtherJSONDeprecation` for others, [added in 1.62](https://github.com/brave/brave-core/pull/20788).
 
+## Metric attributes/metadata
+
+Metrics will include a preconfigured combination of one or more of the following attributes within the report:
+
+- Browser version
+- Year of install
+- Release channel (i.e. `release`, `beta`, etc.)
+- Platform (i.e. `winx64-bc`, `android-bc`)
+- Two-letter country code
+- Week of install
+- Platform without CPU architecture (i.e. `windows`, `macos`)
+- Region (i.e. `americas`)
+- Sub-region (i.e. `north-america`)
+- Installation ref code
+- Date of install
+
 ## Current Metrics
 
 **[D]** = supported on Desktop ([merged and enabled in 1.1.x](https://github.com/brave/brave-core/pull/3242))
