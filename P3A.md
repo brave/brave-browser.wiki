@@ -878,10 +878,13 @@ _`Brave.AIChat.ContextMenu.LastUsageTime`_  **[D]**
 3. 14 - 20 days ago
 4. 21 - 30 days ago
 
-### If you are included in the day zero experiment, how long ago did you install the browser?
-_`Brave.DayZero.A.InstallTime`_ or _`Brave.DayZero.B.InstallTime`_  **[D]** **[A]**
+### If you are included in the day zero experiment, which variant are you in?
+_`Brave.DayZero.Variant`_  **[D]** **[A]**
 
-Answers range from 0 to 30 days.
+0. A
+1. B
+2. C
+3. D
 
 ### As a "sidebar enabled" experiment participant, do you have Leo enabled?
 `Brave.AIChat.Enabled.SidebarEnabledA` **[D]**
