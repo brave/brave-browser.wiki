@@ -720,12 +720,14 @@ _`Brave.Rewards.MobileConversion`_ **[A]**
 1. Yes
 
 ### If you triggered the Rewards panel at least once as a Rewards user in the last 7 days, how many times did you trigger the panel?
-_`Brave.Rewards.MobilePanelCount`_ **[A]**
+_`Brave.Rewards.MobilePanelCount.2`_ **[A]**
 
-0. 1-5
-1. 6-10
-2. 11-50
-3. 51+
+0. 1
+1. 2
+2. 3-5
+3. 6-10
+4. 11-50
+5. 51+
 
 ### Did you view the WebTorrent page at least once this week?
 _`Brave.WebTorrent.UsageWeekly`_ **[D]**
@@ -762,12 +764,14 @@ _`Brave.AIChat.LastUsageTime`_ **[D]** **[A]**
 4. 21 - 30 days ago
 
 ### If you are Rewards user who opened the Rewards panel in the past week, how many times did you open it?
-_`Brave.Rewards.DesktopPanelCount`_ **[D]**
+_`Brave.Rewards.DesktopPanelCount.2`_ **[D]**
 
-0. 1-5
-1. 6-10
-2. 11-50
-3. 50+
+0. 1
+1. 2
+2. 3-5
+3. 6-10
+4. 11-50
+5. 51+
 
 ### If you are Rewards user who opened the Rewards page in the past month, how many times did you open it?
 _`Brave.Rewards.PageViewCount`_ **[D]** **[A]**
