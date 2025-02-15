@@ -30,7 +30,8 @@ Each metric will have a preconfigured list of one or more of the following attri
 - Region (i.e. `americas`)
 - Sub-region (i.e. `north-america`)
 - Installation ref code
-- Date of install
+- Date of install (only included up to 30 days after the installation date)
+- Date of first usage of relevant feature (only included up to 30 days after the first usage of the feature)
 
 ## Current Metrics
 
