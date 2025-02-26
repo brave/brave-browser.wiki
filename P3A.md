@@ -199,7 +199,7 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 
 0. Disabled
 1. Images only
-2. Images and videos
+2. Images and videos (iOS only)
 
 ### On the New Tab Page, did you click the Customize Settings icon?
 
