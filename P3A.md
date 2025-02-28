@@ -1044,6 +1044,81 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 
 1. Yes
 
+### If you used Leo for the first time this week, how many prompts did you submit in your first session?
+`Brave.AIChat.FirstChatPrompts` **[D]** **[A]**
+
+0. 1 (single prompt only)
+1. 2-3 turns
+2. 4-6 turns
+3. 7-10 turns
+4. 11+ turns
+
+### If you used Leo this week, what percentage of Leo sessions used chat history?
+`Brave.AIChat.ChatHistoryUsage` **[D]** **[A]**
+
+0. None
+1. Up to 1%
+2. 1-4%
+3. 5-10%
+4. 11-25%
+5. 26-50%
+6. 51-75%
+7. 76-100%
+
+### If you used Leo this week, what was the longest chat session duration this week?
+`Brave.AIChat.MaxChatDuration` **[D]** **[A]**
+
+0. Less than 1 minute
+1. 1-2 minutes
+2. 3-5 minutes
+3. 6-15 minutes
+4. 16-30 minutes
+5. 31-60 minutes
+6. Over 60 minutes
+
+### If you used Leo this week, what was the most-used context type this week?
+`Brave.AIChat.MostUsedContextSource` **[D]** **[A]**
+
+0. Text input via Omnibox
+1. Clicked conversation starter
+2. Summarized page
+3. Text input prompt including page context via Sidebar
+4. Text input prompt without page context via Sidebar
+5. Text input prompt entry via Full Page
+6. Used right-click action / quick action
+
+### If you used Leo this week, what percentage of chat sessions switched to Full Page view from Sidebar?
+`Brave.AIChat.FullPageSwitches` **[D]**
+
+0. Never switched to Full Page
+1. Less than 5%
+2. 6-25%
+3. 26-50%
+4. Greater than 50%
+
+### As a Leo user, did you ever use one of the conversation starters?
+`Brave.AIChat.UsedConversationStarter` **[D]** **[A]**
+
+1. Yes
+
+### If you used Leo for the first time in the past week, how many sessions ended due to hitting rate limits?
+`Brave.AIChat.RateLimitStops` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2-3
+3. 4-5
+4. 6+
+
+### If you used Leo this week, how many times did you encounter a context limit?
+`Brave.AIChat.ContextLimits` **[D]** **[A]**
+
+0. Never
+1. 1-2 times
+2. 3-5 times
+3. 6-10 times
+4. 11+ times
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
