@@ -72,7 +72,7 @@ The following is our automated schedule for creating and uploading builds to our
 - All dates are approximate and are subject to change.
 - `Migration Date` is also the cutoff date to add strings that need to be translated for the release. 
 - Updates will be released as requested only.
-- Brave releases tend to be on Wednesday's rather than Chromium's Tuesday releases due to waiting to see which version of Chromium goes out. Sometimes there's a newer Chromium version which Brave needs to add/spin up new RC builds which usually takes the entire day. Hence, Wednesday rather than Tuesday.
+- Brave releases tend to be on Wednesday's rather than Chromium's Tuesday releases. This is because we usually need to wait and see what version of Chromium Chrome releases with. Sometimes it's a newer version that hasn't yet been announced via https://chromereleases.googleblog.com so we need to update Brave and create new release candidates (RC) builds which usually takes the entire day. Hence releasing the new Chromium on Wednesday rather than Tuesday. We always want to be on the same Chromium version as Chrome.
 
 ### Number of days between each release on Release channel
 
