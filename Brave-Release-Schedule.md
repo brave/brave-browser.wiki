@@ -56,7 +56,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.73.x  |    131   | November 6, 2024    | November 13, 2024  | Release delayed. Originally scheduled to release on `November 12, 2024`. |
 | 1.74.x  |    132   | January 8, 2025     | January 15, 2025   | Release delayed. Originally scheduled to release on `January 14, 2025`. | 
 | 1.75.x  |    133   | January 29, 2025    | February 6, 2025   | Release delayed. Originally scheduled to release on `February 4, 2025`. |
-| 1.76.x  |    134   | February 26, 2025   | March 4, 2025      |                                            |
+| 1.76.x  |    134   | February 26, 2025   | March 5, 2025      | Release delayed. Originally scheduled to release on `March 4, 2025`. |
 | 1.77.x  |    135   | March 26, 2025      | April 1, 2025      |                                            |
 | 1.78.x  |    136   | April 23, 2025      | April 29, 2025     |                                            |
 | 1.79.x  |    137   | May 21, 2025        | May 27, 2025       |                                            |
@@ -72,6 +72,7 @@ The following is our automated schedule for creating and uploading builds to our
 - All dates are approximate and are subject to change.
 - `Migration Date` is also the cutoff date to add strings that need to be translated for the release. 
 - Updates will be released as requested only.
+- Brave releases tend to be on Wednesday's rather than Chromium's Tuesday releases due to waiting to see which version of Chromium goes out. Sometimes there's a newer Chromium version which Brave needs to add/spin up new RC builds which usually takes the entire day. Hence, Wednesday rather than Tuesday.
 
 ### Number of days between each release on Release channel
 
