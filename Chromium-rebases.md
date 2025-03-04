@@ -82,6 +82,21 @@ After they do, you will need to update brave-core to use the new toolchain:
 * For updates to the Mac hermetic toolchain, update `//brave/build/mac/download_hermetic_xcode.py`.
 * For updates to the Windows hermetic toolchain, update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
 
+### Rust toolchain
+
+To facilitate compiling Rust code into WebAssembly, Brave adds a Rust compilation target (`wasm32-unknown-unknown`) and a linker (`rust-lld`) to Chromium's Rust toolchain (under `src/third_party/rust-toolchain`). Since the entire Rust toolchain must be built against the same Clang and Rust revision, we have to recompile our Rust toolchain artifacts whenever Chromium folks change their Clang or Rust revision (or both). We attempt to download and install the Brave portion of the Rust toolchain the current checkout needs during sync, but if you're doing a Chromium bump, that package won't exist in AWS yet, and you'll get the error message:
+```
+If you see this error message, it means you're likely on the rebase team and doing a Chromium bump - please visit https://ci.brave.com/view/rust and use your branch to build the required Rust auxiliary package.
+```
+If you go to https://ci.brave.com/view/rust, you should see 4 CI jobs:
+- https://ci.brave.com/view/rust/job/brave-browser-rust-toolchain-aux-build-linux-x64
+- https://ci.brave.com/view/rust/job/brave-browser-rust-toolchain-aux-build-macos-arm64
+- https://ci.brave.com/view/rust/job/brave-browser-rust-toolchain-aux-build-macos-x64
+- https://ci.brave.com/view/rust/job/brave-browser-rust-toolchain-aux-build-windows-x64
+
+If you're on, say, Apple Silicon, you'll only need https://ci.brave.com/view/rust/job/brave-browser-rust-toolchain-aux-build-macos-arm64, but others on the Rebase team might be on other platforms, so it's best to trigger all 4 jobs at once.
+Once the new Rust packages are ready, sync should be able to pick them up and the corresponding hook should pass.
+
 ## Fix the build
 
 Do a build like normal, fix errors as they come up.
