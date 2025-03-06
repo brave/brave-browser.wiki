@@ -75,12 +75,15 @@ Do a commit for the updated source strings, `grd` files with the comment `Update
 * For Mac, check `mac_sdk_min` in `src/build/config/mac/mac_sdk_overrides.gni` for the SDK version, the comment above `MAC_BINARIES_TAG` and `MAC_MINIMUM_OS_VERSION` in `src/build/mac_toolchain.py` for the XCode version and the OS version.
 * For Windows check `MSVS_VERSIONS` in `src/build/vs_toolchain.py` (`CURRENT_DEFAULT_TOOLCHAIN_VERSION` in `src/build/win_toolchain.py` prior to C75) for Visual Studio versions.
 
-Update your toolchain (this is only needed if not using the hermetic toolchain, which should be rare). Alert dev-ops and CI teams on toolchain changes, so they can update and deploy the new hermetic toolchains. Note that we automated the process for updating the Mac hermetic toolchain, which can be run here: https://ci.brave.com/job/xcode-hermetic-toolchain-build/.
+Update your toolchain (this is only needed if not using the hermetic toolchain, which should be rare). Alert dev-ops, CI teams, and other Chromium developers at Brave on toolchain changes. Note that we automated the process for updating the hermetic toolchains and they can be run here:
 
-After they do, you will need to update brave-core to use the new toolchain:
+* For Mac, run https://ci.brave.com/job/xcode-hermetic-toolchain-build/.
+* For Windows, run https://ci.brave.com/job/windows-hermetic-toolchain-build/.
 
-* For updates to the Mac hermetic toolchain, update `//brave/build/mac/download_hermetic_xcode.py`.
-* For updates to the Windows hermetic toolchain, update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
+You also will need to update brave-core to use the new toolchain:
+
+* To update the Mac hermetic toolchain, update `//brave/build/mac/download_hermetic_xcode.py`.
+* To update the Windows hermetic toolchain, update `//brave/build/commands/lib/config.js` with the new toolchain hash as found in the relevant `https://ci.brave.com/job/windows-hermetic-toolchain-build` log file.
 
 ### Rust toolchain
 
