@@ -1119,6 +1119,15 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 3. 6-10 times
 4. 11+ times
 
+### How many times have you enabled split view in the past month?
+`Brave.SplitView.UsageMonthly` **[D]**
+
+0. 0
+1. 1-5
+2. 6-11
+3. 12-20
+4. 21+
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
