@@ -388,7 +388,7 @@ _`Brave.VPN.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 4) I'm a first time Brave VPN user this week and, yes, I enabled it again this week but not the following day
 
 ### Do you have Web Discovery Project enabled?
-_`Brave.Search.WebDiscoveryEnabled`_ **[D]**
+_`Brave.Search.WebDiscoveryEnabled`_ **[D]** **[A]**
 
 0) No
 1) Yes
