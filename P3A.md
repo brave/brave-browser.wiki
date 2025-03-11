@@ -145,7 +145,7 @@ _`Brave.P3A.SentAnswersCount`_ **[D]** **[A]**
 3. Between 5 and 9
 4. 10 or more
 
-### As a user not-opted in/opted-in to Rewards, how many times did you search last week?
+### As a user not opted-in/opted-in to Rewards, how many times did you search last week?
 `Brave.Omnibox.SearchCount.NonRewards`, `Brave.Omnibox.SearchCount.Rewards` or `Brave.Omnibox.SearchCount.RewardsWallet` **[D]**
 Note: we count only omnibox events that trigger a search.
 
@@ -1128,7 +1128,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 3. 12-20
 4. 21+
 
-### As a user not-opted in/opted-in to Rewards, how many pages did you load in the past week?
+### As a user not opted-in/opted-in to Rewards, how many pages did you load in the past week?
 `Brave.Core.PagesLoaded.NonRewards`, `Brave.Core.PagesLoaded.Rewards` or `Brave.Core.PagesLoaded.RewardsWallet` **[D]** **[A]**
 
 0. 0 pages
