@@ -146,7 +146,7 @@ _`Brave.P3A.SentAnswersCount`_ **[D]** **[A]**
 4. 10 or more
 
 ### How many times did you search last week?
-_`Brave.Omnibox.SearchCount.3`_ **[D]**
+`Brave.Omnibox.SearchCount.NonRewards`, `Brave.Omnibox.SearchCount.Rewards` or `Brave.Omnibox.SearchCount.RewardsWallet` **[D]**
 Note: we count only omnibox events that trigger a search.
 
 1. Never
@@ -1127,6 +1127,17 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 2. 6-11
 3. 12-20
 4. 21+
+
+### As a user with Brave as the default search engine, how many pages did you load in the past week?
+`Brave.Core.PagesLoaded.NonRewards`, `Brave.Core.PagesLoaded.Rewards` or `Brave.Core.PagesLoaded.RewardsWallet` **[D]** **[A]**
+
+0. 0 pages
+1. 1-10
+2. 11-50
+3. 51-100
+4. 101-500
+5. 501-1000
+6. Greater than 1000 pages
 
 ## New Tab Page Ad Metrics
 
