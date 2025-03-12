@@ -1139,6 +1139,16 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 5. 501-1000
 6. Greater than 1000 pages
 
+### What is your 'new tab page shows' setting?
+`Brave.NTP.DefaultPage` **[D]**
+
+0. Dashboard
+1. Blank
+2. Homepage: Brave Search
+3. Homepage: Google
+4. Homepage: DDG
+5. Homepage: other
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
