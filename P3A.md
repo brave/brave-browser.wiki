@@ -149,14 +149,14 @@ _`Brave.P3A.SentAnswersCount`_ **[D]** **[A]**
 `Brave.Omnibox.SearchCount.NonRewards`, `Brave.Omnibox.SearchCount.Rewards` or `Brave.Omnibox.SearchCount.RewardsWallet` **[D]**
 Note: we count only omnibox events that trigger a search.
 
-1. Never
-2. 1 to 5 times
-3. 6 to 10 times
-4. 11 to 20 times
-5. 21 to 50 times
-6. 51 to 100 times
-7. 101 to 500 times
-8. More than 500 times 
+0. Never
+1. 1 to 5 times
+2. 6 to 10 times
+3. 11 to 20 times
+4. 21 to 50 times
+5. 51 to 100 times
+6. 101 to 500 times
+7. More than 500 times 
 
 ### Which is your currently selected search engine? 
 _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
