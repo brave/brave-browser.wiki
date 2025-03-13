@@ -907,31 +907,6 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 2. C
 3. D
 
-### As a "sidebar enabled" experiment participant, do you have Leo enabled?
-`Brave.AIChat.Enabled.SidebarEnabledA` **[D]**
-
-1. Yes, as a free user
-2. Yes, as a premium user
-
-### As a "sidebar enabled" experiment participant, did you use Leo in the past day?
-`Brave.AIChat.UsageDaily.SidebarEnabledA` **[D]**
-
-1. Yes, as a free user
-2. Yes, as a premium user
-
-### As a "sidebar enabled" experiment participant, did you use Leo in the past week?
-`Brave.AIChat.UsageWeekly.SidebarEnabledA` **[D]**
-
-1. Yes, as a free user
-2. Yes, as a premium user
-
-### As a "sidebar enabled" experiment participant, did you change the Sidebar settings?
-`Brave.Sidebar.SettingChange.SidebarEnabledA` **[D]**
-
-0. No
-1. Yes, I changed Show Sidebar to "On mouse over"
-2. Yes, I changed Show Sidebar to "Never"
-
 ### Do you have the "forget me when I close this site" setting enabled?
 `Brave.Shields.ForgetFirstParty` **[D]** **[A]**
 
