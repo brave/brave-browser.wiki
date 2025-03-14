@@ -10,6 +10,10 @@ In all cases, the information is the same for **all users** and therefore, canno
 
 If Yandex is the default search engine, we add a `clid` parameter to search requests to indicate that they are coming from Brave. Our `clid` is assigned by Yandex, so it looks like a random number but is actually the same for all users on a platform. On Android, you would see `2423859` in the URL, and on desktop, you would see `2353835`.
 
+## Yahoo! JAPAN
+
+If Yahoo! Japan is the default search engine and a user enables search suggestions, the `appid` parameter is provided the the search suggestion API. The `appid` is assigned by Yahoo! Japan, so it looks like a random number but is actually the same for all users on a platform. Our `appid` is `dj00aiZpPXVyZmc2WDgzWnA5SSZzPWNvbnN1bWVyc2VjcmV0Jng9MTE-`
+
 ## X-Brave-Ads-Enabled header
 
 It helps the Brave Search backend to understand whether the requesting browser has Brave Rewards enabled. As such, the header `X-Brave-Ads-Enabled: 1` is added to navigation requests to Brave Search in non-private windows. Otherwise, the header is not added.
