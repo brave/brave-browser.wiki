@@ -1124,6 +1124,23 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 4. Homepage: DDG
 5. Homepage: other
 
+### If you used Speedreader in the past month, how many pages did you view in Speedreader in the past month?
+`Brave.Speedreader.PageViews`
+
+0. 1-5
+1. 5-10
+2. 10-20
+3. 20-30
+4. 30+
+
+### How many sites did you explicitly enable Speedreader for?
+`Brave.Speedreader.EnabledSites`
+
+0. None
+1. 1
+2. 2+
+3. All sites
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
