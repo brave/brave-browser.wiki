@@ -1,4 +1,4 @@
-Brave, and this goes for all widely-used browsers, needs to make network requests in order to fetch security and browser updates. The Brave browser also must fetch the latest tracker and ad blocking lists and resources that are required for Brave Shields, [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data), etc.
+Brave, and this goes for all widely-used browsers, needs to make network requests in order to fetch security and browser updates. The Brave browser also must fetch the latest tracker and ad blocking lists and resources that are required for Brave Shields, make [usage pings] unless the user opts out via settings (https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data), etc.
 
 We have [tests](https://github.com/brave/brave-core/blob/master/browser/net/brave_network_audit_allowed_lists.h) to ensure that the browser is not making unnecessary and privacy-harmful network requests and connections on start-up. We [proactively investigate](https://github.com/brave/brave-browser/issues/38058#issuecomment-2128256480) and stub out network requests, [especially to Google](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services-we-proxy-through-brave-servers).
 
@@ -11,5 +11,5 @@ The following requests are expected by default without the user opting into any 
 6. brave-core-ext.s3.brave.com (hosts Brave's components)
 7. redirector.brave.com (proxies requests to Google, see [commit](https://github.com/brave/brave-core/commit/d27c92c77ac072ca2ad1ac056101ac00ab84e4c4))
 8. updates.bravesoftware.com. (browser updates, done via Omaha/Sparkle)
-9. extensionupdater.brave.com (Chrome Web Store extensions installed by the user, proxied by us)
+9. extensionupdater.brave.com (a holdover we no longer need, not used; see [Issue 32296](https://github.com/brave/brave-browser/issues/32296))
 10. safebrowsing.brave.com (see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave))
