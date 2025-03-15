@@ -8,6 +8,6 @@ The following requests are expected by default without the user opting into any 
 5. componentupdater.brave.com (Chrome components which are needed in Brave too like the list of revoked TLS certificates, proxies update.googleapis.com so that we hide users' IP addresses from Google while fetching components)
 6. brave-core-ext.s3.brave.com (hosts Brave's components)
 7. redirector.brave.com (proxies requests to Google, see [commit](https://github.com/brave/brave-core/commit/d27c92c77ac072ca2ad1ac056101ac00ab84e4c4))
-8. updates.bravesoftware.com. (browser updates)
+8. updates.bravesoftware.com. (browser updates, done via Omaha/Sparkle)
 9. extensionupdater.brave.com (Chrome Web Store extensions installed by the user, proxied by us)
 10. safebrowsing.brave.com (see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave))
