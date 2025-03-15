@@ -2,7 +2,7 @@ Brave, and this goes for all widely-used browsers, needs to make network request
 
 We have [tests](https://github.com/brave/brave-core/blob/master/browser/net/brave_network_audit_allowed_lists.h) to ensure that the browser is not making unnecessary and privacy-harmful network requests and connections on start-up. We [proactively investigate](https://github.com/brave/brave-browser/issues/38058#issuecomment-2128256480) and stub out network requests, [especially to Google](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services-we-proxy-through-brave-servers).
 
-The following requests are expected by default without the user opting into any Brave features:
+The following requests are expected by default without the user opting into any Brave optional features:
 1. star-randsrv.bsg.brave.com (used for [STAR](https://brave.com/privacy-updates/19-star/), our privacy-preserving telemetry system)
 2. go-updater.brave.com (hosts manifests for Brave components including tracker & adblocker lists; the components are then downloaded from brave-core-ext.s3.brave.com. See the [repo](https://github.com/brave/go-update) for additional details)
 3. variations.brave.com (used for [Griffin](https://github.com/brave/brave-variations/))
