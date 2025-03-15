@@ -1,11 +1,12 @@
 Brave, like all browsers, needs to make network requests in order to fetch security and browser updates, fetch the latest tracker and ad blocking lists and resources that are required for Brave Shields, [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data), etc. We have [tests](https://github.com/brave/brave-core/blob/master/browser/net/brave_network_audit_allowed_lists.h) to ensure that the browser is not making unnecessary and privacy-harmful network requests and connections on start-up. We [proactively investigate](https://github.com/brave/brave-browser/issues/38058#issuecomment-2128256480) and stub out network requests, [especially to Google](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services-we-proxy-through-brave-servers).
 
-The following requests are expected on start-up:
+The following requests are expected by default without the user opting into any Brave features:
 1. star-randsrv.bsg.brave.com (used for [STAR](https://brave.com/privacy-updates/19-star/), our privacy-preserving telemetry system)
-2. go-updater.brave.com (used to ship filter & adblocker lists to clients)
+2. go-updater.brave.com (hosts manifests for Brave components like tracker & adblocker lists, the components are then downloaded from brave-core-ext.s3.brave.com)
 3. variations.brave.com (used for [Griffin](https://github.com/brave/brave-variations/))
 4. usage-ping.brave.com (used for [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data))
-5. componentupdater.brave.com (proxies update.googleapis.com so that we hide users' IP addresses from Google while fetching components)
+5. componentupdater.brave.com (Chrome components which are needed in Brave too like the list of revoked TLS certificates, proxies update.googleapis.com so that we hide users' IP addresses from Google while fetching components)
 6. brave-core-ext.s3.brave.com (hosts Brave's components)
-7. redirector.brave.com  
-8. updates.bravesoftware.com.
+7. redirector.brave.com (proxies requests to Google, see [commit](https://github.com/brave/brave-core/commit/d27c92c77ac072ca2ad1ac056101ac00ab84e4c4))
+8. updates.bravesoftware.com. (browser updates)
+9. extensionupdater.brave.com (Chrome Web Store extensions installed by the user, proxied by us)
