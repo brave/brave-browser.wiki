@@ -14,11 +14,7 @@ The accuracy of responses is not guaranteed, and may include inaccurate, mislead
 We recommend double-checking any Leo responses for accuracy. Please also provide feedback to us if you see anything concerning. To do so, click the menu next to Leo’s response and select the best option. 
 
 ### Privacy protections
-Leo is free to use and no user login or account is required. Leo does not collect identifiers such as your IP Address that can be linked to you. No personal data is retained by the AI model or any 3rd-party model providers. 
-
-Brave browser shares with the server your latest query, the context of your current conversation and, when the use case calls for it, the necessary context from the page you’re viewing (e.g. an article’s text, or a YouTube video’s transcript). Note that once a chat is closed all record of it is erased.
-
-See the privacy policy for more information. 
+See https://brave.com/privacy/browser/#brave-leo for more info.
 
 ### Are my conversations used for model training?
 No. Your conversations are not persisted and they are discarded immediately after a response has been generated.
