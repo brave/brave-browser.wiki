@@ -1,6 +1,6 @@
-Brave, and this goes for all widely-used browsers, needs to make network requests in order to fetch security and browser updates. The Brave browser also must fetch the latest tracker and ad blocking lists and resources that are required for Brave Shields, make [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) unless the user opts out via settings, etc.
+Brave, like all widely-used browsers, needs to make network requests in order to fetch security and browser updates. The Brave browser must also fetch the latest tracker and ad blocking lists and resources that are required for Brave Shields, make [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) unless the user opts out via settings, etc.
 
-We have [tests](https://github.com/brave/brave-core/blob/master/browser/net/brave_network_audit_allowed_lists.h) to ensure that the browser is not making unnecessary and privacy-harmful network requests and connections on start-up. We [proactively investigate](https://github.com/brave/brave-browser/issues/38058#issuecomment-2128256480) and stub out network requests, [especially to Google](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services-we-proxy-through-brave-servers).
+We have [network tests](https://github.com/brave/brave-core/blob/master/browser/net/brave_network_audit_allowed_lists.h) to ensure that the browser is not making unnecessary and privacy-harmful network requests and connections on start-up. We [proactively investigate](https://github.com/brave/brave-browser/issues/38058#issuecomment-2128256480) and stub out network requests, [especially to Google](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services-we-proxy-through-brave-servers).
 
 The following requests are expected by default without the user opting into any Brave optional features:
 1. `star-randsrv.bsg.brave.com` - used for [STAR](https://brave.com/privacy-updates/19-star/), our privacy-preserving telemetry system
@@ -10,6 +10,6 @@ The following requests are expected by default without the user opting into any 
 5. `usage-ping.brave.com` - used for [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data)
 6. `componentupdater.brave.com` - Chrome components which are needed in Brave too such as the list of revoked TLS certificates, proxies `update.googleapis.com` so that we hide users' IP addresses from Google while fetching components
 7. `redirector.brave.com` - proxies requests to Google, see [commit](https://github.com/brave/brave-core/commit/d27c92c77ac072ca2ad1ac056101ac00ab84e4c4)
-8. `updates.bravesoftware.com` - browser updates, done via Omaha/Sparkle
+8. `updates.bravesoftware.com` - browser updates, done via [Omaha/Sparkle](https://github.com/brave/brave-browser/wiki/Brave-omaha)
 9. `extensionupdater.brave.com` - a holdover we no longer need, not used; see [Issue 32296](https://github.com/brave/brave-browser/issues/32296)
 10. `safebrowsing.brave.com` - see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave)
