@@ -1125,7 +1125,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 5. Homepage: other
 
 ### If you used Speedreader in the past month, how many pages did you view in Speedreader in the past month?
-`Brave.Speedreader.PageViews`
+`Brave.Speedreader.PageViews` **[D]**
 
 0. 1-5
 1. 5-10
@@ -1134,7 +1134,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 4. 30+
 
 ### How many sites did you explicitly enable Speedreader for?
-`Brave.Speedreader.EnabledSites`
+`Brave.Speedreader.EnabledSites` **[D]**
 
 0. None
 1. 1
@@ -1142,7 +1142,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 3. All sites
 
 ### Do you have a Manifest v2 extension installed?
-`Brave.Extensions.ManifestV2`
+`Brave.Extensions.ManifestV2` **[D]**
 
 0. No
 1. Yes
