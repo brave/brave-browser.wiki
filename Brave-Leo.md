@@ -27,6 +27,9 @@ Yes, Leo now has access to live information. This is powered by our very own [Br
 ### What’s next for Brave Leo?
 In addition to incorporating live info, we’ll be making improvements to Leo’s accuracy and user experience. We hope to release Leo to all Brave browser users in the coming months.
 
+### Tab Organization
+On platforms where it is available, the Tab Organization with Leo feature allows Leo to automatically filter tabs by a selected topic. The titles and domains of currently-open tabs in non-private windows will be sent to Leo. Tab content and full URLs are not sent. BYOM is not currently supported; this feature uses Claude Sonnet for premium subscribers and Claude Haiku otherwise. This data is subject to [the Leo privacy policy](https://brave.com/privacy/browser/#brave-leo).
+
 # Versions
 
 * 0.2 - MVP
