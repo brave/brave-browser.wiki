@@ -170,6 +170,8 @@ _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
 6. Yandex
 7. Ecosia
 8. Brave Search
+9. Daum
+10. Naver
 
 ### Is crash reporting enabled?
 Note: Records the corresponding preference (`"Help improve Brave's features and performance
