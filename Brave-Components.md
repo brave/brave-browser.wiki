@@ -17,7 +17,7 @@ You can check the list of components installed in Brave Browser by navigating to
 
 | Component                 | Supported By Brave     | Component ID  | What it does  | Repo          | Comments      |
 | ------------------------- | ---------------------- | ------------- | ------------- | ------------- | ------------- |
-| Autofill States Data      | No           | AutofillStates | Contains a mapping of acronyms of state names in different countries to the full names. Helps ease autofilling of state data. | |   |               |
+| Autofill States Data      | No           | eeigpngbgcognadeebkilcpcaedhellh | Contains a mapping of acronyms of state names in different countries to the full names. Helps ease autofilling of state data. | |   |               |
 | Brave Ad Block Updater    | Yes | iodkpdagapdfkphljnddpjlldadblomo | Contains Brave's default adblock lists | https://github.com/brave/brave-core-crx-packager | Component ID "mined" to include the substring `adblo` |
 | Brave Ad Block List Catalog    | Yes | gkboaolpopklhgplhaaiboijnklogmbc | Enumerates all Brave's supported regional list components | https://github.com/brave/adblock-resources/tree/master/filter_lists/list_catalog.json |  |
 | Brave Ad Block Resources Library    | Yes | mfddibmblmbccpadfndgakiopmmhebop | Enumerates all Brave's default resource replacements and scriptlets for adblocking | https://github.com/brave/adblock-resources, https://github.com/brave/uBlock |
