@@ -40,7 +40,7 @@ You can check the list of components installed in Brave Browser by navigating to
 | NTP Super Referral      | Yes           | | Updates the NTP Super Referral image assets | https://github.com/brave/brave-core-crx-packager/blob/master/scripts/packageNTPSuperReferrerComponent.js |
 | NTP Super Referral mapping table | Yes           | | Manage NTP SR mapping table (promo code and NTP SR Component id | https://github.com/brave/brave-core-crx-packager/blob/master/scripts/packageNTPSuperReferrerMappingTableComponent.js|
 | Origin Trials      | No           | OriginTrials | Metadata for origin trials |               |
-| Safety Tips      | Yes         | SafetyTips | Protobuf of domains for client side lookalike URL detection | | |
+| Safety Tips      | Yes         | jflookgnkcckhobaglndicnbbgbonegd | Protobuf of domains for client side lookalike URL detection | | |
 | Subresource Filter Rules      | No           | Subresource Filter | Contains rules to block websites which don’t follow the better Ads Standard. Its often used to block phishing domains |               |
 | Widevine      | Yes           | oimompecagnajdejgnnjijobebaeigek | Widevine’s DRM solution provides the capability to license, securely distribute and protect playback of content on any consumer device |           |
 | youtubedown.js | Yes           | | Used to get [playlist-component](https://github.com/brave/playlist-component) | https://github.com/brave/brave-core-crx-packager/blob/master/scripts/packageYoutubedown.js |
