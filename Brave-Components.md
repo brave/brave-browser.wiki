@@ -27,7 +27,7 @@ You can check the list of components installed in Brave Browser by navigating to
 | Brave SpeedReader Updater      | Yes           | jicbkmdloagakknpihibphagfckhjdih | Maintains data files to support Brave Speedreader | https://github.com/brave-experiments/SpeedReader | |
 | Brave Tor Client Updater      | Yes           | cldoidikboihgcjfkhdeidbpclkineef<br/> cpoalefficncklhjfpglfiplenlpccdb<br/>    biahpgbdmdkfgndcmfiipgcebobojjkp<br/>  | Contains the Brave Tor client required to support Tor windows | https://github.com/brave/tor_build_scripts/ |
 | Brave User Model Installer      | Yes           | kkjipiepeooghlclkedllogndmohhnhi | Maintains data files to support Brave Ads  | https://github.com/brave/brave-core-crx-packager/blob/master/scripts/packageClientModelParameterComponent.js | |
-| Certificate Error Assistant      | Yes           | SSLErrorAssistant | Helps fix errors in misconfigured SSL certificates | | |
+| Certificate Error Assistant      | Yes           | giekcmmlnklenlaomppkphknjmnnpneh | Helps fix errors in misconfigured SSL certificates | | |
 | CRLSet      | Yes           | hfnkpimlhhgieaddgfemjhofmfblmnib | Maintains a list of websites with bad certificates so that users can be protected from harmful websites  |               |
 | Crowd Deny      | Yes          | Crowd Deny | Revokes all permissions for sites in the list | | |
 | Federated Learning of Cohorts      | No           | Floc | Has data to support FLOC | | This feature has significant privacy risks and should not be enabled in Brave |
