@@ -29,7 +29,7 @@ You can check the list of components installed in Brave Browser by navigating to
 | Brave User Model Installer      | Yes           | kkjipiepeooghlclkedllogndmohhnhi | Maintains data files to support Brave Ads  | https://github.com/brave/brave-core-crx-packager/blob/master/scripts/packageClientModelParameterComponent.js | |
 | Certificate Error Assistant      | Yes           | giekcmmlnklenlaomppkphknjmnnpneh | Helps fix errors in misconfigured SSL certificates | | |
 | CRLSet      | Yes           | hfnkpimlhhgieaddgfemjhofmfblmnib | Maintains a list of websites with bad certificates so that users can be protected from harmful websites  |               |
-| Crowd Deny      | Yes          | Crowd Deny | Revokes all permissions for sites in the list | | |
+| Crowd Deny      | Yes          | ggkkehgbnfjpeggfpleeakpidbkibbmn | Revokes all permissions for sites in the list | | |
 | Federated Learning of Cohorts      | No           | Floc | Has data to support FLOC | | This feature has significant privacy risks and should not be enabled in Brave |
 | File Type Policies      | Yes           | FileTypePolicies<br/> khaoiebndkojlmppeemjhbpbandiljpe | List of file extensions and how they are handled in download protection | | This is used by Safe Browsing |
 | Hyphenation | Yes           | Hyphenation | |  Data that assists css-hyphens in chromium  | |
