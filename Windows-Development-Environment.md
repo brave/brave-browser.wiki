@@ -8,14 +8,9 @@ Before you begin, make sure your system satisfies the [system requirements](http
 
 ## Visual Studio
 
-Install [Visual Studio Community 2022](https://visualstudio.microsoft.com/downloads/).
-Follow guidance from the ["Visual Studio" section](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#visual-studio) of the Chromium Windows build instructions.
+Install [Visual Studio Community 2022](https://visualstudio.microsoft.com/downloads/) Update 17.8.3, following the instructions in the ["Visual Studio" section](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#visual-studio) of the Chromium Windows build instructions. Later versions will probably work, too. The Windows 11 SDK mentioned in Chromium's documentation also works on Windows 10.
 
-## Windows 11 SDK
-
-[Install Windows 11 SDK 10.0.22621.0](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/). (VS 2022 installer does not include this version). Even if you have Windows 10, this SDK will work great. You can see the [supported versions of Windows in the notes here](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/#supported-operating-systems).
-
-See also https://github.com/google/omaha/blob/main/doc/DeveloperSetupGuide.md#currently-the-supported-toolchain-is-visual-studio-2019-update-161110-and-windows-sdk-100220000
+For Visual Studio and Windows SDK versions also see https://github.com/google/omaha/blob/main/doc/DeveloperSetupGuide.md#currently-the-supported-toolchain-is-visual-studio-2019-update-161110-and-windows-sdk-100220000.
 
 ## Git
 If you need to clone `brave-core` or another repo on Windows, you can install Git from https://git-scm.com/downloads. Do not use the version included in `depot_tools`, since it's incompatible with the `brave` patching system.
