@@ -1149,6 +1149,15 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 0. No
 1. Yes
 
+### If you have a VPN subscription, how long was your total VPN usage time over the past week compared to your total browser usage time in the past week?
+`Brave.VPN.ConnectedDuration` **[D]**
+
+0. 0%
+1. Above 0%, below 0.5%
+2. 0.5% - 5%
+3. 5% - 33%
+4. 33%+
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
