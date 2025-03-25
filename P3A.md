@@ -172,6 +172,7 @@ _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
 8. Brave Search
 9. Daum
 10. Naver
+11. Yahoo Japan
 
 ### Is crash reporting enabled?
 Note: Records the corresponding preference (`"Help improve Brave's features and performance
