@@ -18,7 +18,7 @@
 ### Goal
 
 * Given a Brave user observes an advertisement, provide a channel for "confirming" said viewing without revealing to Brave the particular user involved.
-* Upon receiving a valid confirmation, grant the user a redeemable payment token that is worth ~70% of the observation price charged to the advertiser.
+* Upon receiving a valid confirmation, grant the user a redeemable payment token in the case of eligible ad types.
 * Allow a user to redeem their payment tokens, this redemption should be unlinkable to the original confirmation events.
 * Pay out for redeemed tokens on-demand after offering a notification to the user to claim their earnings.
 * Prevent double spend attacks by ensuring each payment token can be spent at most once.
