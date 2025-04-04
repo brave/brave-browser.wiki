@@ -430,3 +430,25 @@ _`Brave.Webcompat.UISource`_ **[D]** **[A]**
 0. No
 1. Yes, I changed Show Sidebar to "On mouse over"
 2. Yes, I changed Show Sidebar to "Never"
+
+
+### If you’re a Brave Rewards user with a custodial account linked, is your Auto-Contribute feature ON?
+_`Brave.Rewards.AutoContributionsState.3`_ **[D]** **[A]**
+0. No
+1. Yes
+
+### If you created a wallet within the last week, did you make a deposit this week?
+_`Brave.Wallet.NewUserBalance`_ **[D]** **[A]**
+
+1) Yes
+
+### How you used the wallet in the past day?
+_`Brave.Wallet.UsageDaily`_ **[D]** **[A]**
+
+1. Yes
+
+### Do you have cookie consent notice blocking enabled?
+_`Brave.Shields.CookieListEnabled`_ **[D]** **[A]** **[iOS]**
+
+0. No
+1. Yes
