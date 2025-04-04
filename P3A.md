@@ -120,11 +120,6 @@ _`Brave.Rewards.WalletBalance.3`_ **[D]** **[A]**
 4. 10-50 BAT, excluding grants
 5. Over 50 BAT, excluding grants~~
 
-### If you’re a Brave Rewards user with a custodial account linked, is your Auto-Contribute feature ON?
-_`Brave.Rewards.AutoContributionsState.3`_ **[D]** **[A]**
-0. No
-1. Yes
-
 ### Have you enabled sync?
 _`Brave.Sync.Status`_ **[D]**
 1. No
@@ -235,11 +230,6 @@ _* Refers to the issue whereby stats won't be reset or updated if the correspond
 
 ### Have you used the wallet in this month?
 _`Brave.Wallet.UsageMonthly`_ **[D]** **[A]**
-
-1. Yes
-
-### How you used the wallet in the past day?
-_`Brave.Wallet.UsageDaily`_ **[D]** **[A]**
 
 1. Yes
 
@@ -395,12 +385,6 @@ _`Brave.Search.WebDiscoveryEnabled`_ **[D]** **[A]**
 
 0) No
 1) Yes
-
-### Do you have cookie consent notice blocking enabled?
-_`Brave.Shields.CookieListEnabled`_ **[D]** **[A]** **[iOS]**
-
-0. No
-1. Yes
 
 ### How many unique domains did you load in the past week?
 _`Brave.Core.DomainsLoaded`_ **[D]** **[A]**
@@ -577,11 +561,6 @@ _`Brave.Wallet.OnboardingConversion.3`_ **[D]** **[A]**
 2) During "recovery phrase" steps
 3) Completed onboarding after completing "recovery phrase" steps
 4) Completed onboarding after skipping "recovery phrase" steps
-
-### If you created a wallet within the last week, did you make a deposit this week?
-_`Brave.Wallet.NewUserBalance`_ **[D]** **[A]**
-
-1) Yes
 
 ### As a user with vertical tabs enabled, what is the max amount of open tabs this week?
 _`Brave.VerticalTabs.OpenTabs`_ **[D]**
