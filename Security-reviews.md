@@ -12,7 +12,7 @@ If a code change (pull request, commit, etc.) satisfies ANY of the following, it
 8. [Browser-only] It adds a new extension that is built-in or has special privileges in Brave.
 9. It changes any security/privacy messaging in our products (warning messages, security icons, etc.) or introduces non-trivial changes to any security/privacy-related UI elements, such as the URL bar (which displays security state and origin), the certificate viewer, interstitial pages, devtools, and shields.
 10. It adds a new channel or modifies an existing channel for distributing software produced by Brave, including software updates.
-11. [Browser-only] It has to do with a new window API. Please see https://docs.google.com/document/d/1BfJbLCvwToPqXHzsKqQgDuluwVDtGhzFR1BclqVzqaA/edit first.
+11. [Browser-only] It has to do with a new window API. Please see https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist#window-api-injections first.
 12. [Browser-only] Adds any "content scripts" which run in the main world or an isolated world, AKA any scripts which interact with in-page JavaScript.
 13. It adds a new way of collecting data from A/B tests (not through Griffin or Crash Reports).
 14. It saves data on a user's device and/or later retrieves it for purposes that are not strictly necessary (such as analytics). Further guidance on this is coming but please message Yan/Pat in the meantime if you need clarity.
