@@ -70,3 +70,56 @@ bundletool install-apks --apks=out/android_Debug_x86/apks/Bravex86.apks
 # Other debugging instructions for Android
 
 https://chromium.googlesource.com/chromium/src/+/master/docs/android_debugging_instructions.md
+
+# Working with [WSL](https://learn.microsoft.com/en-us/windows/wsl/)(Windows Subsystem for Linux) on Windows
+
+This document provides helpful links and guidance for working with WSL (Windows Subsystem for Linux) when developing Android apps on Windows.
+
+## WSL Installation
+- Set up WSL by following the official Microsoft guide:  
+  [Microsoft Docs - WSL Setup](https://docs.microsoft.com/en-us/windows/wsl/setup/environment)
+
+## Easier ADB Integration on WSL2
+
+You can simplify ADB usage in WSL2 by leveraging the Windows-installed ADB executable.
+
+Assuming ADB is installed on Windows and located at:
+```
+/mnt/c/platform-tools/adb.exe
+```
+
+And your WSL2 ADB path is:
+```
+/usr/bin/adb
+```
+
+You can back up the WSL2 ADB and create a symbolic link to the Windows version:
+
+```bash
+# Backup existing ADB
+sudo mv /usr/bin/adb /usr/bin/adb_bk
+
+# Link Windows ADB into WSL
+sudo ln -s /mnt/c/platform-tools/adb.exe /usr/bin/adb
+```
+## Opening Projects in WSL
+- Use editors like Sublime Text or VSCode directly with WSL:
+  - [Open Projects with Sublime/VSCode in WSL - lempjs.com](https://www.lempjs.com/how-to-open-project-with-sublime-vscode-in-wsl/)
+
+### Fixing VSCode Indexing in WSL
+
+If you're using VSCode and indexing for the WSL project is not working, follow these steps:
+
+1. Press `Ctrl + Shift + P`
+2. Search for `settings json`
+3. Select `Preferences: Open Remote Settings (JSON) (WSL:Ubuntu)`
+4. Add the following to the settings JSON:
+```json
+{
+  "search.useIgnoreFiles": false,
+  "search.useGlobalIgnoreFiles": false,
+  "search.followSymlinks": true
+}
+```
+5. Relaunch VSCode to apply the changes.
+
