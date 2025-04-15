@@ -6,7 +6,7 @@
 
 Note:
 
-The iOS build used to be found in a separate [brave-ios](https://github.com/brave/brave-ios) repo. This is now not the case, and you will find the same code in `src/brave/ios/brave-ios`. **Only Swift code that is built with Xcode should be added to this folder**. All other code should use GN and exist in the appropriate folders outside of `brave-ios`.
+The iOS build used to be found in a separate [brave-ios](https://github.com/brave/brave-ios) repo. This is not the case anymore, and you will find the same code in [`src/brave/ios/brave-ios`](https://github.com/brave/brave-core/tree/master/ios/brave-ios). **Only Swift code that is built with Xcode should be added to this folder**. All other code should use GN and exist in the appropriate folders outside of `brave-ios`.
 
 # Building
 
