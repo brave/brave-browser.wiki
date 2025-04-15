@@ -2,13 +2,11 @@
 
 You will need the prerequisites below to build Brave on macOS 10.15+.
 
-macOS SDK 15.2 is needed as per https://source.chromium.org/chromium/chromium/src/+/main:build/config/mac/mac_sdk.gni;l=50. This is bundled with Xcode 16.2 for example as per https://xcodereleases.com
+macOS SDK 15.4 is needed as per https://source.chromium.org/chromium/chromium/src/+/main:build/config/mac/mac_sdk.gni;l=50. This is bundled with Xcode 16.3 for example as per https://xcodereleases.com
 
 There are additional details in the Chromium build system requirements at https://chromium.googlesource.com/chromium/src/+/lkgr/docs/mac_build_instructions.md#system-requirements (do not follow any of the instructions after system requirements):
 
 - Node.js v20 - `brew install nvm` and `nvm install v20 && nvm alias default v20 && nvm use default`
-
-- Python - 2.7 and 3+ - **Note:** On macOS 12.3 and higher Python 2.7 is no longer included by default and you will have to [install it manually](https://www.python.org/downloads/release/python-2718/) or `brew install python3`
 
 # Other tips
 
