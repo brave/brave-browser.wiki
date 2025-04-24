@@ -1145,7 +1145,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 1. Yes, as a free user
 2. Yes, as a premium user
 
-### As a Leo and Tab Focus Mode user, how many Tab Focus Mode sessions did you engage in, in the past week?
+### As a Tab Focus Mode user, how many Tab Focus Mode sessions did you engage in, in the past week?
 `Brave.AIChat.TabFocus.SessionCount` **[D]**
 
 0. 1 session
@@ -1154,7 +1154,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 3. 11-20 sessions
 4. More than 20 sessions
 
-### As a Leo and Tab Focus Mode user, when was the last time that you used Tab Focus Mode? (nebula only)
+### As a Tab Focus Mode user, when was the last time that you used Tab Focus Mode? (nebula only)
 `Brave.AIChat.TabFocus.LastUsageTime` **[D]**
 
 1. Within the last 6 days
@@ -1164,7 +1164,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 5. 28-59 days ago
 6. 60 days ago or more
 
-### As a Leo and Tab Focus Mode user, what was the average amount of tabs per group in the past week?
+### As a Tab Focus Mode user, what was the average amount of tabs per group in the past week?
 `Brave.AIChat.TabFocus.AvgTabCount` **[D]**
 
 0. 1-5 tabs
@@ -1173,7 +1173,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 3. 26-50 tabs
 4. More than 50 tabs
 
-### As a Leo and Tab Focus Mode user, what was the greatest amount of tabs for a given group in the past week?
+### As a Tab Focus Mode user, what was the greatest amount of tabs for a given group in the past week?
 `Brave.AIChat.TabFocus.MaxTabCount` **[D]**
 
 0. 1-5 tabs
