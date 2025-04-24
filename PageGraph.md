@@ -1,3 +1,7 @@
+**Note (April 24, 2025):** Recent builds of PageGraph are broken in Brave Nightly. We are working on this and hope to have PageGraph functionality fixed in nightly, beta and stable builds with in the next week or two. In the meantime, older public Brave builds continue to work fine (our crawling is using [Beta release 1.74.11](https://github.com/brave/brave-browser/releases/tag/v1.74.11)).
+
+***
+
 PageGraph is a research project developed by Brave to instrument Brave browser, blink and v8, to allow for complete attribution of document modifications, network requests, script execution, and privacy-relevant Web API accesses.
 
 PageGraph is included in all builds of Brave starting with version 1.46, though enabling it requires passing some command line arguments. The easiest way to run PageGraph is to use [`pagegraph-crawl`](https://github.com/brave-experiments/pagegraph-crawl/) tools and scripts, which automate enabling PageGraph in Brave, launching Brave, and recording the resulting graph files.
