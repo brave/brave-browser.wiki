@@ -1188,6 +1188,12 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 0. No
 1. Yes
 
+### Do you have an installed extension that is listed on the Manifest V2 settings page?
+`Brave.Extensions.SelectManfestV2`
+
+0. No
+1. Yes
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
