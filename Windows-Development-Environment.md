@@ -13,20 +13,18 @@ Install [Visual Studio Community 2022](https://visualstudio.microsoft.com/downlo
 For Visual Studio and Windows SDK versions also see https://github.com/google/omaha/blob/main/doc/DeveloperSetupGuide.md#currently-the-supported-toolchain-is-visual-studio-2019-update-161110-and-windows-sdk-100220000.
 
 ## Git
-If you need to clone `brave-core` or another repo on Windows, you can install Git from https://git-scm.com/downloads. Do not use the version included in `depot_tools`, since it's incompatible with the `brave` patching system.
 
-After you have Git on your machine, please configure it according to the ["Get the Code" section](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#get-the-code) of the Chromium Windows build instructions, specifically all of the `git config --global` commands.
+If you need to clone `brave-core` or another repo on Windows, install Git (version 2.41 or higher) from https://git-scm.com/downloads. Do not use the version of Git included in `depot_tools`, since it's incompatible with Brave's patching system.
 
-Git is included in `depot_tools`. At the moment, there are known issues calling out to Git if your system has the version from `depot_tools` PATH'ed.
+After installing Git, configure it according to the ["Get the Code" section](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#get-the-code) of the Chromium Windows build instructions, paying specific attention to the `git config --global` commands.
 
-## Node
+## Node.js
 
-Install Node.js v20 from https://nodejs.org/.
+Install Node.js v20 from https://nodejs.org/. In general, the Brave development environment expects and supports only the LTS version of Node.js.
 
 ## Python
 
-If you don't already have a system version of Python, you can get version 3 from https://www.python.org/downloads/windows/.
-When doing the build, the version from `depot_tools` is used. Some legacy scripts are using Python 2.7.
+Install Python v3 from https://www.python.org/downloads/windows/. When building, the system uses the `depot_tools` version of Python. Some legacy scripts require Python 2.7.
 
 Python is included in `depot_tools`. At the moment, there are known issues calling out to Python if your system has the version from `depot_tools` PATH'ed.
 
@@ -36,11 +34,11 @@ Now you are ready to follow the next step of the build instructions in the [[wik
 
 ## Build Acceleration
 
-Internal developers can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
+Developers who work at Brave can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
 
 ## Build Configuration
 
-Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about setting up `.env` build configuration.
+Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about configuring your `.env` for building Brave.
 
 # Running Brave
 
@@ -48,14 +46,14 @@ It's always best to run Brave from a standard `cmd.exe` shell or via Windows Exp
 
 # Troubleshooting
 
-The upstream documentation for [Checking out and Building Chromium on Windows](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) have a lot of useful information on configuring Windows, resolving common problems, speeding up builds, etc.
+The upstream documentation for [Checking out and Building Chromium on Windows](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) has a lot of useful information on configuring Windows, resolving common problems, speeding up builds, etc.
 
 ## Clone the Brave repository to `C:\`
 
 We recommend cloning the `brave-browser` Git repository to the top level of your `C:\` drive because:
 
-- Some developers have encountered problems with paths exceeding 256 chars when the repository is cloned to a subdirectory.
-- Some developers have encountered problems with paths that contain spaces (e.g. the path to your home directory, if your username contains spaces) and some of Chromium's build tools.
+- Some developers have encountered problems with paths exceeding 256 chars when cloning the repository to a subdirectory.
+- Some developers have encountered problems with paths that contain spaces (e.g., the path to your home directory, if your username contains spaces, etc.) and some of Chromium's build tools.
 
 ## Why is my build slow?
 
