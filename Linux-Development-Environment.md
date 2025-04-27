@@ -4,9 +4,9 @@ Before you begin, ensure your system satisfies the [system requirements](https:/
 
 # Install additional build dependencies
 
-You will need Git, Python 3 and Node.js v20. You may need to make `python3` the default if Python 2.7 is default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
+You will need Git v2.41+, Python 3, and Node.js v20. You may need to make `python3` the default if Python 2.7 is the default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
 
-If you are using Ubuntu, additionally install:
+If you are using Ubuntu, also install:
 
 ```
 apt-get install build-essential python-setuptools python3-distutils
@@ -18,16 +18,16 @@ You are now ready to clone and initialize this repo. After `npm run init` is fin
 ./src/build/install-build-deps.sh # for Linux
 ```
 
-You might also want to try `./src/build/install-build-deps.sh --unsupported` if above command gives an error about using a non supported Linux distribution. 
+You might also want to try `./src/build/install-build-deps.sh --unsupported` if the above command displays an error about using a non-supported Linux distribution. 
 
 # Build Acceleration
 
-Internal developers can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
+Developers who work at Brave can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
 
 # Build Configuration
 
-Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about setting up `.env` build configuration.
+Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about configuring your `.env` for building Brave.
 
 # Troubleshooting
 
-Check out the upstream [Checking out and building Chromium on Linux](https://chromium.googlesource.com/chromium/src/+/main/docs/linux/build_instructions.md) docs before filing an issue.
+Please check upstream [Checking out and building Chromium on Linux](https://chromium.googlesource.com/chromium/src/+/main/docs/linux/build_instructions.md) build instructions before filing an issue.
