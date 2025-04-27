@@ -4,7 +4,7 @@ Before you begin, ensure your system satisfies the [system requirements](https:/
 
 # Install additional build dependencies
 
-You will need Git, Python 3 and Node.js v20. You may need to make `python3` the default if Python 2.7 is default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
+You will need Git v2.41+, Python 3 and Node.js v20. You may need to make `python3` the default if Python 2.7 is default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
 
 If you are using Ubuntu, additionally install:
 
@@ -22,22 +22,22 @@ You might also want to try `./src/build/install-build-deps.sh --unsupported` if 
 
 # Build Acceleration
 
-Internal developers can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
+Developers who work at Brave can find more information on remote build execution [here](https://github.com/brave/devops/wiki/Remote-Build-Execution)
 
 # Build Configuration
 
-Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about setting up `.env` build configuration.
+Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about configuring your `.env` for building Brave.
 
 # Troubleshooting
 
-Check out the upstream [Checking out and building Chromium for Android on Linux](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_build_instructions.md) docs before filing an issue.
+Please check upstream [Checking out and building Chromium for Android on Linux](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_build_instructions.md) build instructions before filing an issue.
 
 ## Known issues
-On debug build for Android lint may crash with error `java.lang.OutOfMemoryError: Java heap space`. Solution is to set environment variable `export JAVA_OPTS="-Xmx10G -Xms1G"`.
+On debug build for Android lint may crash with error `java.lang.OutOfMemoryError: Java heap space`. The solution is to set the following environment variable `export JAVA_OPTS="-Xmx10G -Xms1G"`.
 
 # Making debug build for Android
 
-In order to make sure output format is apk, add `--target_android_output_format=apk` to build command:
+In order to make sure the output format is apk, add `--target_android_output_format=apk` to build command:
 ```
 npm run build -- Debug --target_os=android --target_arch=arm --target_android_output_format=apk
 ```
