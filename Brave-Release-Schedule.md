@@ -42,8 +42,8 @@ The following is our automated schedule for creating and uploading builds to our
 | `Beta`| 04:00 UTC (8pm PST/11pm EST) | Monday, Wednesday, Friday | android linux-x64 macos-x64 macos-arm64 windows-x64 | no |
 | `Beta`| 04:00 UTC (8pm PST/11pm EST) | Tuesday, Thursday | all | yes |
 | `Nightly`| 12:00 UTC (4am PST/7am EST)| Monday - Friday| all, except android | yes |
-| `Nightly`| 12:00 UTC (4am PST/7am EST)| Monday, Wednesday, Friday| android | yes |
-| `Nightly`| 12:00 UTC (4am PST/7am EST)| Tuesday, Thursday | android | no |
+| `Nightly`| 12:00 UTC (4am PST/7am EST)| Monday, Thursday | android | yes |
+| `Nightly`| 12:00 UTC (4am PST/7am EST)| Tuesday, Wednesday, Friday | android | no |
 | `Nightly`| 16:00 UTC (8am PST/11am EST)| Monday - Friday| android linux-x64 macos-x64 macos-arm64 windows-x64 | no |
 | `Nightly`| 00:00 UTC (4pm PST/7pm EST)| Monday - Friday| android linux-x64 macos-x64 macos-arm64 windows-x64 | no |
 ---
