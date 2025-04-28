@@ -15,6 +15,12 @@ There're few options you may find useful:
 If you need to configure some upstream checks, i.e. disable or add a file filter, please use:
 [chromium_presubmit_config.json5](https://github.com/brave/brave-core/blob/master/chromium_presubmit_config.json5).
 
+
+## When to run presubmit checks
+Please run presubmit checks locally before pushing changes to PR. `ERRORS` must be fixed, `Warnings` should be fixed if you can. `Messages` usually highlight something to be aware of, so please read them.
+
+Presubmit checks are also run by CI for every PR. `ERRORS` will block PR merge, `Warnings` will appear in PR's comments and reviewer most likey will ask you to fix them.
+
 ## Available checks
 #### Brave checks
 * license header check
