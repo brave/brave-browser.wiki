@@ -1,5 +1,8 @@
 Here are some tips for developing Brave. Add yours here as well!
 
+## Presubmit checks
+Please run presubmit checks `npm run presubmit` before pushing to PR. Make sure `ERRORS` and `Warnings` are fixed. More details in [Presubmit checks](https://github.com/brave/brave-browser/wiki/Presubmit-checks#when-to-run-presubmit-checks)
+
 ## Coding style
 
 `brave-core` follows the [Chromium style guide](https://google.github.io/styleguide/cppguide.html). In short:
