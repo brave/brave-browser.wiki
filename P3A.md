@@ -1189,7 +1189,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 1. Yes
 
 ### Do you have an installed extension that is listed on the Manifest V2 settings page?
-`Brave.Extensions.SelectManfestV2`
+`Brave.Extensions.SelectManifestV2`
 
 0. No
 1. Yes
