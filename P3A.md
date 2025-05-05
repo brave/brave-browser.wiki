@@ -1194,6 +1194,16 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 0. No
 1. Yes
 
+### Have you used the “24 hours”  lifetime on permission prompts in the past day?
+`Brave.PermissionLifetime.24Hours`
+
+1. Yes
+
+### Have you used the “1 week” lifetime on permission prompts in the past week?
+`Brave.PermissionLifetime.7Days`
+
+1. Yes
+
 ## New Tab Page Ad Metrics
 
 Metrics are reported for New Tab Page ad interactions, for those who are not opted into Brave Rewards. Three event types are reported for each ad campaign, on a daily basis:
