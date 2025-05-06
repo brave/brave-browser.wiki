@@ -118,7 +118,12 @@ sudo ln -s /mnt/c/platform-tools/adb.exe /usr/bin/adb
    adb nodaemon server -a
    ```
 
-2. Add the following line to your WSL shell configuration file (e.g., `~/.bashrc`):
+2. Allow ADB through Windows Firewall via PowerShell with administrator privileges:
+   ```powershell
+   New-NetFirewallRule -DisplayName "ADB WSL Connection" -Direction Inbound -Protocol TCP -LocalPort 5037 -Action Allow
+   ```
+
+3. Add the following line to your WSL shell configuration file (e.g., `~/.bashrc`):
    ```bash
    export ADB_SERVER_SOCKET=tcp:$(ip route | grep default | awk '{print $3; exit;}'):5037
    ```
@@ -126,11 +131,9 @@ sudo ln -s /mnt/c/platform-tools/adb.exe /usr/bin/adb
    - Getting the Windows host IP address (using `ip route`)
    - Connecting to the default ADB port (5037)
 
-3. Apply the changes by either:
+4. Apply the changes by either:
    - Restarting your terminal
    - Or running: `source ~/.bashrc`
-
-**Note**: Make sure you have ADB installed and properly set up in your Windows environment before attempting to forward the connection to WSL.
 
 ## Opening Projects in WSL
 - Use editors like Sublime Text or VSCode directly with WSL:
