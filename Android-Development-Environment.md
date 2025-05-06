@@ -114,7 +114,8 @@ sudo ln -s /mnt/c/platform-tools/adb.exe /usr/bin/adb
 
 1. First, ensure ADB server is running on Windows:
    ```batch
-   adb start-server
+   adb kill-server
+   adb nodaemon server -a
    ```
 
 2. Add the following line to your WSL shell configuration file (e.g., `~/.bashrc`):
