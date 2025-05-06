@@ -28,6 +28,13 @@ Developers who work at Brave can find more information on remote build execution
 
 Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about configuring your `.env` for building Brave.
 
+# Sync and build
+
+```sh
+npm run sync -- --target_os=android
+npm run build -- --target_os=android
+```
+
 # Troubleshooting
 
 Please check upstream [Checking out and building Chromium for Android on Linux](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/android_build_instructions.md) build instructions before filing an issue.
@@ -102,6 +109,28 @@ sudo mv /usr/bin/adb /usr/bin/adb_bk
 # Link Windows ADB into WSL
 sudo ln -s /mnt/c/platform-tools/adb.exe /usr/bin/adb
 ```
+
+## Another option is to make Linux ADB interact with Windows ADB via socket
+
+1. First, ensure ADB server is running on Windows:
+   ```batch
+   adb start-server
+   ```
+
+2. Add the following line to your WSL shell configuration file (e.g., `~/.bashrc`):
+   ```bash
+   export ADB_SERVER_SOCKET=tcp:$(ip route | grep default | awk '{print $3; exit;}'):5037
+   ```
+   This command configures WSL to connect to the ADB server running on your Windows host machine by:
+   - Getting the Windows host IP address (using `ip route`)
+   - Connecting to the default ADB port (5037)
+
+3. Apply the changes by either:
+   - Restarting your terminal
+   - Or running: `source ~/.bashrc`
+
+**Note**: Make sure you have ADB installed and properly set up in your Windows environment before attempting to forward the connection to WSL.
+
 ## Opening Projects in WSL
 - Use editors like Sublime Text or VSCode directly with WSL:
   - [Open Projects with Sublime/VSCode in WSL - lempjs.com](https://www.lempjs.com/how-to-open-project-with-sublime-vscode-in-wsl/)
