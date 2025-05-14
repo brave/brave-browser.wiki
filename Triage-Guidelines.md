@@ -4,7 +4,7 @@
 
 Nearly all work must have an issue because other processes like release notes and QA are based off of knowing there is an issue for all work. 
 
-We do care out an exception for these cases:
+We do carve out an exception for these cases:
 - docs
 - CODEOWNER 
 
