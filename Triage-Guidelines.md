@@ -1,7 +1,18 @@
 # General guidelines
 
-- All work has an issue.  Even if it's a small pull request, link it to an issue.
-- If you'd like to set priority on an issue, use a priority label described below.
+## When to create issues
+
+Nearly all work must have an issue because other processes like release notes and QA are based off of knowing there is an issue for all work. 
+
+We do care out an exception for these cases:
+- docs
+- CODEOWNER 
+
+This list may grow, but it is not acceptable to carve out other exceptions unless this documentation is updated first. 
+
+## Priority labels
+
+If you'd like to set priority on an issue, use a priority label described below.
 
 # Milestones
 
