@@ -12,7 +12,7 @@ The iOS build used to be found in a separate [brave-ios](https://github.com/brav
 
 Start Xcode with `npm run ios_bootstrap -- --open_xcodeproj`
 
-Xcode will handle building `brave-core` for you based on the scheme and target you have picked. This means that if you build Debug to the iOS simulator, it will automatically build a Debug simulator build based on your host machines architecture (arm/intel). Note that this does mean that switching to a device build may incur a large build time if you haven't done so prior. 
+Xcode will handle building `brave-core` for you based on the scheme and target you have picked. This means that if you build `Debug` to the iOS simulator, it will automatically build a Debug simulator build based on your host machines architecture (arm/intel). Note that this does mean that switching to a device build may incur a large build time if you haven't done so prior. You will also want to set the Destination to something that you have installed in `/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/`
 
 Note: Xcode builds brave-core using a **scheme pre-action**, which unfortunately does not show any progress indicator when you start the build aside from showing the "Stop" button. You can monitor progress from the build log until the pre-action completes.
 
