@@ -61,7 +61,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.76.x  |    134   | February 26, 2025   | March 5, 2025      | Release delayed. Originally scheduled to release on `March 4, 2025`. |
 | 1.77.x  |    135   | March 26, 2025      | April 2, 2025      | Release delayed. Originally scheduled to release on `April 1, 2025`. |
 | 1.78.x  |    136   | April 23, 2025      | April 29, 2025     |                                            |
-| 1.79.x  |    137   | May 21, 2025        | May 27, 2025       |                                            |
+| 1.79.x  |    137   | May 21, 2025        | May 29, 2025       | Release delayed. Originally scheduled to release on `May 27, 2025`. |
 | 1.80.x  |    138   | June 18, 2025       | June 24, 2025      |                                            |
 | 1.81.x  |    139   | July 30, 2025       | August 5, 2025     |                                            |
 | 1.82.x  |    140   | August 27, 2025     | September 2, 2025  |                                            |
