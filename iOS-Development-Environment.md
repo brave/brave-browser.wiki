@@ -39,3 +39,10 @@ Please refer to [this document](https://github.com/brave/brave-browser/wiki/Buil
 ### Xcode Performance with built-in SCM:
 
 Xcode's Source Control feature seems to track changes even in parent git repositories, which means it tracks Chromium's src git repo as well which is very slow. While you can keep the Xcode SCM feature _on_ if you'd like, if you do notice any lag while working within Xcode please turn off the `Text Editing: Show Source Control Changes` preference found in Xcode's preference window (⌘+,) > Source Control.
+
+### Team profile
+
+If you get an error similar to:
+> No profile for team matching Brave iOS - Development Widgets Extension
+
+Ask an iOS team lead to add you to the team so that you can build
