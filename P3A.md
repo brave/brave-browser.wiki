@@ -16,6 +16,10 @@ Metric reports encoded using the [STAR protocol](https://brave.com/privacy-updat
 
 Submission of STAR-encoded reports is controlled by the `BraveP3AConstellation` feature flag [added in 1.52](https://github.com/brave/brave-core/pull/14399) and enabled by default [in 1.62](https://github.com/brave/brave-core/pull/20264). Parallel submission of metrics without STAR is suppressed by the `BraveP3ATypicalJSONDeprecation` feature flag for weekly-cadence questions and `BraveP3AOtherJSONDeprecation` for others, [added in 1.62](https://github.com/brave/brave-core/pull/20788).
 
+## Remote configuration
+
+Metrics can be remotely configured via the component updater. Remote configurations can be found [here](https://github.com/brave/p3a-config). 
+
 ## Metric attributes/metadata
 
 Each metric will have a preconfigured list of one or more of the following attributes to include within each report:
