@@ -46,3 +46,9 @@ If you get an error similar to:
 > No profile for team matching Brave iOS - Development Widgets Extension
 
 Ask an iOS team lead to add you to the team so that you can build
+
+
+### Simulator
+
+For now, 18.5 and 18.4 simulators crash on startup.
+18.3 can be installed via `Xcode preferences > Components tab`
