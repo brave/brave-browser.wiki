@@ -1,3 +1,5 @@
+**Note: this is a different feature from the [Query String Filter](https://github.com/brave/brave-browser/wiki/Query-String-Filter).**
+
 # Copy clean link
 
 The goal of the copy clean link feature is to remove anything that's not needed in the query string of a URL (typically attribution clutter like `utm_source=facebook`). This is achieved by removing the parameters present in a [manually-curated list](https://github.com/brave/adblock-lists/blob/master/brave-lists/clean-urls.json).
