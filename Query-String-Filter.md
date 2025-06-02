@@ -1,3 +1,5 @@
+**Note: this is a different feature from [Copy Clean Link](https://github.com/brave/brave-browser/wiki/Copy-clean-link).**
+
 The Brave  query string filter aims at preventing the tracking of individual users without interfering with coarse-grained campaign-level tracking. We target parameters which are known to be specific to:
 - a user,
 - an email address, or
