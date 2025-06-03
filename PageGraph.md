@@ -1,3 +1,5 @@
+**Note (June 3, 2025):** The below issue is now fixed with [PR #29316](https://github.com/brave/brave-core/pull/29316) and PageGraph in Brave nightly should be working again as expected.
+
 **Note (April 24, 2025):** Recent builds of PageGraph are broken in Brave Nightly. We are working on this and hope to have PageGraph functionality fixed in nightly, beta and stable builds with in the next week or two. In the meantime, older public Brave builds continue to work fine (our crawling is using [Beta release 1.74.11](https://github.com/brave/brave-browser/releases/tag/v1.74.11)).
 
 ***
