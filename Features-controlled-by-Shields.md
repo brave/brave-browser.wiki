@@ -30,3 +30,4 @@ The Shields toggle controls the following privacy features on Desktop:
 ## Features NOT controlled by Shields (and cannot be) 
 
 - [Everything](https://github.com/brave/brave-browser/wiki/Deviations-from-Chromium-(features-we-disable-or-remove)#services--features-we-disable-entirely) we use Chromium flags to disable, since these are global and require a browser restart.
+- `Client hints`: not controllable yet but should be.
