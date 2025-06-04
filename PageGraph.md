@@ -1,6 +1,4 @@
-**Note (June 3, 2025):** The below issue is now fixed with [PR #29316](https://github.com/brave/brave-core/pull/29316) and PageGraph in Brave nightly should be working again as expected.
-
-**Note (April 24, 2025):** Recent builds of PageGraph are broken in Brave Nightly. We are working on this and hope to have PageGraph functionality fixed in nightly, beta and stable builds with in the next week or two. In the meantime, older public Brave builds continue to work fine (our crawling is using [Beta release 1.74.11](https://github.com/brave/brave-browser/releases/tag/v1.74.11)).
+**Note (June 3, 2025):** The below issue is now fixed with [PR #29316](https://github.com/brave/brave-core/pull/29316) and PageGraph in Brave nightly should be working again as expected. You can see more about the issue below
 
 ***
 
@@ -79,3 +77,8 @@ The best place to find documentation on the structure and types in the resulting
 This documentation is incomplete and being built up as we go. If you have questions about the document format that aren't answered by the existing documentation, please do not hesitate to [open an issue](https://github.com/brave/pagegraph-rust).
 
 However, note that PageGraph currently *does not* track puppeteer / automation scripts, and so modifying or interacting with the document through [devtools/puppeteer](https://pptr.dev/) while recording a PageGraph file will fail.
+
+
+## Historical Issue with PageGraph crashing 
+
+- First noted on April 24, 2025, Builds of PageGraph were broken for a a period because of a change we added to explicitly capture the [security origin](https://developer.mozilla.org/en-US/docs/Web/API/Window/origin) for each frame in the graph. Previously each frame's security origin was implicitly captured in the graph, because it could be accurately (if tediously, and sometimes expensively) calculated based on the other execution information already captured in each graph. This issue was [June 4th, 2025](fixed on https://github.com/brave/brave-core/pull/29316).
