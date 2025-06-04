@@ -1,4 +1,4 @@
-**Note (June 3, 2025):** The below issue is now fixed with [PR #29316](https://github.com/brave/brave-core/pull/29316) and PageGraph in Brave nightly should be working again as expected. You can see more about the [issue below](#past-issues).
+**Note (June 3, 2025):** The below issue is now fixed with [PR #29316](https://github.com/brave/brave-core/pull/29316) and PageGraph in Brave nightly should be working again as expected. You can see more about the [issue below](#past-issues-crashes-errors-etc).
 
 ***
 
