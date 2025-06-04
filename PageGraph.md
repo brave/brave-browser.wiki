@@ -88,5 +88,6 @@ For example, if PageGraph is recording a page's execution and observes a network
 
 PageGraph's many correctness checks are implemented using Chromium's system for correctness checks (e.g., [`CHECK(), DCHECK(), etc`](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++.md#check_dcheck_and-notreached).
 
+### Specific past crashing issues
 
 - First noted on April 24, 2025, Builds of PageGraph were broken for a a period because of a change we added to explicitly capture the [security origin](https://developer.mozilla.org/en-US/docs/Web/API/Window/origin) for each frame in the graph. Previously each frame's security origin was implicitly captured in the graph, because it could be accurately (if tediously, and sometimes expensively) calculated based on the other execution information already captured in each graph. This [issue was fixed on June 4th, 2025]( https://github.com/brave/brave-core/pull/29316).
