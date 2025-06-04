@@ -60,6 +60,7 @@ The PageGraph-enabled browser can be run manually like a normal build of Brave, 
 
 ## Publications Using PageGraph
 
+- [Local Frames: Exploiting Inherited Origins to Bypass Content Blockers](https://arxiv.org/abs/2506.00317), Alisha Ukani, Hamed Haddadi, Alex C. Snoeren, Peter Snyder, **CCS 2025**
 - [Web Execution Bundles: Reproducible, Accurate, and Archivable Web Measurements](https://brave.com/research/reproduceable-and-accurate-web-measurements/), Florian Hantke, Peter Snyder, Hamed Haddadi, and Ben Stock, **USENIX 2025**
 - [Blocked Or Broken? Automatically Detecting When Privacy Interventions Break Websites](https://arxiv.org/abs/2203.03528), Michael Smith, Peter Snyder, Moritz Haller, Ben Livshits, Hamed Haddadi, Deian Stefan, **PETS 2022**
 - [Measuring the Privacy vs. Compatibility Trade-off in Preventing Third-Party Stateful Tracking](https://www.peteresnyder.com/static/papers/storage-policies-www-2022.pdf), Jordan Jueckstock, Peter Snyder, Shaown Sarker, Alexandros Kapravelos, Ben Livshits, **WWW 2022**
