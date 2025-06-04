@@ -82,4 +82,11 @@ However, note that PageGraph currently *does not* track puppeteer / automation s
 
 ## Past Issues (Crashes, Errors, etc.)
 
+Because PageGraph is designed for measurements, PageGraph is designed to prefer hard-crash-ing over producing incorrect or uncertain results.  In our experience, this preference for crashing-over-incorrectness is uncommon among research measurement tools, and so can sometimes cause frustration or surprise if you're coming to PageGraph from other research-focused Web measurement tools. We believe though that this is necessary though, for accuracy and reproducibility in research. Despite PageGraph's preference for crashing over uncertainty, we aim to ensure PageGraph's crash rate (i.e., the % of pages PageGraph crashes on, over a large selection of real world websites) to no more than 5-10%, which inline with other research tools.
+
+For example, if PageGraph is recording a page's execution and observes a network request completing, PageGraph will crash if PageGraph does not have a record of that request being issued. Similarly, if PageGraph sees an instrumented Web API being called, and PageGraph isn't able to determine which JavaScript code unit is responsible, PageGraph will prefer crashing instead of recording am incorrect result in the graph. 
+
+PageGraph's many correctness checks are implemented using Chromium's system for correctness checks (e.g., [`CHECK(), DCHECK(), etc`](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++.md#check_dcheck_and-notreached).
+
+
 - First noted on April 24, 2025, Builds of PageGraph were broken for a a period because of a change we added to explicitly capture the [security origin](https://developer.mozilla.org/en-US/docs/Web/API/Window/origin) for each frame in the graph. Previously each frame's security origin was implicitly captured in the graph, because it could be accurately (if tediously, and sometimes expensively) calculated based on the other execution information already captured in each graph. This [issue was fixed on June 4th, 2025]( https://github.com/brave/brave-core/pull/29316).
