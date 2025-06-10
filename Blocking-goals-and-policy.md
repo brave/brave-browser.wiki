@@ -4,7 +4,7 @@ Brave modifies how websites execute, and what network requests websites can make
 
 ## Blocking Goals and Policy
 
-Brave's default settings attempt to protect user privacy by blocking third-party advertising.  Brave's goal in doing so is not to block the advertisement images themselves, but to block the tracking such advertisements cause. In practice, it is difficult-to-impossible to distinguish third-party advertising with third-party tracking, so Brave blocks both.
+Brave's default settings attempt to protect user privacy by blocking third-party advertising.  Brave's goal in doing so is not to block the advertisement images themselves, but to block the tracking such advertisements cause. In practice, it is difficult (if not impossible) to distinguish third-party advertising from third-party tracking, so Brave blocks both.
 
 In Standard blocking mode (the default), Brave does not apply network-level filter list blocking to first-party requests. In Aggressive blocking mode, both third-party and first-party requests are blocked. Read more in the [blog post](https://brave.com/privacy-updates/9-web-compat-blocking/). [CNAME uncloaking](https://brave.com/privacy-updates/6-cname-trickery/) is also enabled in Aggressive blocking mode to block additional resources that may normally go undetected.
 
