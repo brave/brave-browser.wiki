@@ -138,6 +138,7 @@ _Google does not receive any information about which client is performing these 
 - [Web Serial API is OFF](https://github.com/brave/brave-browser/issues/13902) but [a flag to enable](https://github.com/brave/brave-browser/issues/24404) is available for advanced users.
 - Enhanced the [geolocation permission dialog](https://github.com/brave/brave-core/pull/23278) to inform the user whether the site they are visiting has requested location data with the `enableHighAccuracy` option.
 - Reporting Observers are enabled but don't work (calling will no-op). See [here](https://github.com/brave/brave-core/pull/4578) for where it was disabled and see [here](https://github.com/brave/brave-core/pull/24726) for where it was re-enabled but made to do nothing.
+- Open Search adding engines has a toggle (`Index other search engines`) and is [disabled by default](https://github.com/brave/brave-core/pull/9602).
 
 ### Comments
 
