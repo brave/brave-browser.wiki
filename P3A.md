@@ -1193,18 +1193,18 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 1. Yes
 
 ### Do you have an installed extension that is listed on the Manifest V2 settings page?
-`Brave.Extensions.SelectManifestV2`
+`Brave.Extensions.SelectManifestV2` **[D]**
 
 0. No
 1. Yes
 
 ### Have you used the “24 hours”  lifetime on permission prompts in the past day?
-`Brave.PermissionLifetime.24Hours`
+`Brave.PermissionLifetime.24Hours` **[D]** **[A]**
 
 1. Yes
 
 ### Have you used the “1 week” lifetime on permission prompts in the past week?
-`Brave.PermissionLifetime.7Days`
+`Brave.PermissionLifetime.7Days` **[D]** **[A]**
 
 1. Yes
 
