@@ -1,5 +1,8 @@
 Here are some tips for developing Brave. Add yours here as well!
 
+## IDE setup
+`clangd` is recommended for C++ diagnostics, code completions, and code navigations. The same steps from [Chromium's documentation](https://chromium.googlesource.com/chromium/src/+/master/docs/clangd.md) should work for `brave-core` as well.
+
 ## Presubmit checks
 Please run presubmit checks `npm run presubmit` before pushing to PR. Make sure `ERRORS` and `Warnings` are fixed. More details in [Presubmit checks](https://github.com/brave/brave-browser/wiki/Presubmit-checks#when-to-run-presubmit-checks)
 
