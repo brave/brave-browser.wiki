@@ -1,8 +1,13 @@
-The official way to install Brave on Android is through [Google Play](https://laptop-updates.brave.com/download/android/BRV002).
+The two officially-supported ways to install Brave on Android is through [Google Play](https://laptop-updates.brave.com/download/android/BRV002) and our F-Droid repositories.
+
+Here are instructions on how to add our repositories to the [F-Droid app](https://f-droid.org/):
+- [Release channel](https://brave-browser-apk-release.s3.brave.com/fdroid/repo/index.html)
+- [Beta channel](https://brave-browser-apk-beta.s3.brave.com/fdroid/repo/index.html)
+- [Nightly channel](https://brave-browser-apk-nightly.s3.brave.com/fdroid/repo/index.html)
 
 # Alternatives
 
-F-Droid users can install Brave using the community-supported [FFUpdater](https://f-droid.org/en/packages/de.marmaro.krt.ffupdater/) app.
+F-Droid users who prefer not to add a third-party repository can install Brave using the community-supported [FFUpdater](https://f-droid.org/en/packages/de.marmaro.krt.ffupdater/) app.
 
 # Development
 
