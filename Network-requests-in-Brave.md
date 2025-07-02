@@ -14,4 +14,4 @@ The following requests are expected by default without the user opting into any 
 | `redirector.brave.com` | proxies requests to Google, see [commit](https://github.com/brave/brave-core/commit/d27c92c77ac072ca2ad1ac056101ac00ab84e4c4) |
 | `updates.bravesoftware.com` | browser updates, done via [Omaha/Sparkle](https://github.com/brave/brave-browser/wiki/Brave-omaha) |
 | `extensionupdater.brave.com` | a holdover we no longer need, not used; see [Issue 32296](https://github.com/brave/brave-browser/issues/32296) |
-| `safebrowsing.brave.com` | see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave) |
+| `safebrowsing.brave.com`, `safebrowsing2.brave.com` and `sb-ssl.brave.com` | see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave) |
