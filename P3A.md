@@ -1208,7 +1208,7 @@ _`Brave.DayZero.Variant`_  **[D]** **[A]**
 
 1. Yes
 
-Do you have survey panelist enabled?
+### Do you have survey panelist enabled?
 `Brave.Ads.SurveyPanelistEnabled` **[D]** **[A]**
 
 0. No
