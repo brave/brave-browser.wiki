@@ -15,3 +15,4 @@ The following requests are expected by default without the user opting into any 
 | `updates.bravesoftware.com` | browser updates, done via [Omaha/Sparkle](https://github.com/brave/brave-browser/wiki/Brave-omaha) |
 | `extensionupdater.brave.com` | a holdover we no longer need, not used; see [Issue 32296](https://github.com/brave/brave-browser/issues/32296) |
 | `safebrowsing.brave.com`, `safebrowsing2.brave.com` and `sb-ssl.brave.com` | see our documentation on how we protect users via [Safe Browsing](https://support.brave.com/hc/en-us/articles/15222663599629-Safe-Browsing-in-Brave) |
+| `dict.brave.com` | proxy for a Google service which provides spellchecking dictionaries based on user locale |
