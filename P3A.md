@@ -1319,14 +1319,6 @@ _`Brave.Extensions.AdBlock`_ **[D]**
 0. No
 1. Yes
 
-## WebTorrent 
-
-### Did you view the WebTorrent page at least once this week?
-
-_`Brave.WebTorrent.UsageWeekly`_ **[D]**
-
-1. Yes
-
 ## IOS 
 
 ### Is it likely that you have made Brave the default browser on iOS?
