@@ -221,6 +221,15 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 5. 501-1000
 6. Greater than 1000 pages
 
+### Did you update Brave in the last week?
+
+`Brave.Update.Status` 
+
+1. No, and I'm on the legacy implementation.
+2. No, and I'm on Omaha 4.
+3. Yes, with the legacy implementation.
+4. Yes, with Omaha 4.
+
 ## Welcome 
 
 ### What was the last screen that you viewed during the browser onboarding process?
