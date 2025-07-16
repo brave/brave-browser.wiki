@@ -30,7 +30,7 @@ In addition to incorporating live info, we’ll be making improvements to Leo’
 ### Tab Organization
 On platforms where it is available, the Tab Organization with Leo feature allows Leo to automatically filter tabs by a selected topic. The titles and origins of currently-open tabs in non-private windows will be sent to Leo. Tab content and full URLs are not sent. BYOM is not currently supported; this feature uses Claude Sonnet for premium subscribers and Claude Haiku otherwise. This data is subject to [the Leo privacy policy](https://brave.com/privacy/browser/#brave-leo).
 
-### User Customization and Memory Features (WIP)
+### User Customization and Memory Features
 Brave Leo supports advanced user customization and memory features to provide a more personalized AI experience. Users can enable customization options to set their preferred name, job, tone, and other personal attributes that Leo will use to tailor responses. Additionally, Leo includes a memory system that allows users to store and manage specific memories about themselves, their preferences, and important information. These memories persist across browser sessions and help Leo provide more contextual and personalized responses. Users have full control over their customization data and memories through the settings interface, where they can add, edit, or delete individual memories, or clear all memories at once. All personalization data is stored locally in user preferences, ensuring privacy while enabling a more engaging and tailored interaction with Leo. The memory feature is optional and can be disabled at any time through the settings.
 
 # Versions
