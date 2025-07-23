@@ -54,12 +54,12 @@ In order to use this, you'll need to create a GitHub personal access token
 - capture the token that is output
 - open your .npmrc (`~/.npmrc`) and add the token value (NOTE: if you do this and store your dotfiles publicly (on GitHub/GitLab/etc), you'll want to specifically add `.npmrc` to your `.gitignore` file)
     ```
-    BRAVE_GITHUB_TOKEN=0a0aaa00a0000aa0aaa0000000a0a0000a00aa0a
+    GITHUB_TOKEN=0a0aaa00a0000aa0aaa0000000a0a0000a00aa0a
     ```
 
 If you don't want to store this in your `.npmrc`, you can always set the environment variable or include the environment variable in the usage:
 ```
-BRAVE_GITHUB_TOKEN=0a0aaa00a0000aa0aaa0000000a0a0000a00aa0a ./script/uplift.py --options-go-here
+GITHUB_TOKEN=0a0aaa00a0000aa0aaa0000000a0a0000a00aa0a ./script/uplift.py --options-go-here
 ```
 
 #### General overview of what happens
@@ -161,7 +161,7 @@ optional arguments:
     - It'll use the subject from the first commit
     - You can override the title using `--title`
 - You can provide labels you'd like to apply to each pr using `--labels` (comma separated list)
-- If you're getting an HTTP 401 issue when running locally, it's because you've not configured the BRAVE_GITHUB_TOKEN properly.
+- If you're getting an HTTP 401 issue when running locally, it's because you've not configured the GITHUB_TOKEN properly.
 
 ### Implementation notes
 - Available in 0.63.x and newer
