@@ -161,6 +161,7 @@ optional arguments:
     - It'll use the subject from the first commit
     - You can override the title using `--title`
 - You can provide labels you'd like to apply to each pr using `--labels` (comma separated list)
+- If you're getting an HTTP 401 issue when running locally, it's because you've not configured the BRAVE_GITHUB_TOKEN properly.
 
 ### Implementation notes
 - Available in 0.63.x and newer
