@@ -621,6 +621,22 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 
 1. Yes
 
+### If Web Discovery is enabled, what is your default search engine?
+`Brave.Search.WebDiscoveryDefaultEngine` **[D]** **[A]**
+
+0. Other
+1. Google
+2. DuckDuckGo
+3. Startpage
+4. Bing
+5. Qwant
+6. Yandex
+7. Ecosia
+8. Brave Search
+9. Daum
+10. Naver
+11. Yahoo Japan
+
 ## NTP 
 
 ### In the past week, what was the highest amount of New Tab Pages created in a day?
