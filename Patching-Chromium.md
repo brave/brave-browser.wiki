@@ -45,7 +45,7 @@ with `src/brave/chromium_src/chrome/browser/ui/browser.h` override:
  private:               \
   friend class BookmarkPrefsService;
 
-#include "src/chrome/browser/ui/browser.h"
+#include <chrome/browser/ui/browser.h>
 
 #undef BRAVE_BROWSER_H
 
