@@ -37,7 +37,7 @@ Visit a site like https://browserleaks.com/canvas, note the fingerprint, and the
 2. Private Window with Tor
 3. After restarting the browser
 4. In a different profile
-5. (In Brave Nightly) After clearing storage for the site
+5. After clearing storage for the site
 
 You should get a different fingerprint each time. 
 
