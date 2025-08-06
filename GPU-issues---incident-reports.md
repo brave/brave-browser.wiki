@@ -30,7 +30,7 @@ A Brave developer at this point can go through the following steps to escalate t
         - Share this update in Brave's `#user-support` and/or `#chromium-upstream-cl` as appropriate
 3. Share the issue on Chromium Slack if appropriate
     - We can share the link to the issue and context
-    - We can share on Chromium's `gpu-halp` channel.
+    - We can share on Chromium's `#gpu-halp` channel.
 
 ## Triaging older issues
 This only applies to issues created before this process was outlined (6 Aug 2025).
