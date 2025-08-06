@@ -13,9 +13,10 @@ We (Brave) use the same list as Chromium when it comes to software rendering and
     - If you find an issue matching customer's problem, let's create a new post in that issue and share the information
     - If you can't find anything matching what we have, let's create a new issue. Please add the `gpu/driver` label.
 4. Employees following this process can notify the appropriate developers in Brave's `#user-support` channel.
+    - For now, this person would be `@clifton`
 
 ## Reporting this to upstream
-A Brave developer at this point can create an issue in the Chromium backlog.
+A Brave developer at this point can go through the following steps to escalate to upstream (Chromium).
 1. Visit https://issues.chromium.org/issues and sign into your Brave Chromium account (ex: clifton@brave.com).
 2. Use the `Create Issue` button
     - For `Component` please specify `Chromium > Internals > GPU > Internals`
