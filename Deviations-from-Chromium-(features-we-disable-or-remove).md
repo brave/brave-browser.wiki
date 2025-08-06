@@ -112,7 +112,7 @@ _Google does not receive any information about which client is performing these 
 
 ### Modified Features and Functionality
 - Cookies:
-  - Have a [maximum lifetime](https://github.com/brave/brave-browser/issues/3443) of 7 days when set through Javascript and 6 months for when set through a HTTP header.
+  - Have a [maximum lifetime](https://github.com/brave/brave-browser/issues/3443) of 7 days when set through JavaScript and 6 months for when set through a HTTP header. Update: as of v1.83, cookies set via JavaScript will have maximum lifetime of 6 months. [Issue](https://github.com/brave/brave-browser/issues/48063).
   - Session Cookies are [cleaned up on restart](https://github.com/brave/brave-browser/issues/28379) if "Continue where you left off" mode is enabled (which is default in Brave).
   - Third-party cookies are always blocked at the HTTP header level, but we give JavaScript access to partitioned ephemeral storage to pages ([learn more](https://brave.com/privacy-updates/7-ephemeral-storage/) about partitioned ephemeral storage).
 - The Battery API always [returns a fixed value](https://github.com/brave/brave-core/pull/567).
