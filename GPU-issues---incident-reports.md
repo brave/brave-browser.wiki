@@ -27,10 +27,12 @@ A Brave developer at this point can go through the following steps to escalate t
         - Draft a new email describing the problem
         - Link to the Chromium bug
         - In the `To` field, put the following recipients: `chrome-gpu@google.com` and `graphics-dev@chromium.org`
-        - Share this update in Brave's `#user-support` and/or `#chromium-upstream-cl` as appropriate
 3. Share the issue on Chromium Slack if appropriate
     - We can share the link to the issue and context
     - We can share on Chromium's `#gpu-halp` channel.
+4. Update the Brave side
+    - Update the GitHub issue on our side tracking the problem.
+    - Share this update in Brave's `#user-support` and/or `#chromium-upstream-cl` as appropriate
 
 ## Triaging older issues
 This only applies to issues created before this process was outlined (6 Aug 2025).
