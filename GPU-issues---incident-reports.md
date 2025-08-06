@@ -21,7 +21,6 @@ A Brave developer at this point can go through the following steps to escalate t
 2. Use the `Create Issue` button
     - For `Component` please specify `Chromium > Internals > GPU > Internals`
     - You should be able to attach the report that the person collected and share the information.
-    - Once a Chromium bug is created, please share in Brave's `#chromium-upstream-cl` channel.
     - **Note for improvement**: it would be ideal to report this all under one email / email alias. Like gpu@brave.com. Something that is easy to watch over for multiple developers. Otherwise, all interested parties need to star each issue.
     - If the problem is severe or there hasn't been an update within 1 week, we can email the appropriate folks
         - Draft a new email describing the problem
@@ -31,6 +30,7 @@ A Brave developer at this point can go through the following steps to escalate t
     - We can share the link to the issue and context
     - We can share on Chromium's `#gpu-halp` channel.
 4. Update the Brave side
+    - Once a Chromium bug is created, please share in Brave's `#chromium-upstream-cl` channel.
     - Update the GitHub issue on our side tracking the problem.
     - Share this update in Brave's `#user-support` and/or `#chromium-upstream-cl` as appropriate
 
