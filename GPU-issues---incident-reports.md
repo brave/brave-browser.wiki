@@ -8,6 +8,7 @@ We (Brave) use the same list as Chromium when it comes to software rendering and
     - Is there a specific website or websites having the problem? It's important to capture which sites specifically.
     - A common problem is w/ laptops which have an integrated GPU and discrete GPU. Sometimes it can get "stuck" on the discrete one and eat battery life.
     - Have the person try launching Brave with `--disable-gpu`. Does this help in any way? Does it fix the issue for them?
+    - The person might try renaming `brave.exe` as `chrome.exe`. If this fixes the issue, the root cause may be an anti-virus or anti-cheat software which is interfering with Brave.
 3. Search our backlog for other occurrences. [We have a gpu/driver label](https://github.com/brave/brave-browser/issues?q=state%3Aopen%20label%3Agpu%2Fdriver) which might help find existing reports. 
     - If you find an issue matching customer's problem, let's create a new post in that issue and share the information
     - If you can't find anything matching what we have, let's create a new issue. Please add the `gpu/driver` label.
