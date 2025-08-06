@@ -1,3 +1,51 @@
+# Helping customers with GPU related issues
+We (Brave) use the same list as Chromium when it comes to software rendering and driver bugs. There have been bugs we unintentionally introduced with bad patches (ex: conflict patches related to fingerprinting when upgrading Chromium) but this is extremely rare.
+
+## Collecting a report from a person
+1. Collect GPU report. The person experiencing the issue can visit brave://gpu/ to collect information which should help. Specifically, there is a `Download Report to File` button. The person should save this and share it.
+2. Help Characterize the issue a bit. 
+    - Is the browser not working at all? 
+    - Is there a specific website or websites having the problem? It's important to capture which sites specifically.
+    - A common problem is w/ laptops which have an integrated GPU and discrete GPU. Sometimes it can get "stuck" on the discrete one and eat battery life.
+    - Have the person try launching Brave with `--disable-gpu`. Does this help in any way? Does it fix the issue for them?
+3. Search our backlog for other occurrences. [We have a gpu/driver label](https://github.com/brave/brave-browser/issues?q=state%3Aopen%20label%3Agpu%2Fdriver) which might help find existing reports. 
+    - If you find an issue matching customer's problem, let's create a new post in that issue and share the information
+    - If you can't find anything matching what we have, let's create a new issue. Please add the `gpu/driver` label.
+4. Employees following this process can notify the appropriate developers in Brave's `#user-support` channel.
+
+## Reporting this to upstream
+A Brave developer at this point can create an issue in the Chromium backlog.
+1. Visit https://issues.chromium.org/issues and sign into your Brave Chromium account (ex: clifton@brave.com).
+2. Use the `Create Issue` button
+    - For `Component` please specify `Chromium > Internals > GPU > Internals`
+    - You should be able to attach the report that the person collected and share the information.
+    - Once a Chromium bug is created, please share in Brave's `#chromium-upstream-cl` channel.
+    - **Note for improvement**: it would be ideal to report this all under one email / email alias. Like gpu@brave.com. Something that is easy to watch over for multiple developers. Otherwise, all interested parties need to star each issue.
+    - If the problem is severe or there hasn't been an update within 1 week, we can email the appropriate folks
+        - Draft a new email describing the problem
+        - Link to the Chromium bug
+        - In the `To` field, put the following recipients: `chrome-gpu@google.com` and `graphics-dev@chromium.org`
+        - Share this update in Brave's `#user-support` and/or `#chromium-upstream-cl` as appropriate
+
+## Triaging older issues
+This only applies to issues created before this process was outlined (6 Aug 2025).
+- We should close older issues where:
+    - the problems are not with a recent Chromium version (ex: not the current stable Chromium version or within 2 versions).
+    - there hasn't been any activity in > 6 months
+    - there isn't enough information to create an upstream report
+- Newer or current issues we should go through this collection process
+    - Reach out to person; characterize issue better, notify a developer.
+    - If person doesn't respond we can close the issue.
+    - Developer can follow above steps to report.
+
+
+
+# Legacy wiki content
+The original content of this page is preserved below as of 6 August 2025.
+Once we have a documented process on how to handle it will be removed.
+
+----------------------------
+
 This wiki intended to track the problem(s) that folks are experiencing and what steps we've already done / need to do. Will fill this in with more details
 
 **For folks having this problem, it's recommended that you update all your video card drivers to the latest official supported version (ex: download latest official drivers from [intel.com](https://downloadcenter.intel.com/product/80939/Graphics-Drivers), [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), or [amd.com](https://www.amd.com/en/support/kb/faq/gpu-driver-autodetect)). That has resolved many folks**
