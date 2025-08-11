@@ -1,6 +1,16 @@
 # Helping customers with GPU related issues
 We (Brave) use the same list as Chromium when it comes to software rendering and driver bugs. There have been bugs we unintentionally introduced with bad patches (ex: conflict patches related to fingerprinting when upgrading Chromium) but this is extremely rare.
 
+## FAQ
+Things we can have the customer try before proceeding to collect a report
+1. Update Brave to latest version
+2. Update OS (check for updates, etc) to latest version
+3. Update GPU / driver
+
+Also extremely useful to know:
+- Does customer have anything at all under brave://flags/ set as enabled / not default?
+- Ask person if they can try the same steps in Chrome. Does the problem happen for them in Chrome also?
+
 ## Collecting a report from a person
 1. Collect GPU report. The person experiencing the issue can visit brave://gpu/ to collect information which should help. Specifically, there is a `Download Report to File` button. The person should save this and share it. If they're unable to launch the browser, have them try some of the troubleshooting steps under step 2 (ex: flag to disable GPU, rename executable).
 2. Help Characterize the issue a bit. 
