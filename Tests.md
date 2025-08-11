@@ -7,15 +7,25 @@ There are 2 types of tests currently in use by Brave: unit tests and browser tes
 ## C++ unit tests
 Unit tests are compiled C++ tests that test a specific function or thing.
 
+brave_unit_tests and brave_components_unittests. To run all of them use brave_all_unit_tests
+
+
+```
+npm run test -- brave_all_unit_tests
+```
+
+The above will run all unittests, but there are 2 different targets you can target:
+
 ```
 npm run test -- brave_unit_tests
+npm run test -- brave_components_unittests
 ```
 
 Typical output looks like this:
 
 
 ```
-$ npm run test -- brave_unit_tests
+$ npm run test -- brave_all_unit_tests
 
 > brave@1.0.0 test /Users/bbondy/projects/brave/brave
 > node ./scripts/commands.js test "brave_unit_tests"
