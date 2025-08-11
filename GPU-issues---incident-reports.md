@@ -17,7 +17,7 @@ We (Brave) use the same list as Chromium when it comes to software rendering and
 
 ## Reporting this to upstream
 A Brave developer at this point can go through the following steps to escalate to upstream (Chromium).
-1. Visit https://issues.chromium.org/issues and sign into your Brave Chromium account (ex: person@brave.com).
+1. Visit https://issues.chromium.org/issues and sign into your Brave Chromium account (ex: email-name-here@brave.com).
 2. Use the `Create Issue` button
     - For `Component` please specify `Chromium > Internals > GPU > Internals`
     - You should be able to attach the report that the person collected and share the information.
