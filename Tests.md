@@ -67,10 +67,10 @@ You basically provide the path to files you want to test as arguments after `--f
 ## Running a subset of jest tests
 
 You can also run a subset of tests based on the changes you made by either: 
-- `-o` for tests affected by your current unstaged changes,
+- `-o` or `--onlyChanged` for tests affected by your current unstaged changes,
 - `--changedSince=<commitRef>` for tests affected since a given commitRef eg. master
 - `--onlyFailed` for tests that previously failed.
-- `--watch` to continusly watch and rerun tests based on your changes
+- `--watch` to continuously watch and rerun tests based on your changes
 
 Find more information in the official [jest docs](https://jestjs.io/docs/cli#--onlychanged)
 
