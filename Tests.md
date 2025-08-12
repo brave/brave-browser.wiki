@@ -64,6 +64,16 @@ npm run test-unit -- --findRelatedTests ./components/test/object1_test.ts ./comp
 ```
 You basically provide the path to files you want to test as arguments after `--findRelatedTests`. Code coverage will also run in that case after the filtered tests.
 
+## Running a subset of jest tests
+
+You can also run a subset of tests based on the changes you made by either: 
+- `-o` for tests affected by your current unstaged changes,
+- `--changedSince=<commitRef>` for tests affected since a given commitRef eg. master
+- `--onlyFailed` for tests that previously failed.
+- `--watch` to continusly watch and rerun tests based on your changes
+
+Find more information in the official [jest docs](https://jestjs.io/docs/cli#--onlychanged)
+
 # Browser tests
 
 Browser tests compile a browser executable together with the test C++ code.  This type of test is useful for when you need to test something that requires most of the browser services started.
@@ -120,6 +130,31 @@ You can disable a flacky test by prefixing it with `DISABLED_`.  Whenever doing 
 - TEST(ExampleTest, CrashingTest) {
 + TEST(ExampleTest, DISABLED_CrashingTest) {
 ```
+
+## Experimental: run affected tests only
+
+Experimental support has been added to only run test affected by your changes since a `commitRef`.
+You can enable this via the `--base` flag:
+
+`npm run test -- brave_browser_tests --base=<commitRef>`
+
+You can also just query the system to list out tests that are affected by your changes relative to eg. master:
+
+`npm run list_affected_tests -- --suite=brave_browser_tests --base=master`
+
+Which will list out all test targets that belong to the `brave_browser_tests` group.
+
+More options can be found via `npm run list_affected_tests -- --help`
+
+If you develop new features and tests, we higly recommend to validate that all source files and test-data is listed in your gn targets to ensure change detection works correctly.
+
+You can query the system without making actual changes via:
+
+```
+npm run list_affected_tests -- --base=HEAD --files='path/to/file,path/to/second/test-data'
+```
+
+If it doesn't return the test suites you expect it indicates that you have not listed the files in your gn dependency tree.
 
 # Other targets
 
