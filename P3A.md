@@ -223,7 +223,7 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 
 ### Did you update Brave in the last week?
 
-`Brave.Update.Status` 
+`Brave.Update.Status` **[D]**
 
 1. No, and I'm on the legacy implementation.
 2. No, and I'm on Omaha 4.
