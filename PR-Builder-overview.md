@@ -19,15 +19,13 @@ When on a specific build from the build history there are some helpful links:
 
 ### Start a PR builder Jenkins job
 
-To build a PR on demand press on the `Build with Parameters` link from the Jenkins job view (`brave-core-build-pr`) or https://ci.brave.com/job/brave-core-build-pr-{PLATFORM}/job/PR-{NUMBER}/ where NUMBER is your PR's number and platform is like `android`, `ios`, `linux-x64`, `linux-arm64`, `macos-x64`, `macos-arm64`, `windows-x64`, `windows-arm64`, `windows-x86`. The following parameters are available:
+To build a PR on demand press on the `Build with Parameters` link from the Jenkins job view (`brave-core-build-pr`) or https://ci.brave.com/job/brave-core-build-pr-{PLATFORM}/job/PR-{NUMBER}/ where NUMBER is your PR's number and platform is like `android`, `ios`, `linux-x64`, `linux-arm64`, `macos-x64`, `macos-arm64`, `windows-x64`, `windows-x86`, `windows-arm64`. The following parameters are available:
 - CHANNEL - `nightly` by default but can be `beta` or `release` as well
 - BUILD_TYPE - `Static` by default but can be `Release` as well
 - WIPE_WORKSPACE - `false` by default
 - USE_RBE - `true` by default
 - SKIP_SIGNING - `true` by default
-- DCHECK_ALWAYS_ON - `true` by default
 - NODE_LABEL - empty by default (auto-determined) - machine where to run the build
-- SLACK_NOTIFY - empty by default (auto-set to PR author) - comma-separated list of Slack destinations to notify about build (`@user,#build-bot` for example)
 
 ## Jenkins overview
 We have a private Jenkins server available at https://ci.brave.com (you need VPN and a Jenkins account).
@@ -36,15 +34,15 @@ Each of these is setup in Jenkins as a multibranch pipeline. A scan is done ever
 - PR labeled with `CI/skip` (or platform specific skip labels)
 - PR is in draft
 
-Extra skipping is available per platform using the `CI/skip-android`, `CI/skip-ios`, `CI/skip-linux-x64`, `CI/skip-linux-arm64`, `CI/skip-macos-x64`, `CI/skip-macos-arm64`, `CI/skip-windows-x64`, `CI/skip-windows-arm64`, `CI/skip-windows-x86` labels for PRs that do not need to run checks on all platforms.
+Extra skipping is available per platform using the `CI/skip-android`, `CI/skip-ios`, `CI/skip-macos-arm64`, `CI/skip-windows-x64` labels for PRs that do not need to run checks on all platforms.
 
-Slack notifications will be sent to PR author based on a map that associates the GitHub user with their corresponding Slack username. This is generated automatically. 
+Slack notifications will be sent to PR author based on a map that associates the GitHub user with their corresponding Slack username. This is generated automatically.
 
 ## Process overview
 
 We use ephemeral nodes in AWS for building Android, Linux and Windows (which get stopped after the build and reused at next one). For iOS and macOS builds we use persistent cloud and physical machines (which means higher chance to re-use workspaces).
 
-This Jenkinsfiles in the devops repo define the steps for building on Android `x86`, iOS `x64`, Linux `x64`, Linux `arm64`, macOS `x64`, macOS `arm64`, Windowx `x64`, Windowx `arm64` and Windowx `x86` with the steps below:
+This Jenkinsfiles in the devops repo (master branch, can be overridden using PR-XXX branch matching the b-c PR) define the steps for building every platform/architecture with the steps below:
 - checkout source code
 - install dependencies (`npm install`)
 - initialize the repository (across runs we do `npm run sync` to force fetching the latest code or `npm run init` if starting with empty workspace)
@@ -58,7 +56,7 @@ This Jenkinsfiles in the devops repo define the steps for building on Android `x
 - audit network (`npm run network-audit`)
 - create binaries
 - upload build artifacts to S3 (`.apk`, `.zip`, `.dmg`, `.pkg`, `.deb`, `.rpm`, `.exe`)
-- report build results and link to artifacts via Slack (to PR author/notify list and #build-downloads-bot)
+- report build results and link to artifacts via Slack (to PR author/notify list and #browser-artifacs-bot)
 
 Besides the platform builds, there are pipelines that do platform-agnostic (noplatform) checks like:
 - test scripts (`npm run test:scripts`)
