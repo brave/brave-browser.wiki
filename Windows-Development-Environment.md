@@ -2,6 +2,8 @@ You should follow the steps from Chromium's [Checking out and Building Chromium 
 
 Before you begin, make sure your system satisfies the [system requirements](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#system-requirements).
 
+One important caveat to note is that you cannot build Brave from a drive or partition that is mounted within a folder on a different one. You need to ensure the drive/partition with the repository has its own unique drive letter and that you are building from there. Otherwise, you will likely encounter an error when executing `npm run init` consisting of `src/testing/generate_location_tags.py` generating an error with `The system cannot find the path specified.`
+
 ## Antivirus
 
 [Exclusions should be added](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) for working directories in any active antivirus software ([Defender Antivirus](https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus) is enabled by default).
