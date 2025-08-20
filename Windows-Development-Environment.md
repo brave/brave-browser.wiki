@@ -20,7 +20,7 @@ After installing Git, configure it according to the ["Get the Code" section](htt
 
 ## Node.js
 
-Install Node.js v20+ from https://nodejs.org/. In general, the Brave development environment expects and supports only the LTS version of Node.js.
+Install Node.js v24+ from https://nodejs.org/.
 
 ## Python
 
