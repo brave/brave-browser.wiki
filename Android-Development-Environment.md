@@ -4,7 +4,7 @@ Before you begin, ensure your system satisfies the [system requirements](https:/
 
 # Install additional build dependencies
 
-You will need Git v2.41+, Python 3 and Node.js v20+. You may need to make `python3` the default if Python 2.7 is default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
+You will need Git v2.41+, Python 3 and Node.js v24+. You may need to make `python3` the default if Python 2.7 is default for your OS. Also, if you don't have anything named `python` on your machine and only have `python3`, you will need something like `python-is-python3`.
 
 If you are using Ubuntu, additionally install:
 
