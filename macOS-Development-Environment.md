@@ -6,7 +6,7 @@ You will need the prerequisites below to build Brave on macOS 10.15+ and there a
 
 * Git version 2.41 or higher.
 
-* Node.js v20+ - `brew install nvm` and `nvm install --lts && nvm alias default lts/* && nvm use default`. In general, the Brave development environment expects and supports only the LTS version of Node.js.
+* Node.js v24+ - `brew install nvm` and `nvm install v24 && nvm alias default v24/* && nvm use default`.
 
 # Other tips
 
