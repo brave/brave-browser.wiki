@@ -87,6 +87,7 @@ _Google does not receive any information about which client is performing these 
 - [Requests for component updates are proxied](https://github.com/brave/brave-core/pull/1581)
 - [Requests for spellcheck dictionaries are proxied](https://github.com/brave/brave-core/pull/11917)
 - [Requests in devtools are proxied](https://github.com/brave/brave-core/pull/5500)
+- [Requests for Search Engine page favicon (Android) are proxied](https://github.com/brave/brave-core/pull/30734)
 
 #### Proxied endpoints
 - `https://dl.google.com/release2/chrome_component/*crl-set*`
@@ -98,6 +99,7 @@ _Google does not receive any information about which client is performing these 
 - `https://safebrowsing.google.com`
 - `https://ssl.gstatic.com`
 - `https://gstatic.com`
+- `https://t0.gstatic.com/faviconV2*`
 - `https://update.googleapis.com`
 - `https://chrome-devtools-frontend.appspot.com`
 - `https://clients2.googleusercontent.com`
