@@ -432,6 +432,19 @@ _`Brave.Rewards.PageViewCount`_ **[D]** **[A]**
 
 1. Yes
 
+### As a Rewards user, did you view the "Explore" section on the Rewards panel or page in the past week?
+`Brave.Rewards.OffersViewed` **[D]** **[A]**
+
+1. Yes
+
+### As a Rewards user, how many times did you click on an offer in the "Explore" section in the past week?
+`Brave.Rewards.OfferClicks` **[D]** **[A]**
+
+0. 1
+1. 2-3
+2. 4-5
+3. 6+
+
 ## Sync 
 
 ### Have you enabled sync?
