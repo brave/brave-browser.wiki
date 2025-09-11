@@ -39,7 +39,6 @@ After the gclient sync runs and fetches all the code (including `brave-core`), t
 - [Domain service reliability is disabled](https://github.com/brave/brave-core/pull/246)
 - [Inline extensions are disabled](https://github.com/brave/brave-browser/issues/614)
 - [Background sync is disabled](https://github.com/brave/brave-browser/issues/515)
-- [Hyperlink `ping` attribute is disabled](https://github.com/brave/brave-browser/issues/764)
 - [Disable WebBluetooth API](https://github.com/brave/brave-core/pull/114)
 - [WebRTC debug log uploading is disabled](https://github.com/brave/brave-core/pull/809)
 - [Uploading settings after resetting profile is disabled](https://github.com/brave/brave-core/pull/745)
