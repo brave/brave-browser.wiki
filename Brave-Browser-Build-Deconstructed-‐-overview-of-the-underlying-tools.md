@@ -1,4 +1,3 @@
-# Building Brave Deconstructed
 
 ## Npm run init/sync 
 
