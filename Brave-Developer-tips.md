@@ -95,8 +95,9 @@ For Windows installs, there are command line options you can pass to the generat
 
 Additional Resources if you are wondering what tools are used internally:
 
-[Brave Build Deconstructed](https://github.com/brave/brave-browser/wiki/Brave-Browser-Build-Deconstructed-%E2%80%90-overview-of-the-underlying-tools)
-[gn](https://gn.googlesource.com/gn/+/main/docs/reference.md)
-[ninja](https://ninja-build.org/manual.html)
-[gclient&depot-tools](https://www.chromium.org/developers/how-tos/depottools/)
+- [Brave Build Deconstructed](https://github.com/brave/brave-browser/wiki/Brave-Browser-Build-Deconstructed-%E2%80%90-overview-of-the-underlying-tools)
+- [gn](https://gn.googlesource.com/gn/+/main/docs/reference.md)
+- [ninja](https://ninja-build.org/manual.html)
+- [gclient&depot-tools](https://www.chromium.org/developers/how-tos/depottools/)
+
 
