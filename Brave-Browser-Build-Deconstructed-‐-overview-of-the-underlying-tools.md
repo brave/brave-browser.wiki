@@ -96,7 +96,7 @@ NPM run build orchestrates the build process of brave. This is done by preparing
 > Performing a multi-architecture checkout makes only sense on linux since it's currently the only platform that supports cross-platform builds.
 
  
-## NPM run build performs 2 actions:
+`NPM run build` performs 2 actions:
 
 - configure environment variables and gn args for building the project by processing src/brave/.env, passed arguments and environment variables
 - setup a build directory for autoninja build
