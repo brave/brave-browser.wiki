@@ -1,4 +1,4 @@
-To run `gn`, `ninja`, `goma_ctl` and other well-known Chromium tools directly in the current terminal session use helpers located in `brave/build` directory:
+To run `gn`, `ninja`, `siso` and other well-known Chromium tools directly in the current terminal session use helpers located in `brave/build` directory:
 
 ```
 # cygwin/linux/macos
