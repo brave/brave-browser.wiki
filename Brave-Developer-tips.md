@@ -90,3 +90,13 @@ Alternatively, you can go into the Jenkins job for the platform (linked on the P
 
 For Windows installs, there are command line options you can pass to the generated installer which will execute the system install. For more information about that, [please check the Brave omaha wiki page](https://github.com/brave/brave-browser/wiki/Brave-omaha#test-mini-installer-we-rename-it-to-brave_installerexe). These same options can be passed to the `brave_installer.exe` that is created if you were to run `npm run create_dist`.
 
+
+---
+
+Additional Resources if you are wondering what tools are used internally:
+
+[Brave Build Deconstructed](https://github.com/brave/brave-browser/wiki/Brave-Browser-Build-Deconstructed-%E2%80%90-overview-of-the-underlying-tools)
+[gn](https://gn.googlesource.com/gn/+/main/docs/reference.md)
+[ninja](https://ninja-build.org/manual.html)
+[gclient&depot-tools](https://www.chromium.org/developers/how-tos/depottools/)
+
