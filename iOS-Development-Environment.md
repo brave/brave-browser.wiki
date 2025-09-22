@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. First follow the [macOS Development Environment](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment) prerequisites. (With one exception: iOS requires Xcode 16.3 and iOS Simulator 18.4)
+1. First follow the [macOS Development Environment](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment) prerequisites. (With one exception: iOS requires Xcode 26.0 and iOS Simulator 26.0)
 
 2. If you haven't already cloned brave-core, please follow the instructions in [brave-browser's README](https://github.com/brave/brave-browser/blob/master/README.md) to do so. Note: After cloning and running `npm run init -- --target_os=ios` you may need to have `depot_tools` in your PATH (e.g. `$ export PATH="$PATH:/path/to/src/brave/vendor/depot_tools"`)
 
@@ -50,5 +50,4 @@ Ask an iOS team lead to add you to the team so that you can build
 
 ### Simulator
 
-For now, 18.5 and 18.4 simulators crash on startup.
-18.3 can be installed via `Xcode preferences > Components tab`
+iOS 18.4 and 18.5 simulators are not usable as Apple shipped them bug that would crash on launch. If you need to test on iOS 18, please use 18.6 (can be downloaded via `Xcode preferences > Components` tab)
