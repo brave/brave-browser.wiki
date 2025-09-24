@@ -19,3 +19,7 @@ Developers who work at Brave can find more information on remote build execution
 # Build Configuration
 
 Please refer to [this document](https://github.com/brave/brave-browser/wiki/Build-configuration) for information about configuring your `.env` for building Brave.
+
+# Opening a DMG that was flagged as damaged
+
+Unlock the app using `xattr -dr com.apple.quarantine Brave\ Browser\ Nightly.app`.
