@@ -241,3 +241,28 @@ npm test unit_tests
 
 However, Brave also makes several changes to Chromium that may cause those tests to fail.
 To disable particular upstream tests, add an entry to [brave-core/test/filters/](https://github.com/brave/brave-core/tree/master/test/filters). Be sure to include a short description of why the filter is required and create an associated tracking issue.
+
+
+## Obtaining Code Coverage Reports
+
+You can enable a code coverage instrumentation by supplying the `--use_code_coverage` flag to your build.
+If you intent to run browser tests we recommend to perform static build for performance reasons.
+After the building and testing you then can compile a report by calling `npm run coverage-report -- -C ../out/Static_<arch>/coverage/report`
+
+```
+npm run build -- Static --use_code_coverage
+npm run test -- Static unit_tests
+npm run coverage-report -C ../out/Static_<arch>/coverage/report
+```
+
+To view the report in the browser you can spin up a web-server:
+```
+npx serve ../out/Static_<arch>/coverage/report
+```
+
+The `--use_code_coverage` flag is all you need and will instrument only brave related code.
+
+If you need to instrument parts of chromium you can consult the [chromium docs](https://chromium.googlesource.com/chromium/src.git/+/master/docs/testing/code_coverage.md#code-coverage-in-chromium)
+
+
+
