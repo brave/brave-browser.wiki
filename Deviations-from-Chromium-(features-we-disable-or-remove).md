@@ -88,6 +88,8 @@ _Google does not receive any information about which client is performing these 
 - [Requests in devtools are proxied](https://github.com/brave/brave-core/pull/5500)
 - [Requests for Search Engine page favicon (Android) are proxied](https://github.com/brave/brave-core/pull/30734)
 
+Brave does not proxy extensions hosted on Chrome Web Store, since the user chooses to install these.
+
 #### Proxied endpoints
 - `https://dl.google.com/release2/chrome_component/*crl-set*`
 - `https://*.gvt1.com/edgedl/release2/chrome_component/*`
