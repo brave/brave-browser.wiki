@@ -245,7 +245,8 @@ To disable particular upstream tests, add an entry to [brave-core/test/filters/]
 
 ## Obtaining Code Coverage Reports
 
-You can enable a code coverage instrumentation by supplying the `--use_code_coverage` flag to your build.
+On CI you can enable code coverage reporting for linux-x64 builds with the `CI/enable-coverage` flag.
+Locally you can enable a code coverage instrumentation by supplying the `--use_code_coverage` flag to your build.
 If you intent to run browser tests we recommend to perform static build for performance reasons.
 After the building and testing you then can compile a report by calling `npm run coverage-report -- -C ../out/Static_<arch>/coverage/report`
 
