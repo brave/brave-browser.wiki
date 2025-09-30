@@ -13,9 +13,6 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 0.58.x  |    71    | December 4, 2018    | December 20, 2018   | Early release due to holidays  |                         
 | 0.59.x  |    72    | December 20, 2018   | January 29, 2019    |                                |
 | 0.60.x  |    72    | January 29, 2018    | February 19, 2019   |                                |
-
-| Version | Chromium | Migration Date      | Release Date        | Comments                                   |
-| ------- | ---------|---------------------|---------------------|--------------------------------------------|
 | 0.61.x  |    73    | March 5, 2019       | March 12, 2019      |                                            |
 | 0.62.x  |    73    | March 26, 2019      | April 2, 2019       |                                            |
 | 0.63.x  |    74    | April 16, 2019      | April 23, 2019      |                                            |
@@ -114,6 +111,19 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.67.x  |    126   | June 5, 2024        | June 13, 2024       | Release delayed. Originally scheduled to release on `June 11, 2024`. |
 | 1.68.x  |    127   | July 17, 2024       | July 24, 2024       |                                            |
 | 1.69.x  |    128   | August 14, 2024     | August 22, 2024     | Release delayed. Originally scheduled to release on `August 20, 2024`. |
+| 1.70.x  |    129   | September 11, 2024  | September 19, 2024 | Release delayed. Originally scheduled to release on `September 17, 2024`. |
+| 1.71.x  |    130   | October 9, 2024     | October 17, 2024   | Release delayed. Originally scheduled to release on `October 15, 2024`. |
+| 1.72.x  |    N/A   | N/A                 | N/A                | https://community.brave.com/t/channel-migrations-update/579281 |
+| 1.73.x  |    131   | November 6, 2024    | November 13, 2024  | Release delayed. Originally scheduled to release on `November 12, 2024`. |
+| 1.74.x  |    132   | January 8, 2025     | January 15, 2025   | Release delayed. Originally scheduled to release on `January 14, 2025`. | 
+| 1.75.x  |    133   | January 29, 2025    | February 6, 2025   | Release delayed. Originally scheduled to release on `February 4, 2025`. |
+| 1.76.x  |    134   | February 26, 2025   | March 5, 2025      | Release delayed. Originally scheduled to release on `March 4, 2025`. |
+| 1.77.x  |    135   | March 26, 2025      | April 2, 2025      | Release delayed. Originally scheduled to release on `April 1, 2025`. |
+| 1.78.x  |    136   | April 23, 2025      | April 29, 2025     |                                            |
+| 1.79.x  |    137   | May 21, 2025        | May 29, 2025       | Release delayed. Originally scheduled to release on `May 27, 2025`. |
+| 1.80.x  |    138   | June 18, 2025       | June 26, 2025      | Release delayed. Originally scheduled to release on `June 24, 2025`. |
+| 1.81.x  |    139   | July 30, 2025       | August 6, 2025     | Release delayed. Originally scheduled to release on `August 5, 2025`. |
+| 1.82.x  |    140   | August 27, 2025     | September 4, 2025  | Release delayed. Originally scheduled to release on `September 2, 2025`. |
 
 ### Number of days between each release on Release channel
 
