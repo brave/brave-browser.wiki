@@ -181,6 +181,17 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.67.x - 1.68.x | 42 days                   |                                            |
 | 1.68.x - 1.69.x | 28 days                   |                                            |
 | 1.69.x - 1.70.x | 28 days                   |                                            |
+| 1.70.x - 1.71.x | 28 days                   |                                            |
+| 1.71.x - 1.73.x | 28 days                   |                                            |
+| 1.73.x - 1.74.x | 56 days                   |                                            |
+| 1.74.x - 1.75.x | 28 days                   |                                            |
+| 1.75.x - 1.76.x | 28 days                   |                                            |
+| 1.76.x - 1.77.x | 28 days                   |                                            |
+| 1.77.x - 1.78.x | 28 days                   |                                            |
+| 1.78.x - 1.79.x | 28 days                   |                                            |
+| 1.79.x - 1.80.x | 28 days                   |                                            |
+| 1.80.x - 1.81.x | 42 days                   |                                            |
+| 1.81.x - 1.82.x | 28 days                   |                                            |
 
 # Beta & Dev channel dates:
 
