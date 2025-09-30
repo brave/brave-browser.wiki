@@ -2,13 +2,17 @@
 
 ## When to create issues
 
-Nearly all work must have an issue because other processes like release notes and QA are based off of knowing there is an issue for all work. 
+Most work must have an issue because other processes like release notes and QA are based off of knowing there is an issue for all work. 
 
-We do carve out an exception for these cases:
+We do carve out exceptions for these cases:
 - docs
-- CODEOWNER 
+- CODEOWNER
+- Work that doesn't require QA and doesn't require release notes
 
 This list may grow, but it is not acceptable to carve out other exceptions unless this documentation is updated first. 
+
+It is possible to have a single pull request close out multiple issues.
+It is acceptable to keep an issue open if it describes work that is done over multiple pull requests. But at the point that QA or release note are needed, the issue should be closed.
 
 ## Priority labels
 
@@ -67,6 +71,7 @@ If you'd like to set priority on an issue, use a priority label described below.
 - If something is wanted in Dev, Beta, or Release channel, then a PR must be made to the current [version branch](https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule#current-channel-information) and it must get an approval from someone on the [uplift approvers list](https://github.com/brave/brave-browser/wiki/Triage-Guidelines#uplift-approvers) below. That PR must contain the issue link, one PR per channel.
 - Milestone on the issue should match only the smallest version where it is landed currently and NOT where you want it ideally.
 - Milestones on the PRs should match only the version branch that the PR is being merged to.
+- It is possible that a PR that is being uplifted has no associated issue. That means by definition QA and release notes will not be done for that pull request. It is the responsibility of the dev author to make sure what they are landing has an issue if it should be tested or mentioned in release notes. 
 - There is a handy script you can use for uplifting! [Check out the docs here](https://github.com/brave/brave-browser/wiki/Uplifting-a-pull-request)
 - The person doing the original request must see that the PR actually gets merged.
 - This person must only merge, after they see their change in Nightly and test that it works.
