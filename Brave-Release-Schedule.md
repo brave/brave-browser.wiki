@@ -80,20 +80,22 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version         | # of days between releases| Comments                                   |
 |:---------------:|:-------------------------:|---------------------------------------------
-| 1.70.x - 1.71.x | 28 days                   |                                            |
-| 1.71.x - 1.73.x | 28 days                   |                                            |
-| 1.73.x - 1.74.x | 56 days                   |                                            |
-| 1.74.x - 1.75.x | 28 days                   |                                            |
-| 1.75.x - 1.76.x | 28 days                   |                                            |
-| 1.76.x - 1.77.x | 28 days                   |                                            |
-| 1.77.x - 1.78.x | 28 days                   |                                            |
-| 1.78.x - 1.79.x | 28 days                   |                                            |
-| 1.79.x - 1.80.x | 28 days                   |                                            |
-| 1.80.x - 1.81.x | 42 days                   |                                            |
-| 1.81.x - 1.82.x | 28 days                   |                                            |
 | 1.82.x - 1.83.x | 28 days                   |                                            |
 | 1.83.x - 1.84.x | 28 days                   |                                            |
 | 1.84.x - 1.85.x | 35 days                   |                                            |
+| 1.85.x - 1.86.x | 42 days                   |                                            |
+| 1.86.x - 1.87.x | 28 days                   |                                            |
+| 1.87.x - 1.88.x | 28 days                   |                                            |
+| 1.88.x - 1.89.x | 28 days                   |                                            |
+| 1.89.x - 1.90.x | 28 days                   |                                            |
+| 1.90.x - 1.91.x | 28 days                   |                                            |
+| 1.91.x - 1.92.x | 28 days                   |                                            |
+| 1.92.x - 1.93.x | 28 days                   |                                            |
+| 1.93.x - 1.94.x | 28 days                   |                                            |
+| 1.94.x - 1.95.x | 28 days                   |                                            |
+| 1.95.x - 1.96.x | 28 days                   |                                            |
+| 1.96.x - 1.97.x | 28 days                   |                                            |
+| 1.97.x - 1.98.x | 49 days                   |                                            |
 
 # Beta channel migration dates:
 
