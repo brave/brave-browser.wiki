@@ -52,22 +52,22 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
-| 1.70.x  |    129   | September 11, 2024  | September 19, 2024 | Release delayed. Originally scheduled to release on `September 17, 2024`. |
-| 1.71.x  |    130   | October 9, 2024     | October 17, 2024   | Release delayed. Originally scheduled to release on `October 15, 2024`. |
-| 1.72.x  |    N/A   | N/A                 | N/A                | https://community.brave.com/t/channel-migrations-update/579281 |
-| 1.73.x  |    131   | November 6, 2024    | November 13, 2024  | Release delayed. Originally scheduled to release on `November 12, 2024`. |
-| 1.74.x  |    132   | January 8, 2025     | January 15, 2025   | Release delayed. Originally scheduled to release on `January 14, 2025`. | 
-| 1.75.x  |    133   | January 29, 2025    | February 6, 2025   | Release delayed. Originally scheduled to release on `February 4, 2025`. |
-| 1.76.x  |    134   | February 26, 2025   | March 5, 2025      | Release delayed. Originally scheduled to release on `March 4, 2025`. |
-| 1.77.x  |    135   | March 26, 2025      | April 2, 2025      | Release delayed. Originally scheduled to release on `April 1, 2025`. |
-| 1.78.x  |    136   | April 23, 2025      | April 29, 2025     |                                            |
-| 1.79.x  |    137   | May 21, 2025        | May 29, 2025       | Release delayed. Originally scheduled to release on `May 27, 2025`. |
-| 1.80.x  |    138   | June 18, 2025       | June 26, 2025      | Release delayed. Originally scheduled to release on `June 24, 2025`. |
-| 1.81.x  |    139   | July 30, 2025       | August 6, 2025     | Release delayed. Originally scheduled to release on `August 5, 2025`. |
-| 1.82.x  |    140   | August 27, 2025     | September 4, 2025  | Release delayed. Originally scheduled to release on `September 2, 2025`. |
-| 1.83.x  |    141   | September 24, 2025  | October 2, 2025    | Release delayed. Originally scheduled to release on `September 30, 2025`. |
-| 1.84.x  |    142   | October 22, 2025    | October 28, 2025   |                                            |
-| 1.85.x  |    143   | November 19, 2025   | December 2, 2025   |                                            |
+| 1.83.x  |    141   | September 24, 2025  | October 2, 2025     | Release delayed. Originally scheduled to release on `September 30, 2025`. |
+| 1.84.x  |    142   | October 22, 2025    | October 28, 2025    |                                            |
+| 1.85.x  |    143   | November 19, 2025   | December 2, 2025    |                                            |
+| 1.86.x  |    144   | January 7, 2026     | January 13, 2026    |                                            |
+| 1.87.x  |    145   | February 4, 2026    | February 10, 2026   |                                            |
+| 1.88.x  |    146   | March 4, 2026       | March 10, 2026      |                                            |
+| 1.89.x  |    147   | April 1, 2026       | April 7, 2026       |                                            |
+| 1.90.x  |    148   | April 29, 2026      | May 5, 2026         |                                            |
+| 1.91.x  |    149   | May 27, 2026        | June 2, 2026        |                                            |
+| 1.92.x  |    150   | June 24, 2026       | June 30, 2026       |                                            |
+| 1.93.x  |    151   | July 22, 2026       | July 28, 2026       |                                            |
+| 1.94.x  |    152   | August 19, 2026     | August 25, 2026     |                                            |
+| 1.95.x  |    153   | September 16, 2026  | September 22, 2026  |                                            |
+| 1.96.x  |    154   | October 14, 2026    | October 20, 2026    |                                            |
+| 1.97.x  |    155   | November 11, 2026   | November 17, 2026   |                                            |
+| 1.98.x  |    156   | December 16, 2026   | January 5, 2027     |                                            |
 
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
 
