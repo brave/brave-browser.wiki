@@ -14,6 +14,8 @@ This list may grow, but it is not acceptable to carve out other exceptions unles
 It is possible to have a single pull request close out multiple issues.
 It is acceptable to keep an issue open if it describes work that is done over multiple pull requests. But at the point that QA or release note are needed, the issue should be closed.
 
+When there is no issue created, the PR in question should have enough context linked (the "why" and "what" that’s usually in the issue).  This is needed for smoother review and for developers that come across old PRs when using git blame on the code base.
+
 ## Priority labels
 
 If you'd like to set priority on an issue, use a priority label described below.
