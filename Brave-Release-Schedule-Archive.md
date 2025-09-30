@@ -248,6 +248,19 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.67.x  | 126               | May 8, 2024         |                                           |
 | 1.68.x  | 127               | June 5, 2024        |                                           |
 | 1.69.x  | 128               | July 17, 2024       |                                           |
+| 1.70.x  | 129               | August 14, 2024     |                                           |
+| 1.71.x  | 130               | September 11, 2024  |                                           |
+| 1.72.x  | 131               | October 9, 2024     |                                           |
+| 1.73.x  | N/A               | N/A                 | https://community.brave.com/t/channel-migrations-update/579281 |
+| 1.74.x  | 132               | November 6, 2024    |                                           |
+| 1.75.x  | 133               | December 11, 2024   |                                           |
+| 1.76.x  | 134               | January 29, 2025    |                                           |
+| 1.77.x  | 135               | February 26, 2025   |                                           |
+| 1.78.x  | 136               | March 26, 2025      |                                           |
+| 1.79.x  | 137               | April 23, 2025      |                                           |
+| 1.80.x  | 138               | May 21, 2025        |                                           |
+| 1.81.x  | 139               | June 18, 2025       |                                           |
+| 1.82.x  | 140               | July 30, 2025       |                                           |
 
 # Nightly channel dates:
 
