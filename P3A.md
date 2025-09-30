@@ -650,6 +650,15 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 10. Naver
 11. Yahoo Japan
 
+If you performed one or more background search queries in the past day, how many failures did you encounter?
+`Brave.Search.BackupResultsFailures` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-8
+4. 8+
+
 ## NTP 
 
 ### In the past week, what was the highest amount of New Tab Pages created in a day?
