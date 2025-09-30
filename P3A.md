@@ -650,7 +650,7 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 10. Naver
 11. Yahoo Japan
 
-If you performed one or more background search queries in the past day, how many failures did you encounter?
+### If you performed one or more background search queries in the past day, how many failures did you encounter?
 `Brave.Search.BackupResultsFailures` **[D]** **[A]**
 
 0. 0
