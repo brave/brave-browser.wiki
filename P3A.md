@@ -528,16 +528,17 @@ _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
 
 ### Did you switch search engines this week, and if so from what to what?
 
-_`Brave.Search.SwitchEngine`_ **[D]** **[A]** **[iOS]**
+_`Brave.Search.SwitchEngine.2`_ **[D]** **[A]** **[iOS]**
 
-0. No
-1. Yes, from Brave to Google
-2. Yes, from Brave to DuckDuckGo
-3. Yes, from Brave to Other
-4. Yes, from Google to Brave
-5. Yes, from DuckDuckGo to Brave
-6. Yes, from Other to Brave
-7. Yes, from Other to Other
+0. No, currently set to Brave
+1. No, currently set to non-Brave engine
+2. Yes, from Brave to Google
+3. Yes, from Brave to DuckDuckGo
+4. Yes, from Brave to Other
+5. Yes, from Google to Brave
+6. Yes, from DuckDuckGo to Brave
+7. Yes, from Other to Brave
+8. Yes, from Other to Other
 
 ### Did the participant in Group A click on the promo and did they switch their default engine to Brave Search?
 
