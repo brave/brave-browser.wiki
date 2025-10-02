@@ -10,4 +10,8 @@ We also expose `Brave` in the `Sec-Ch-Ua` header (except on iOS where client hin
 
 ## Via JavaScript
 
-If you want to detect Brave, please use the `navigator.brave.isBrave()` JavaScript API. [We make this API unavailable](https://github.com/brave/adblock-lists/blob/c67badc6f1e4409c93d56bd98fae3a1d39671d55/brave-unbreak.txt#L722-L723) in cases where there is website breakage or Brave is blocked or discriminated against.
+If you want to detect Brave, please use the `navigator.brave.isBrave()` JavaScript API. [We make this API unavailable](https://github.com/brave/adblock-lists/blob/c67badc6f1e4409c93d56bd98fae3a1d39671d55/brave-unbreak.txt#L722-L723) in cases where there is website breakage or Brave is blocked or discriminated against. 
+
+### For users
+
+Please let us know (on [GitHub](https://github.com/brave/brave-browser/issues)) if you see websites discriminating against Brave users. You can add `example.com##+js(brave-fix)` to your custom filters to prevent example.com (for example) from reading this JavaScript property.
