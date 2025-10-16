@@ -343,6 +343,8 @@ In order to test a delta update on Windows, do the following:
 
 After code review and QA signoff on the test builds, merge to `master` (do not use a squash merge) and announce it on the appropriate Slack channels. At this time, you can also note for developers any process/style/toolkit/etc. changes required by the new Chromium version.
 
+Note: Before merging, verify that there is an up-to-date test build (excepting trivial changes / acceptable risks) for each of the default platform/architecture combinations. This is especially important if the branch was rebased against `master` after the QA build was performed.
+
 After merging to `master` create uplift PRs as appropriate.
 
 ## Follow-up work
