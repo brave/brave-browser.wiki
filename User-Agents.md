@@ -1,6 +1,6 @@
 ## User Agents used by Brave clients
 
-Brave uses various [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) request headers and user agent client hints ([Sec-CH-UA](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-CH-UA)) on various platforms. The exact values vary depending on what version of the browser you're using and your OS architecture. Also see https://github.com/brave/brave-browser/wiki/Detecting-Brave-(for-Websites).
+Brave uses various [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) request headers and user agent client hints ([Sec-CH-UA](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-CH-UA)) on various platforms. The exact values vary depending on what version of the browser you're using and your OS architecture. Also see [how to detect Brave (for websites)](https://github.com/brave/brave-browser/wiki/Detecting-Brave-(for-Websites)).
 
 ### User Agent by Platform
 
