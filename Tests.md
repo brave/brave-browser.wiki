@@ -18,6 +18,9 @@ The above will run all unittests, but there are 2 different targets you can targ
 
 ```
 npm run test -- brave_unit_tests
+```
+
+```
 npm run test -- brave_components_unittests
 ```
 
