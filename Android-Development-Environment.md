@@ -70,6 +70,8 @@ bundletool build-apks --connected-device --bundle=out/android_Debug_x86/apks/Bra
 bundletool install-apks --apks=out/android_Debug_x86/apks/Bravex86.apks
 ```
 
+You should have the `<brave-browser-dir>/src/brave/script` in your `PYTHONPATH`
+
 # Getting crash dumps for Android
 
 `adb logcat -d | third_party/android_platform/development/scripts/stack --output-directory out/android_Component_arm`
