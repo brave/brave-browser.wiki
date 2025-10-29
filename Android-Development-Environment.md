@@ -58,6 +58,7 @@ npm run build -- Debug --target_os=android --target_arch=arm --target_android_ou
 
 You must have built with `--target_android_output_format=apk`. 
 
+
 Both for devices and if you have a started emulator:
 
 ` ./src/build/android/adb_install_apk.py ./src/out/android_Debug_x86/apks/Bravex86.apk `
@@ -65,6 +66,11 @@ Both for devices and if you have a started emulator:
 Or
 
 ` adb install ./src/out/android_Debug_x86/apks/Bravex86.apk `
+
+To run an emulator, using Android Studio is the easiest way. 
+
+`sudo snap install android-studio --classic`
+
 
 If you have an aab file:
 ```
