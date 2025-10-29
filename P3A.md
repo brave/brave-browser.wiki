@@ -596,7 +596,7 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 
 ### Did you make a Brave Search query today?
 
-`Brave.Search.BraveDaily` **[D]** **[A]**
+`Brave.Search.BraveDaily` **[D]** **[A]** **[iOS]**
 
 1. Yes
 
