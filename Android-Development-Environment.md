@@ -56,6 +56,7 @@ npm run build -- Debug --target_os=android --target_arch=arm --target_android_ou
 
 # Installing a build on Android
 
+You must have built with `--target_android_output_format=apk`
 Both for devices and if you have a started emulator:
 
 ` ./src/build/android/adb_install_apk.py ./src/out/android_Debug_x86/apks/Bravex86.apk `
