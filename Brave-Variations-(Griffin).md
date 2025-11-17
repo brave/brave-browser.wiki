@@ -53,6 +53,7 @@ A feature is the underlying abstraction that links code on the client to studies
 
 
 ## How It Works
+
 **Windows:** Griffin studies can be applied on the first launch, but only when using the stub (online) executables/installers. For more information, see [Issue #34150](https://github.com/brave/brave-browser/issues/34150). When the standalone (offline) executables are used, Griffin studies will work, but not on the first launch; restarting the app is required.
 
 **Mac:** Griffin studies will work, but not on the first launch; restarting the app is required.
@@ -61,4 +62,4 @@ A feature is the underlying abstraction that links code on the client to studies
 
 **Android:** Griffin studies can be applied on the first launch; a restart of the app is not required. For more information, see [PR #20244](https://github.com/brave/brave-core/pull/20244).
 
-**iOS:** Similar to Mac, Griffin studies will work, but not on the first launch; restarting the app is required. Available in version 1.63 or above.
+**iOS:** Similar to Mac, Griffin studies will work, but not on the first launch; restarting the app is required. Available in version 1.63 or above as per [issue #34752](https://github.com/brave/brave-browser/issues/34752). Can follow [issue #44765](https://github.com/brave/brave-browser/issues/44765) for progress regarding `startup` support.
