@@ -6,7 +6,7 @@ The following requests are expected by default without the user opting into any 
 | Endpoint | Description |
 |----------|-------------|
 | `star-randsrv.bsg.brave.com` | used for [STAR](https://brave.com/privacy-updates/19-star/), our privacy-preserving telemetry system |
-| `go-updater.brave.com` | hosts manifests for Brave components including tracker & adblocker lists; the components are then downloaded from `brave-core-ext.s3.brave.com`. See the [repo](https://github.com/brave/go-update) for additional details |
+| `go-updater.brave.com` | hosts manifests for Brave components including tracker & adblocker lists; the components are then downloaded from `brave-core-ext.s3.brave.com`. Chrome components needed in Brave as well also hit this endpoint first. See the [repo](https://github.com/brave/go-update) for additional details |
 | `brave-core-ext.s3.brave.com` | hosts Brave's components |
 | `variations.brave.com` | used for [Griffin](https://github.com/brave/brave-variations/) |
 | `usage-ping.brave.com` | used for [usage pings](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) |
