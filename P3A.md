@@ -312,6 +312,11 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 2. Globally enabled, but the setting is disabled for at least one site
 3. Not globally, but the setting is enabled for at least one site
 
+### Do you have ad-block only mode enabled?
+`Brave.Shields.AdBlockOnlyModeEnabled` **[D]** **[A]**
+
+1. Yes
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
