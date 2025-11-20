@@ -775,19 +775,6 @@ _`Brave.Today.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 3. I'm a first time Brave News user this week and, yes, I returned and used it again the following day
 4. I'm a first time Brave News user this week and, yes, I returned and used it again this week but not the following day
 
-### As a rewards or non-rewards user, how many News ads have I viewed in the past 7 days?
-
-_`Brave.Today.RewardsAdViews`_ or _`Brave.Today.NonRewardsAdViews`_ **[D]** **[A]** **[iOS]**
-
-0. 0
-1. 1
-2. 2-4
-3. 5-12
-4. 13-20
-5. 21-40
-6. 41-80
-7. 81+
-
 ### If you changed your News opt-in status today, what did you change it to?
 
 _`Brave.Today.IsEnabled`_ **[D]** **[A]**
