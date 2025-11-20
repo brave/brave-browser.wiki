@@ -28,6 +28,7 @@ The Shields toggle controls the following privacy features on Desktop:
 - `Reduce language fingerprinting`: controllable globally via `Settings` > `Privacy and security`. See [more details](https://brave.com/privacy-updates/17-language-fingerprinting/).
 - `Client hints`: not controllable yet but should be.
 - `Auto Shred`: not controllable yet but should be.
+- `window.name` clearing
 
 ## Features NOT controlled by Shields (and cannot be) 
 
