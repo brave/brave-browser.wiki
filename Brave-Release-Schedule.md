@@ -52,9 +52,9 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
-| 1.83.x  |    141   | September 24, 2025  | October 2, 2025     | Release Moved. Originally scheduled to release on `September 30, 2025`. |
-| 1.84.x  |    142   | October 22, 2025    | October 29, 2025    | Release Moved. Originally scheduled to release on `October 28, 2025`. |
-| 1.85.x  |    143   | November 19, 2025   | December 3, 2025    | Release Moved. Originally scheduled to release on `December 2, 2025`. |
+| 1.83.x  |    141   | September 24, 2025  | October 2, 2025     | Rescheduled. Originally scheduled to release on `September 30, 2025`. |
+| 1.84.x  |    142   | October 22, 2025    | October 29, 2025    | Rescheduled. Originally scheduled to release on `October 28, 2025`. |
+| 1.85.x  |    143   | November 19, 2025   | December 3, 2025    | Rescheduled. Originally scheduled to release on `December 2, 2025`. |
 | 1.86.x  |    144   | January 7, 2026     | January 13, 2026    |                                            |
 | 1.87.x  |    145   | February 4, 2026    | February 10, 2026   |                                            |
 | 1.88.x  |    146   | March 4, 2026       | March 10, 2026      |                                            |
