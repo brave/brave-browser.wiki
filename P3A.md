@@ -667,9 +667,8 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 
 ## NTP 
 
-### In the past week, what was the highest amount of New Tab Pages created in a day?
-
-`Brave.NTP.NewTabsCreated.3` **[D]** **[A]** **[iOS]**
+### How many new tab pages did you load in the past day? 
+`Brave.NTP.NewTabsCreatedDaily`  **[D]** **[A]**
 
 0. 0
 1. 1
