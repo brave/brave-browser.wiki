@@ -1,5 +1,3 @@
-[WIP]
-
 # Features controlled by Shields
 
 [Brave Shields](https://brave.com/shields/) is Brave's primary layer of privacy protection against websites. 
