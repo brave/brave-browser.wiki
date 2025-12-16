@@ -221,6 +221,12 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 5. 501-1000
 6. Greater than 1000 pages
 
+### Did you use a private window today?
+
+`Brave.Core.PrivateWindowUsed` **[D]** **[A]**
+
+1. Yes
+
 ### Did you update Brave in the last week?
 
 `Brave.Update.Status` **[D]**
