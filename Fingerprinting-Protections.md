@@ -12,12 +12,7 @@ In cases where we block, remove or modify API behavior, we attempt to return emp
 
 In cases where we randomize API values, we attempt to make modifications that are imperceivable to humans, but distinguishing to computers / fingerprinters.  These randomization values are derived from a seed that changes per session, per site (eTLD+1) and per storage area.  Third party frames and script share the seed value of the top level, eTLD+1 domain. This approach is especially useful in fingerprinters that hash together a large number of semi-identifiers into a single identifier, since randomizing just one value "poisons" the entire fingerprint.
 
-More information about Brave's "privacy through randomization" systems can be found in the following blog posts:
-
-- [What’s Brave Done For My Privacy Lately? Episode #3: Fingerprint Randomization](https://brave.com/whats-brave-done-for-my-privacy-lately-episode3/)
-- [What’s Brave Done For My Privacy Lately? Episode #4: Fingerprinting Defenses 2.0
-](https://brave.com/whats-brave-done-for-my-privacy-lately-episode-4-fingerprinting-defenses-2-0/)
-
+More information about Brave's "privacy through randomization" systems can be found in the [privacy series](https://brave.com/privacy-updates/) on Brave's blog.
 
 ## Why does fingerprint.com or some other website say that I am fingerprintable?
 
