@@ -19,15 +19,25 @@ More information about Brave's "privacy through randomization" systems can be fo
 ](https://brave.com/whats-brave-done-for-my-privacy-lately-episode-4-fingerprinting-defenses-2-0/)
 
 
-## Why does [fingerprint.com](https://fingerprint.com/) or some other site say that I am fingerprintable?
+## Why does fingerprint.com or some other website say that I am fingerprintable?
 
-Though their methods are not open source, the [fingerprint.com](https://fingerprint.com/) product demo website appears to compare new browsing data to previously stored patterns. It gives extra weight to factors like how long it’s been since the demo site was last visited. This approach creates an impressive-looking demo but is less effective for real-world scenarios where users visit sites over multiple days.
+You may see claims online that fingerprinting services can accurately fingerprint Brave users. This can be confusing when using Brave, but it doesn't mean your privacy is compromised.
 
-We also suspect that the demo prioritizes generating "consistent" fingerprints over accuracy. This means many users could be assigned the same fingerprint, leading to a high false-positive rate. While this is acceptable for Fingerprint.com's use cases, like [anti-bot](https://fingerprint.com/blog/bot-detection-powered-application-firewall/) and [anti-abuse](https://fingerprint.com/blog/tutorial-how-to-protect-accounts-from-brute-force-attacks/) tools, where a CAPTCHA or login request can handle errors in recognition, it makes their system unreliable for tracking individual users across sites and over time. These issues are amplified on larger platforms and websites.
+### FingerprintJS vs Fingerprint Pro
 
-Having said that, we are actively working on figuring out ways to plug known leaks, and will have more to say soon.
+Brave's anti-fingerprinting measures comprehensively defeat [FingerprintJS](https://github.com/fingerprintjs/fingerprintjs), the open-source browser fingerprinting library. Try visiting the [FingerprintJS demo website](https://fingerprintjs.github.io/fingerprintjs/) in Brave: first in a normal Brave window, and then in a Private Window (or use [any of the testing approaches listed here](https://github.com/brave/brave-browser/wiki/Fingerprinting-Protections#how-to-check-that-braves-fingerprinting-protections-are-working)). Because Brave introduces "noise" into your browser's data, the library cannot generate a stable identifier based on your browser. This has been [confirmed by the library's own developers](https://github.com/fingerprintjs/fingerprintjs/issues/614#issuecomment-781734103), who say that FingerprintJS doesn't work on Brave.
 
-Note that Brave actively blocks requests to [fingerprint.com](https://fingerprint.com/) and other known fingerprinting services as part of our broader anti-tracking features. This is in addition to the best-in-class fingerprinting protections described on this page. For an unbiased evaluation of fingerprinting resistance, we recommend tools like the Electronic Frontier Foundation’s [Cover Your Tracks](https://coveryourtracks.eff.org/). Unlike product demos that aim to sell a service, tools like Cover Your Tracks are built to inform and empower users. We also recommend checking out [privacytests.org](https://privacytests.org/) for a broader evaluation of browsers for privacy.
+[Fingerprint Pro](https://fingerprint.com/pricing/), on the other hand, is a closed-source commercial product selling a user-fingerprinting service. Instead of evaluating browser attributes client-side, the Fingerprint Pro commercial product sends your browser's attributes to their backend, where they are combined with heuristics like the your IP address, time of visit, etc. to generate a fingerprint. 
+
+### Demo vs real-life
+
+Commercial demos are designed to look impressive. If you visit a demo website twice in one minute from the same IP address, their server can "guess" you are the same person, even if Brave has changed the browser's website-visible attributes. In the real world, this fingerprinting method is much less effective. As time passes or you move to a different Wi-Fi network (or use a good VPN [like Brave VPN](https://brave.com/firewall-vpn/)), these server-side guesses fail. These issues are amplified on larger platforms and websites. Our research with privacy browser peers shows that these services have an extremely high false-positive rate, meaning that instead of uniquely identifying you, they are incorrectly lumping you together with many other Brave users.
+
+### How does Brave protect me?
+
+Brave actively blocks network requests to [fingerprint.com](https://fingerprint.com/)'s domains and other known fingerprinting services as part of our broader anti-tracking features. This is in addition to the best-in-class fingerprinting protections described on this page. 
+
+For an unbiased evaluation of fingerprinting resistance, we recommend tools like the Electronic Frontier Foundation's [Cover Your Tracks](https://coveryourtracks.eff.org/). Unlike product demos that aim to sell a service, tools like Cover Your Tracks are built to inform and empower users. We also recommend checking out open-source automated privacy tests like done by [privacytests.org](https://privacytests.org/) as well as [academic research](https://dl.acm.org/doi/pdf/10.1145/3308558.3313703) for a broader and better evaluation of browsers for privacy.
 
 ## How to check that Brave's fingerprinting protections are working
 
