@@ -456,6 +456,12 @@ _`Brave.Rewards.PageViewCount`_ **[D]** **[A]**
 2. 4-5
 3. 6+
 
+### If you don't have Brave set as your default search engine and you have Rewards enabled, do you have a wallet connected?
+`Brave.Rewards.NonBraveSearchWalletConnected` **[D]** **[A]**
+
+0. No
+1. Yes
+
 ## Sync 
 
 ### Have you enabled sync?
@@ -523,6 +529,23 @@ Note: we count only omnibox events that trigger a search.
 ### Which is your currently selected search engine?
 
 _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
+
+0. Other
+1. Google
+2. DuckDuckGo
+3. Startpage
+4. Bing
+5. Qwant
+6. Yandex
+7. Ecosia
+8. Brave Search
+9. Daum
+10. Naver
+11. Yahoo Japan
+
+### If you have Rewards enabled/disabled, what is your default search engine?
+
+`Brave.Search.DefaultEngine.Rewards` or `Brave.Search.DefaultEngine.NonRewards` **[D]** **[A]**
 
 0. Other
 1. Google
