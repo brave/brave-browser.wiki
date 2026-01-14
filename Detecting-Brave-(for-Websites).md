@@ -2,7 +2,7 @@ In general, it is not a privacy goal for the Brave browser to hide from websites
 
 ## Via User Agent string
 
-Brave uses the same User Agent request header as Chrome for Web compatibility reasons on desktop and Android. On iOS, as of version 1.78, Brave uses same User Agent as Safari except we also add `Brave/1`. In testing, we found that some websites broke on encountering an uncommon User Agent. We hide `Brave/1` on iOS [in cases](https://github.com/brave/adblock-lists/blob/master/brave-lists/brave-checks.txt) where there is website breakage or Brave is blocked or discriminated against.
+On desktop and Android, Brave uses the same User Agent request header as Chrome for Web compatibility reasons. On iOS, as of version 1.78, Brave uses same User Agent as Safari except we also add `Brave/1`. In testing, we found that some websites broke on encountering an uncommon User Agent. We hide `Brave/1` on iOS [in cases](https://github.com/brave/adblock-lists/blob/master/brave-lists/brave-checks.txt) where there is website breakage or Brave is blocked or discriminated against.
 
 See https://github.com/brave/brave-browser/wiki/User-Agents.
 
