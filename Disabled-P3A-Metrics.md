@@ -391,14 +391,6 @@ _`Brave.Shields.DomainFingerprintSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 4) 21-30
 5) 31+
 
-### Which extra ad-block filter lists do you have enabled this month?
-`Brave.Shields.FilterLists` **[D]** **[A]**
-
-0. None
-1. One or more hardcoded filter lists
-2. One or more custom filter lists
-3. Both hardcoded & custom filter lists
-
 ### If you filed a web compatibility report this week, how did you file it?
 
 _`Brave.Webcompat.UISource`_ **[D]** **[A]**
