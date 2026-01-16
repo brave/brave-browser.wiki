@@ -323,6 +323,15 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 
 1. Yes
 
+### How many non-custom filter lists do you have enabled, in addition to the default lists?
+`Brave.Shields.FilterLists.2` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6+
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
