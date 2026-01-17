@@ -123,7 +123,7 @@ Note: Records the corresponding preference (`"Help improve Brave's features and 
 
 ### How many unique domains did you load in the past week?
 
-_`Brave.Core.DomainsLoaded`_ **[D]** **[A]**
+_`Brave.Core.DomainsLoaded.Default`_ or _`Brave.Core.DomainsLoaded.NonDefault`_ **[D]** **[A]**
 
 0. 0 domains
 1. 1-4
@@ -637,10 +637,11 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 0. No
 1. Yes
 
-### Did you make a Brave Search query today?
+### If you made a Brave Search query today, is Brave your default browser?
 
-`Brave.Search.BraveDaily` **[D]** **[A]** **[iOS]**
+`Brave.Search.BraveDaily.2` **[D]** **[A]** **[iOS]**
 
+0. No
 1. Yes
 
 ### If you used the search widget in the past 7 days, how many queries did you perform this week?
