@@ -1347,7 +1347,7 @@ _`Brave.AIChat.ContextMenu.LastUsageTime`_ **[D]**
 3. 26-50 tabs
 4. More than 50 tabs
 
-If you used Leo skills in the past week, how many conversations did you engage in the past week?
+### If you used Leo skills in the past week, how many conversations did you engage in the past week?
 
 `Brave.AIChat.SkillsWeeklySessions` **[D]** **[A]**
 
@@ -1356,14 +1356,14 @@ If you used Leo skills in the past week, how many conversations did you engage i
 3. 11-20
 4. 21+
 
-If you used Leo skills in the past week, what was the most used entry point?
+### If you used Leo skills in the past week, what was the most used entry point?
 
 `Brave.AIChat.SkillsEntryPoint` **[D]** **[A]**
 
 1. Typed skill naturally
 2. Selected skill from autocomplete menu
 
-If you used Leo skills in the past week, what was the average amount of skill prompts per chat?
+### If you used Leo skills in the past week, what was the average amount of skill prompts per chat?
 
 `Brave.AIChat.SkillAvgPrompts` **[D]** **[A]**
 
@@ -1372,7 +1372,7 @@ If you used Leo skills in the past week, what was the average amount of skill pr
 3. 11-20
 4. 21+
 
-If you used Leo in the past week, what percentage of chats this week used skills?
+### If you used Leo in the past week, what percentage of chats this week used skills?
 
 `Brave.AIChat.PercentChatsWithSkill` **[D]** **[A]**
 
@@ -1382,7 +1382,7 @@ If you used Leo in the past week, what percentage of chats this week used skills
 3. Greater than 50%, less than or equal to 75%
 4. Greater than 75%
 
-If you used Leo in the past month, how many skilled prompts were made?
+### If you used Leo in the past month, how many skilled prompts were made?
 
 `Brave.AIChat.SkillMonthlyPrompts` **[D]** **[A]**
 
@@ -1391,7 +1391,7 @@ If you used Leo in the past month, how many skilled prompts were made?
 3. 4-10
 4. 11+
 
-If you used Leo skills in the past week, what was the average session duration?
+### If you used Leo skills in the past week, what was the average session duration?
 
 `Brave.AIChat.SessionDurationWithSkill` **[D]** **[A]**
 
@@ -1401,7 +1401,7 @@ If you used Leo skills in the past week, what was the average session duration?
 3. 11-20 minutes
 4. 21+ minutes
 
-If you used Leo skills, when was the last usage of a skill?
+### If you used Leo skills, when was the last usage of a skill?
 
 `Brave.AIChat.SkillsLastEngagementTime` **[D]** **[A]**
 
@@ -1412,7 +1412,7 @@ If you used Leo skills, when was the last usage of a skill?
 5. 28–59 days ago
 6. 60 days ago or more
 
-If you have at least one Leo skill, how many skills do you have?
+### If you have at least one Leo skill, how many skills do you have?
 
 `Brave.AIChat.SkillsCount` **[D]** **[A]**
 
@@ -1421,7 +1421,7 @@ If you have at least one Leo skill, how many skills do you have?
 3. 11-20
 4. 21+
 
-If you used Leo skills in the past week, how many unique skills did you use?
+### If you used Leo skills in the past week, how many unique skills did you use?
 
 `Brave.AIChat.SkillsUsed` **[D]** **[A]**
 
