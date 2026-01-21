@@ -1,4 +1,4 @@
-Here are instructions on how to build the [brave-browser Linux packages](https://brave-browser.readthedocs.io/en/latest/installing-brave.html#linux) during development.
+Here are instructions on how to build the [brave-browser Linux packages](https://brave.com/linux) during development.
 
 # Normal user
 
