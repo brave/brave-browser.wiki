@@ -74,7 +74,6 @@ The following are used in official release builds:
   * brave_android_keystore_password
   * brave_android_keystore_path
   * brave_safebrowsing_api_key
-  * brave_safetynet_api_key (not set in PRs)
 * macOS
   * notary_password
   * notary_user
