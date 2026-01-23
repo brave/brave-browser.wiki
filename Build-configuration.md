@@ -14,7 +14,6 @@ The following are used in official release builds:
   * bitflyer_sandbox_client_secret
   * bitflyer_sandbox_fee_address
   * bitflyer_sandbox_url
-  * brave_ai_chat_endpoint
   * brave_google_api_endpoint
   * brave_google_api_key
   * brave_pref_hash_seed
