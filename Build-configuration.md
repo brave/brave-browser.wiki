@@ -19,7 +19,6 @@ The following are used in official release builds:
   * brave_google_api_key
   * brave_infura_project_id
   * brave_pref_hash_seed
-  * brave_referrals_api_key
   * brave_services_key
   * brave_services_key_id
   * brave_stats_api_key
