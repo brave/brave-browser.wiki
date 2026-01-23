@@ -17,7 +17,6 @@ The following are used in official release builds:
   * brave_ai_chat_endpoint
   * brave_google_api_endpoint
   * brave_google_api_key
-  * brave_infura_project_id
   * brave_pref_hash_seed
   * brave_services_key
   * brave_services_key_id
