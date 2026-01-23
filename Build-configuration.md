@@ -6,7 +6,6 @@ Since each of these flags is tied to a service that Brave has to pay to maintain
 The following are used in official release builds:
 
 * All platforms
-  * binance_client_id
   * bitflyer_production_client_id
   * bitflyer_production_client_secret
   * bitflyer_production_fee_address
