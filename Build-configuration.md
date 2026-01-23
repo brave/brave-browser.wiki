@@ -67,7 +67,6 @@ The following are used in official release builds:
   * zebpay_sandbox_client_id
   * zebpay_sandbox_client_secret
   * zebpay_sandbox_oauth_url
-  * brave_p3a_enabled true
 * Android
   * brave_android_developer_options_code
   * brave_android_key_password
