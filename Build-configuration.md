@@ -25,7 +25,6 @@ The following are used in official release builds:
   * brave_stats_updater_url
   * brave_sync_endpoint
   * brave_variations_server_url
-  * brave_zero_ex_api_key
   * dcheck_always_on (set to `true` in PRs on non-Windows x64 platforms)
   * email_aliases_api_key
   * gclient_custom_deps
