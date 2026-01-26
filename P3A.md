@@ -65,7 +65,7 @@ _`Brave.Uptime.BrowserOpenTime.2`_ **[D]** **[A]**
 
 ### Have you made Brave your default browser?
 
-`_Brave.Core.IsDefault_` and `Brave.Core.IsDefaultDaily` **[D]**
+`_Brave.Core.IsDefault_` and `Brave.Core.IsDefaultDaily.2` **[D]**
 
 1. No
 2. Yes
