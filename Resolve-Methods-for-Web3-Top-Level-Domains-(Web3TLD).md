@@ -136,3 +136,9 @@ Solana Name Service | Solana Mainnet | [Helius RPC Service](https://www.helius.d
 | .zano          | Unstoppable Domains    |
 
 ### Brave Takedown Policy
+
+More details on Brave's Takedown Policy for .brave Web3TLDs can be found on our [help center]https://support.brave.app/hc/en-us/articles/36769327396877--brave-Takedown-Policy).
+
+### Brave's Web3TLD Support Policy
+
+Occasionally a Web3TLD will be created that Brave cannot support either for security reasons or namespace conflicts or other reasons. We document them in our blog post the defined our [Crypto DNS Strategy](https://brave.com/blog/brave-crypto-dns-strategy/). Some examples of Web3TLDs that are unsupported are `.hi` and `.go` because they conflict with ICANN's 2-letter reservation for ccTLDs and `.888` because it conflicts with omnibox resolution of IP addresses such as `http://127.888` resolving to `http://127.0.3.120/`
