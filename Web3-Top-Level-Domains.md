@@ -5,7 +5,7 @@ Brave Browser currently supports resolution of multiple Web3 Top Level Domains (
 
 1. `Ask`: This is the default option which Brave would ask whether to enable Unstoppable Domains support when visiting .crypto domains.
 2. `Disabled`: Disable the support of Unstoppable Domains.
-3. `Enabled`: Brave will be using the [resolution provider](https://github.com/brave/brave-browser/wiki/Resolve-Methods-for-Unstoppable-Domains/_edit#resolution-providers) listed below to call to the smart contract on a blockchain to resolve the Web3TLD name lookup requests.
+3. `Enabled`: Brave will be using the [resolution provider](https://github.com/brave/brave-browser/wiki/Web3-Top-Level-Domains#resolution-providers) listed below to call to the smart contract on a blockchain to resolve the Web3TLD name lookup requests.
 
 ### Desktop Settings
 visit `brave://settings/web3` to configure:
