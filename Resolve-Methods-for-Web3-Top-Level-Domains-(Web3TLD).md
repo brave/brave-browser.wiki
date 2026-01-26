@@ -137,7 +137,7 @@ Solana Name Service | Solana Mainnet | [Helius RPC Service](https://www.helius.d
 
 ### Brave Takedown Policy
 
-More details on Brave's Takedown Policy for .brave Web3TLDs can be found on our [help center]https://support.brave.app/hc/en-us/articles/36769327396877--brave-Takedown-Policy).
+More details on Brave's Takedown Policy for .brave Web3TLDs can be found on our [help center](https://support.brave.app/hc/en-us/articles/36769327396877--brave-Takedown-Policy).
 
 ### Brave's Web3TLD Support Policy
 
