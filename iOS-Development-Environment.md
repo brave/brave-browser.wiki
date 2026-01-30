@@ -16,7 +16,7 @@ Xcode will handle building `brave-core` for you based on the scheme and target y
 
 Note: Xcode builds brave-core using a **scheme pre-action**, which unfortunately does not show any progress indicator when you start the build aside from showing the "Stop" button. You can monitor progress from the build log until the pre-action completes.
 
-Alternatively, if you'd like you can still build brave-core yourself using the standard `npm run build` commands and Xcode will use the output.
+Alternatively, if you'd like you can still build brave-core yourself using the standard `npm run build` commands and Xcode will use the output. An example would be `npm run build -- Debug --target_os=ios --target_arch=arm64 --target_environment=simulator` will compile a BraveCore framework built for the iOS simulator using the Debug build configuration.
 
 ### Building without brave-core
 
