@@ -143,7 +143,7 @@ Brave does not proxy extensions hosted on Chrome Web Store, since the user choos
 - Reporting Observers are enabled but don't work (calling will no-op). See [here](https://github.com/brave/brave-core/pull/4578) for where it was disabled and see [here](https://github.com/brave/brave-core/pull/24726) for where it was re-enabled but made to do nothing.
 - Open Search adding engines has a toggle (`Index other search engines`) and is [disabled by default](https://github.com/brave/brave-core/pull/9602).
 - Access to [Storage Access API](https://developer.mozilla.org/en-US/docs/Web/API/Storage_Access_API) is disabled in Brave by [always rejecting the permission request](https://github.com/brave/brave-core/blob/master/chromium_src/components/content_settings/core/browser/content_settings_registry.cc#L328-L357).
-- When group policy is in place, [Brave does NOT disable secure DNS](https://github.com/brave/brave-core/pull/33168). Chrome/Chromium will disable secure DNS in the UI and force the administrator to define a policy if they want a value other than `Off`.
+- When group policy is in place, Brave does NOT disable secure DNS. Chrome/Chromium will disable secure DNS in the UI and force the administrator to define a policy if they want a value other than `Off`. See [here](https://github.com/brave/brave-core/pull/33168) and [here](https://github.com/brave/brave-core/pull/33267).
 
 ### Comments
 
