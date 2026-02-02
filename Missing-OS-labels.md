@@ -1,7 +1,9 @@
 # Labeling
 
-We use the same repository for both Android and Desktop, and iOS uses this repository as a dependency.
-Additionally, we sometimes have code which only applies to one particular operating system. To help QA we ask that each valid issue in a release should have at least one OS label.
+Most brave-core issues should have "OS labels” to indicate which platforms / OS the issue relates to. This is true _even if_ the PR for the issue does not need QA testing (i.e., has the `QA/No` label).
+
+Brave uses this repo to tracking issues for all supported platforms (desktop, Android, and iOS).
+However, some issues in this repo (and some code in [brave-](https://github.com/brave/brave-core)) apply to only some platforms. To help QA test PRs and changes, each issue in a release should have at least one OS label.
 
 The available OS labels are:
 
