@@ -41,6 +41,10 @@ The browser provides the following values in the query parameters of the request
 | adsEnabled | Ads status flag | true or false | true |
 | wallet2 ([this was removed in v1.87](https://github.com/brave/brave-browser/issues/51641)) | 3-bit bit field for monthly, weekly, daily usage. The most significant bit indicates Wallet usage in the current month, and the least significant bit indicates daily usage in the current day. | 0 to 7 | 7 for daily, weekly and monthly usage, 4 for monthly usage, 2 for weekly usage, 1 for daily usage
 | arch | CPU architecture Brave is compiled for | X86, x86_64, ia64, arm64, ppc64 | x86_64 |
+| braveSearch | Brave Search count for yesterday | numeric value | 15 |
+| googleSearch | Google search count for yesterday | numeric value | 8 |
+| otherSearch | Other search engine count for yesterday | numeric value | 3 |
+| staleSearch | Total count for searches between 2 and 28 days ago | numeric value | 142 |
 
 # What aggregated data is built from the usage requests?
 
@@ -57,9 +61,8 @@ The browser provides the following values in the query parameters of the request
 | MRU | Monthly returning users | Count of requests for a year_month_day where monthly is true and first is false |
 | Daily retention | Percentage of installations that use the browser a specific number of days after installation (capped at 14 days) | Count of requests for a year_month_day where dtoi is X, divided by the number of requests on X in which first is true |
 | Weekly retention | Percentage of installations that use the browser at least one time in a calendar week compared to the number installed on a target week | Count of requests for year_month_day where woi is X, divided by the number of requests in the week starting on X in which first is true |
+| Search DAU | Daily search users | Three sums of search requests (Brave, Google, other) for a year_month_day. This is used to better understand how Brave Search is utilized compared to other engines. |
 
 # Privacy Considerations
 
 The Brave usage counting system is specifically designed to not rely on personally identifying information. The system builds usage counts by aggregating the usage requests sent over the course of a single calendar day.
-
-
