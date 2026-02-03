@@ -64,4 +64,4 @@ The browser provides the following values in the query parameters of the request
 
 # Privacy Considerations
 
-The Brave usage counting system is specifically designed to not rely on personally identifying information. The system builds usage counts by aggregating the usage requests sent over the course of a single calendar day.
+The Brave usage counting system is specifically designed to not rely on personally identifying information. The system builds usage counts over the course of a single calendar day by aggregating the usage requests sent.
