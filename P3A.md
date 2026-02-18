@@ -997,6 +997,13 @@ _`Brave.VPN.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 3. 5% - 33%
 4. 33%+
 
+### Was VPN system service installation successful?
+
+`Brave.VPN.SystemServicesInstalled` **[D]**
+
+0. No
+1. Yes
+
 ## Playlist 
 
 ### As a user that used Playlist at least once, when was the last time I used or added content to Brave Playlist?
