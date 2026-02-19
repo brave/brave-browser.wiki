@@ -997,7 +997,7 @@ _`Brave.VPN.NewUserReturning`_ **[D]** **[A]** **[iOS]**
 3. 5% - 33%
 4. 33%+
 
-### Was VPN system service installation successful?
+### If your client attempted to install VPN system services this week, was the last installation attempt successful?
 
 `Brave.VPN.SystemServicesInstalled` **[D]**
 
