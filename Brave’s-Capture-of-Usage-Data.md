@@ -39,7 +39,6 @@ The browser provides the following values in the query parameters of the request
 | ref | Referral code (now limited to a small set of 50 to 100 affiliated referrers if this Brave instance was downloaded via a referral link) | ABC123 formatted string or the value none | ABC123 |
 | dtoi | Date of browser installation. Only reported in the 30 days after installation. | YYYY-MM-DD formatted date | 2020-11-18 |
 | adsEnabled | Ads status flag | true or false | true |
-| arch | CPU architecture Brave is compiled for | X86, x86_64, ia64, arm64, ppc64 | x86_64 |
 | braveSearch | Brave Search count for yesterday | numeric value | 15 |
 | googleSearch | Google search count for yesterday | numeric value | 8 |
 | otherSearch | Other search engine count for yesterday | numeric value | 3 |
