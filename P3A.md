@@ -227,6 +227,21 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 
 1. Yes
 
+### In the past week, what percentage of your active browsing time was media playing?
+`Brave.Core.MediaSessionUsage` **[D]** **[A]**
+
+0. 0%
+1. 1-20%
+2. 21-40%
+3. 41-60%
+4. 61-80%
+5. 81-100%
+
+### Did you use a Tor window in the past day?
+`Brave.Core.TorWindowUsed` **[D]**
+
+1. Yes
+
 ### Did you update Brave in the last week?
 
 `Brave.Update.Status` **[D]**
@@ -704,6 +719,41 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 3. 3-8
 4. 8+
 
+### If you have Brave/Google/Other set as your default engine, how many Brave search queries did you make in the past day?
+
+`Brave.Search.DailyQueries.BraveDefault`, `Brave.Search.DailyQueries.GoogleDefault`, `Brave.Search.DailyQueries.YahooDefault`,  `Brave.Search.DailyQueries.DDGDefault`, `Brave.Search.DailyQueries.OtherDefault` **[D]** **[A]**
+
+1. 1-3
+2. 4-7
+3. 8+
+
+### If you used Brave Search in the past day, what percentage of your initial queries originated from typing a query directly into the address bar?
+`Brave.Search.OmniboxTypedPercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### If you used Brave Search in the past day, what percentage of your initial queries originated from clicking a Search Suggestion in the address bar dropdown?
+`Brave.Search.OmniboxSuggestionPercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### If you used Brave Search in the past day, what percentage of your initial queries originated from the New Tab Page Search Widget?
+`Brave.Search.NTPSearchPercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
 ## NTP 
 
 ### How many new tab pages did you load in the past day? 
@@ -899,6 +949,18 @@ _`Brave.Today.SidebarFilterUsages`_ **[D]** **[A]**
 ### Have you used the wallet in this month?
 
 _`Brave.Wallet.UsageMonthly`_ **[D]** **[A]**
+
+1. Yes
+
+### Have you used the wallet in this week?
+
+_`Brave.Wallet.UsageWeekly`_ **[D]** **[A]**
+
+1. Yes
+
+### Have you used the wallet today?
+
+_`Brave.Wallet.UsageDaily`_ **[D]** **[A]**
 
 1. Yes
 
