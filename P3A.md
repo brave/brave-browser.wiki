@@ -754,6 +754,21 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 4. 81-95%
 5. 96-100%
 
+### If you used the Quick Search toolbar in the past week, which icon did you press the most?
+`Brave.Search.QuickMostUsedAction` **[A]**
+
+1. Leo
+2. Default engine
+3. Google
+4. YouTube
+5. Bing
+6. Ecosia
+7. DuckDuckGo
+8. Qwant
+9. Startpage
+10. Brave
+11. Other
+
 ## NTP 
 
 ### How many new tab pages did you load in the past day? 
