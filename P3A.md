@@ -242,6 +242,65 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 
 1. Yes
 
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from Pinned Favorites on the New Tab Page?
+`Brave.Core.CustomTopSitesSourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from Most Frequented tiles on the New Tab Page?
+`Brave.Core.FrequentTopSitesSourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from the Bookmarks Bar or Manager?
+`Brave.Core.BookmarksSourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from typing a specific URL directly into the address bar?
+`Brave.Core.DirectURLSourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from selecting a History item (previously visited page) in the address bar dropdown?
+`Brave.Core.HistorySourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) were opened externally (e.g. from another app)?
+`Brave.Core.ExternalNavigationSourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### Did you make any browser-initiated navigations in the past reporting period (24 hours)?
+`Brave.Core.Navigated` **[D]** **[A]**
+
+1. Yes
+
 ### Did you update Brave in the last week?
 
 `Brave.Update.Status` **[D]**
