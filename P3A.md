@@ -828,6 +828,24 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 10. Brave
 11. Other
 
+### If you used Brave Search in the past day, what percentage of your initial queries originated from the Brave Search widget?
+`Brave.Search.WidgetSearchPercent` **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### If you used Brave Search in the past day, what percentage of your initial queries originated from the quick search toolbar?
+`Brave.Search.QuickSearchPercent` **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
 ## NTP 
 
 ### How many new tab pages did you load in the past day? 
