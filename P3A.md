@@ -296,6 +296,15 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 4. 81-95%
 5. 96-100%
 
+### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from a PWA window?
+`Brave.Core.PWASourcePercent` **[D]** **[A]**
+
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
 ### Did you make any browser-initiated navigations in the past reporting period (24 hours)?
 `Brave.Core.Navigated` **[D]** **[A]**
 
