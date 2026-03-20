@@ -24,6 +24,7 @@ At the moment, the following rule types are supported:
 - `redirect`: the destination URL is extracted from a query string parameter
 - `base64,redirect`: the destination URL is extracted from a query string parameter, but the value of the parameter is base64-encoded and must therefore be base64-decoded prior to redirecting to it
 - `regex-path`: the destination URL is extracted from the URL path using a regex specified in the `param`
+- `regex-path-template`: the destination URL is constructed by extracting elements from the URL using a regex specified in `param` (similar to `regex-path`) and inserting them into a URL template specified by `redirect_url_template`.
 
 The `redirect` and `base64,redirect` rules expect the query string to be encoded in the standard way that HTML5 forms are (i.e. `?key1=value1&key2=value2`). It doesn’t work for any other encodings.
 
@@ -49,7 +50,7 @@ There's a key called `prepend_scheme: http|https` that, only if specified, will 
 
 Here's an example:
 
-```
+```json
 [
   {
     "include": [
@@ -69,6 +70,58 @@ Here's an example:
 With this rule, the URL https://brave.com/braveattentiontoken.org would be debounced to https://braveattentiontoken.org/ if the user preference `brave.de_amp.enabled` (the De-AMP pref) is switched on. Note that https://brave.com/xyz would not be debounced despite matching the param pattern because xyz is not a valid URL even after prepending https scheme to it.
 
 For more info, check the [GitHub issue](https://github.com/brave/brave-browser/issues/23121).
+
+## Writing a template rule (`regex-path-template` action)
+
+The `regex-path-template` action constructs a destination URL by substituting regex capture groups into a URL template. This is useful when the destination URL cannot be constructed by simply concatenating the capture groups (as `regex-path` does), but instead requires placing them at specific positions in a new URL.
+
+The rule requires two fields:
+
+- `param`: a regex with one or more capture groups (same as `regex-path`)
+- `redirect_url_template`: a URL template with `$1`..`$9` placeholders corresponding to the capture groups
+
+### Example
+
+The URL shortener `y2u.be` redirects to YouTube videos. The path contains a video ID that needs to be placed into a query parameter:
+
+```json
+{
+  "include": [
+    "*://y2u.be/*"
+  ],
+  "exclude": [],
+  "action": "regex-path-template",
+  "param": "^/(.+)$",
+  "redirect_url_template": "https://www.youtube.com/watch?v=$1"
+}
+```
+
+This converts `https://y2u.be/dQw4w9WgXcQ` to `https://www.youtube.com/watch?v=dQw4w9WgXcQ`.
+
+#### Multiple capture groups
+
+Templates can reference multiple capture groups:
+
+```json
+{
+  "include": [
+    "*://tracker.example.com/*"
+  ],
+  "exclude": [],
+  "action": "regex-path-template",
+  "param": "^/([^/]+)/([^/]+)$",
+  "redirect_url_template": "https://$1.example.org/page/$2"
+}
+```
+
+This converts `https://tracker.example.com/www/landing` to `https://www.example.org/page/landing`.
+
+### Validation
+
+The following rules are enforced at match time:
+
+- Every capture group must have a corresponding placeholder in the template and vice versa.
+- Maximum of 9 capture groups (`$1`..`$9`).
 
 ## Writing `redirect` and `base64,redirect` rules
 
