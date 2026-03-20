@@ -416,13 +416,13 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 4. 6+
 
 ### If your global "Upgrade connections to HTTPS" setting is not disabled, what is it set to?
-`Brave.Shields.UpgradeHTTPSGlobal`
+`Brave.Shields.UpgradeHTTPSGlobal` **[D]** **[A]**
 
 1. Standard
 2. Strict
 
 ### Do you have "Upgrade connections to HTTPS" set to strict for at least one site?
-`Brave.Shields.UpgradeHTTPSPerSite`
+`Brave.Shields.UpgradeHTTPSPerSite` **[D]** **[A]**
 
 1. Yes
 
