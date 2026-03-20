@@ -415,6 +415,17 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 3. 3-5
 4. 6+
 
+### If your global "Upgrade connections to HTTPS" setting is not disabled, what is it set to?
+`Brave.Shields.UpgradeHTTPSGlobal`
+
+1. Standard
+2. Strict
+
+### Do you have "Upgrade connections to HTTPS" set to strict for at least one site?
+`Brave.Shields.UpgradeHTTPSPerSite`
+
+1. Yes
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
