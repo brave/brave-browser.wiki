@@ -1304,6 +1304,7 @@ _`Brave.AIChat.AcquisitionSource`_ **[D]**
 4. App menu item
 5. Omnibox command
 6. 'Open in Leo' search engine result action
+7. NTP widget
 
 ### Did you use Leo this month?
 
@@ -1384,6 +1385,7 @@ _`Brave.AIChat.ContextMenu.LastUsageTime`_ **[D]**
 4. App menu item
 5. Omnibox command
 6. 'Open in Leo' search engine result action
+7. NTP widget
 
 ### If you used Leo for the first time this week, how many prompts did you submit in your first session?
 
