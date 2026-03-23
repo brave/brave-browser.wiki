@@ -426,6 +426,11 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 
 1. Yes
 
+### Do you have shields developer mode enabled?
+`Brave.Shields.DevModeEnabled` **[D]** **[A]**
+
+1. Yes
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
