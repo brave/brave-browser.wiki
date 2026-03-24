@@ -807,6 +807,7 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 
 `Brave.Search.DailyQueries.BraveDefault`, `Brave.Search.DailyQueries.GoogleDefault`, `Brave.Search.DailyQueries.YahooDefault`,  `Brave.Search.DailyQueries.DDGDefault`, `Brave.Search.DailyQueries.OtherDefault` **[D]** **[A]**
 
+0. 0
 1. 1-3
 2. 4-7
 3. 8+
