@@ -34,6 +34,18 @@ Brave allows first-party analytics scripts as long as the script does not engage
 
 Brave also aims to empower users who wish to block first-party advertising and tracking scripts, even though doing so often comes at an increased risk of website breakage. Many Shields settings have two levels of strength to accommodate these use cases for advanced users, and Brave's adblocker is extensible with custom filter list entries and subscriptions.
 
+### URL parameters
+
+There are three ways in which Brave alters URL parameters located in the query string. All of these work the same way in _standard_ and _aggressive_ Shields. URL parameters are left untouched on pages where Shields is _off_.
+
+The first one is that we support the `$removeparam` directive in any *custom rule or additional list added by the user*. For example, if a user enables AdGuard’s _Tracking URL blocker list_, it will work as in AdGuard and uBlock Origin. Note that this directive is **ignored** in lists that are enabled by default in Brave since these filters are covered by the next two features.
+
+The second one is the [query string filter](https://github.com/brave/brave-browser/wiki/Query-String-Filter), a privacy feature which automatically removes parameters used to **track individuals across sites**.
+
+Finally, the third mechanism, [copy clean link](https://github.com/brave/brave-browser/wiki/Copy-clean-link), targets URLs which are shared via the clipboard. This one aims to **remove all unnecessary parameters** from URLs whether or not they impact a user’s privacy.
+
+We do make an exception to the above policy when it comes to video ads which can be disabled via URL parameters. We have some `$removeparam` filters in a [Brave-maintained list](https://github.com/brave/adblock-lists/blob/master/brave-lists/brave-firstparty.txt) that are active whenever Shields adblocking is enabled.
+
 ## Blocking Techniques and Methods
 
 Brave makes a best effort attempt to enforce the above policy, through a number of steps.  The majority of the below described techniques are controlled by the "Shields" panel in Brave, and can be disabled if and when the user desires too.  Because of platform restrictions, Brave is not able to use all of these techniques on iOS, though we are constantly looking for ways of increasing protections on that platform.
