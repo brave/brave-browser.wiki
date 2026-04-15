@@ -27,16 +27,6 @@ The following are used in official release builds:
   * email_aliases_api_key
   * gclient_custom_deps
   * gclient_custom_vars
-  * gemini_production_api_url
-  * gemini_production_client_id
-  * gemini_production_client_secret
-  * gemini_production_fee_address
-  * gemini_production_oauth_url
-  * gemini_sandbox_api_url
-  * gemini_sandbox_client_id
-  * gemini_sandbox_client_secret
-  * gemini_sandbox_fee_address
-  * gemini_sandbox_oauth_url
   * goma_server_host
   * google_default_client_id
   * google_default_client_secret
