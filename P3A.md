@@ -242,6 +242,12 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 
 1. Yes
 
+### Do you have Widevine enabled?
+`Brave.Core.WidevineEnabled` **[D]** **[A]**
+
+0. No
+1. Yes
+
 ### What percentage of your browser-initiated navigations in the past reporting period (24 hours) originated from Pinned Favorites on the New Tab Page?
 `Brave.Core.CustomTopSitesSourcePercent` **[D]** **[A]**
 
@@ -308,6 +314,7 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 ### Did you make any browser-initiated navigations in the past reporting period (24 hours)?
 `Brave.Core.Navigated` **[D]** **[A]**
 
+0. No
 1. Yes
 
 ### Did you update Brave in the last week?
