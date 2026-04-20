@@ -812,12 +812,13 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 
 ### If you have Brave/Google/Other set as your default engine, how many Brave search queries did you make in the past day?
 
-`Brave.Search.DailyQueries.BraveDefault`, `Brave.Search.DailyQueries.GoogleDefault`, `Brave.Search.DailyQueries.YahooDefault`,  `Brave.Search.DailyQueries.DDGDefault`, `Brave.Search.DailyQueries.OtherDefault` **[D]** **[A]**
+`Brave.Search.DailyQueries.BraveDefault.2`, `Brave.Search.DailyQueries.GoogleDefault.2`, `Brave.Search.DailyQueries.YahooDefault.2`,  `Brave.Search.DailyQueries.DDGDefault.2`, `Brave.Search.DailyQueries.OtherDefault.2` **[D]** **[A]**
 
-0. 0
-1. 1-3
-2. 4-7
-3. 8+
+0. Did not navigate at all
+1. Did navigate, but did not search
+2. 1-3
+3. 4-7
+4. 8+
 
 ### If you used Brave Search in the past day, what percentage of your initial queries originated from typing a query directly into the address bar?
 `Brave.Search.OmniboxTypedPercent` **[D]** **[A]**
