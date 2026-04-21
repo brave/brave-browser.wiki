@@ -539,19 +539,6 @@ _`Brave.Rewards.PageViewCount`_ **[D]** **[A]**
 0. No
 1. Yes
 
-### If you have rewards enabled, which ad types do you have enabled?
-
-`Brave.Rewards.AdTypesEnabled.2` **[D]** **[A]**
-
-0. None
-1. NTP only
-2. Push only
-3. NTP + Push
-4. Search ads only
-5. Search + NTP
-6. Search + Push
-7. Search + NTP + Push
-
 ### If you have Rewards enabled and a payout account connected, did you enable search ads this week?
 
 `Brave.Rewards.SearchResultAdsOptin` **[D]**
