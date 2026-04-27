@@ -6,12 +6,8 @@ Since each of these flags is tied to a service that Brave has to pay to maintain
 The following are used in official release builds:
 
 * All platforms
-  * bitflyer_production_client_id
-  * bitflyer_production_client_secret
   * bitflyer_production_fee_address
   * bitflyer_production_url
-  * bitflyer_sandbox_client_id
-  * bitflyer_sandbox_client_secret
   * bitflyer_sandbox_fee_address
   * bitflyer_sandbox_url
   * brave_google_api_endpoint
@@ -40,22 +36,14 @@ The following are used in official release builds:
   * updater_dev_endpoint
   * updater_prod_endpoint
   * uphold_production_api_url
-  * uphold_production_client_id
-  * uphold_production_client_secret
   * uphold_production_fee_address
   * uphold_production_oauth_url
   * uphold_sandbox_api_url
-  * uphold_sandbox_client_id
-  * uphold_sandbox_client_secret
   * uphold_sandbox_fee_address
   * uphold_sandbox_oauth_url
   * zebpay_production_api_url
-  * zebpay_production_client_id
-  * zebpay_production_client_secret
   * zebpay_production_oauth_url
   * zebpay_sandbox_api_url
-  * zebpay_sandbox_client_id
-  * zebpay_sandbox_client_secret
   * zebpay_sandbox_oauth_url
 * Android
   * brave_android_developer_options_code
