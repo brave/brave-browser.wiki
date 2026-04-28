@@ -59,7 +59,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.87.x  |    145   | February 4, 2026    | February 12, 2026   | Rescheduled. Originally scheduled to release on `February 10, 2026`. |
 | 1.88.x  |    146   | March 4, 2026       | March 11, 2026      | Rescheduled. Originally scheduled to release on `March 10, 2026`. |
 | 1.89.x  |    147   | April 1, 2026       | April 9, 2026       | Rescheduled. Originally scheduled to release on `April 7, 2026`. |
-| 1.90.x  |    148   | April 29, 2026      | May 5, 2026         |                                            |
+| 1.90.x  |    148   | April 29, 2026      | May 7, 2026         | Rescheduled. Originally scheduled to release on `May 5, 2026`. |
 | 1.91.x  |    149   | May 27, 2026        | June 2, 2026        |                                            |
 | 1.92.x  |    150   | June 24, 2026       | June 30, 2026       |                                            |
 | 1.93.x  |    151   | July 22, 2026       | July 28, 2026       |                                            |
