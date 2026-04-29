@@ -662,7 +662,7 @@ _`Brave.Search.DefaultEngine.4`_ **[D]** **[A]** **[iOS]**
 10. Naver
 11. Yahoo Japan
 
-### Did you switch search engines this week, and if so from what to what?
+### Did you switch search engines in the past day, and if so from what to what?
 
 _`Brave.Search.SwitchEngine.2`_ **[D]** **[A]** **[iOS]**
 
