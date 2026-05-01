@@ -1,17 +1,17 @@
-Griffin is Brave's version of Google's Finch - A backend for Chromium's variation service. The variations service is a browser component to progressively roll-out and test new features in Chromium-based browsers. Griffin provides the following capabilities to improve security, reliability and user experience:
+Griffin is Brave's version of Google's Finch - a backend for Chromium's variation service. The variations service is a browser component to progressively roll out and test new features in Chromium-based browsers. Griffin provides the following capabilities to improve security, reliability and user experience:
 
 1. Staged Rollouts
 2. Private Statistical Experiments
 3. Parameter Updates
 
 ## Staged Rollouts
-Staged rollouts are a way to test feature changes on a progressively increasing fraction of the user population. That way product risk is reduced by detecting unintended side effects, like web compatibility issues, early on before rolling them out to the whole user base.
+Griffin lets Brave roll out features gradually. Staged rollouts are a way to test feature changes on a progressively increasing fraction of the user population. That way product risk is reduced by detecting unintended side effects, like website compatibility issues, early on before rolling them out to the whole user base.
 
 ## Private Statistical Experiments
-Statistical experiments or A/B tests are a form of randomized controlled trials (RCTs) and a popular method to compare different variations of a product. The key mechanism hereby is the random assignment of browsers into groups, each of which then executes variant-conditional code. The goal is to detect a meaningful difference between the variations, e.g. a significant drop in the number of crashes.
+Griffin allows random browser assignment into groups, each of which then executes variant-conditional code. While it doesn't do telemetry itself, Griffin enables Brave to do statistical experiments using privacy-preserving analytics ([P3A](https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Brave)). Statistical experiments or A/B tests are a form of randomized controlled trials (RCTs) and a popular method to compare different variations of a product. The goal is to detect a meaningful difference between the variations, e.g. a significant drop in the number of crashes. **If you disable P3A in Brave, you disable reporting on statistical experiments.**
 
 ## Parameter Updates
-In its simplest form the variations service can be used as a parameter server to control the configuration of features remotely. This is crucial for example if we want to immediately disable a vulnerable feature without having to rush a hotfix.
+Griffin lets Brave control configuration of features remotely. This is crucial if we want to immediately disable a vulnerable feature without having to rush a hotfix.
 
 # Variations are private and transparent
 With these benefits in mind, Brave’s privacy and security promises always trump any potential upside of new features like the use of variations. This is why we impose the following restrictions on the service, following our usual privacy-first principles:
@@ -21,12 +21,14 @@ With these benefits in mind, Brave’s privacy and security promises always trum
 * Privacy reviews
 
 ## Unchanged Data Collection Policy
-There are two ways that variations could affect data collection. The first are HTTP logs on the variations server since each browser has to periodically request the configuration file. Like with all Brave services, the file is being served through a CDN and request logs are never persisted.
+There are two ways that variations could affect data collection. 
 
-In the case of experiments one has to either observe existing downstream metrics like crash report numbers, or implement a dedicated response measurement to be able to analyse the effect of variations. For the latter, we don’t allow anything but our proven mechanism for [privacy preserving product analytics](https://brave.com/privacy-preserving-product-analytics-p3a/) (P3A).
+The first are HTTP logs on the variations server since each browser has to periodically request the configuration file. Like with all Brave services, the file is being served through a CDN and request logs are never persisted.
+
+The second is reporting on statistical experiments. In the case of experiments one has to either observe existing downstream metrics like crash report numbers, or implement a dedicated response measurement to be able to analyse the effect of variations. For the latter, we don’t allow anything but our proven mechanism for [privacy preserving product analytics](https://brave.com/privacy-preserving-product-analytics-p3a/) (P3A).
 
 ## Everything is Open Source
-To verify and audit the workings of the variations service there are several options. As always the entire codebase is open source:
+To verify and audit the workings of the variations service there are several options. As always, the entire codebase is open source:
 
 * The variations service browser component in [Chromium](https://source.chromium.org/chromium/chromium/src/+/master:components/variations/service/variations_service.h).
 * All resources to generate, sign and serve variations in the [brave-variations](https://github.com/brave/brave-variations) repository.
