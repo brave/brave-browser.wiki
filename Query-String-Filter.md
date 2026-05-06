@@ -19,7 +19,7 @@ All issues related to this feature are tagged with the [privacy/query-filter lab
 
 ### List
 
-The current list of parameters we filter can be seen in the [`query_filter` component](https://github.com/brave/brave-core/blob/master/components/query_filter/utils.cc#L21).
+The current list of parameters we filter can be seen in the [`query_filter` component](https://github.com/brave/brave-core/blob/master/components/query_filter/browser/utils.cc#L21).
 
 There are three types of rules:
 
