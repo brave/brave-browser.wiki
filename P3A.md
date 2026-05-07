@@ -1089,14 +1089,14 @@ _`Brave.Wallet.NewUserReturning`_ **[D]** **[A]**
 
 ### If you have ever sent a transaction, have you sent one in the past 7 days?
 
-_`Brave.Wallet.EthTransactionSent`_, _`Brave.Wallet.SolTransactionSent`_, _`Brave.Wallet.BtcTransactionSent`_, _`Brave.Wallet.ZecTransactionSent`_ [D] [A]
+_`Brave.Wallet.EthTransactionSent`_, _`Brave.Wallet.SolTransactionSent`_, _`Brave.Wallet.BtcTransactionSent`_, _`Brave.Wallet.ZecTransactionSent`_, _`Brave.Wallet.AdaTransactionSent`_ [D] [A]
 
 0. No
 1. Yes
 
 ### As an active ETH/SOL/BTC/ZEC user (that currently has an active account, or previously has had one), how many accounts do you have with a non-zero balance?
 
-_`Brave.Wallet.ActiveEthAccounts`_, _`Brave.Wallet.ActiveSolAccounts`_, _`Brave.Wallet.ActiveBtcAccounts`_, _`Brave.Wallet.ActiveZecAccounts`_ [D] [A]
+_`Brave.Wallet.ActiveEthAccounts`_, _`Brave.Wallet.ActiveSolAccounts`_, _`Brave.Wallet.ActiveBtcAccounts`_, _`Brave.Wallet.ActiveZecAccounts`_, _`Brave.Wallet.ActiveAdaAccounts`_ [D] [A]
 
 0. 0 accounts
 1. 1 account
