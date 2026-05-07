@@ -296,11 +296,6 @@ _`Brave.Wallet.NFTDiscoveryEnabled`_ **[D]** **[A]**
 0. No
 1. Yes
 
-### How you used the wallet this week?
-_`Brave.Wallet.UsageWeekly`_ **[D]** **[A]**
-
-1. Yes
-
 ### Do you have privacy report enabled?
 _`Brave.PrivacyHub.IsEnabled`_ **[A]**
 
