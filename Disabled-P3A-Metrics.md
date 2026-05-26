@@ -243,59 +243,6 @@ _`Brave.VPN.DaysInMonthUsed`_ **[D]** **[A]** **[iOS]**
 6) 16 to 20 days
 7) More than 20 days
 
-### As an active FIL user (that currently has an active account, or previously has had one), how many accounts do you have with a non-zero balance?
-_`Brave.Wallet.ActiveFilAccounts`_ [D] [A]
-
-0) 0 accounts
-1) 1 account
-2) 2 accounts
-3) 3 accounts
-4) 4-7 accounts
-5) 8+ accounts
-
-### What is your preferred Ethereum/Solana provider?
-_`Brave.Wallet.EthProvider.4`_ and _`Brave.Wallet.SolProvider.2`_ **[D]**
-
-0. None, because no wallet is setup
-1. None, because the default provider setting is set to "Extensions (no fallback)"
-2. Brave Wallet (wallet is setup, no installed extension; setting is "Extensions (Brave Wallet fallback)")
-3. Brave Wallet (wallet is setup, an extension may potentially be installed but cannot override native provider; setting is "Brave Wallet")
-4. Third-party extension (not overriding a setup Brave Wallet; setting is most likely "Extensions (Brave Wallet fallback)", but could be "Extensions (no fallback)")
-5. Third-party extension (overriding a setup Brave Wallet; setting is "Extensions (Brave Wallet fallback)")
-
-### If you have ever sent a transaction, have you sent one in the past 7 days?
-_`Brave.Wallet.FilTransactionSent`_ [D] [A]
-
-0) No
-1) Yes
-
-### Has the Wallet keyring been created?
-`Brave.Wallet.KeyringCreated` **[D]** **[A]**
-
-0. No
-1. Yes
-
-### As a Brave Wallet user, when was the last time I unlocked the wallet?
-_`Brave.Wallet.LastUsageTime`_ **[D]** **[A]**
-
-1) Within the last 6 days
-2) 7 - 13 days ago
-3) 14 - 20 days ago
-4) 21 - 27 days ago
-5) 28 - 59 days ago
-6) 60 days ago or more
-
-### Did you use the NFT gallery for the first time this week?
-_`Brave.Wallet.NFTNewUser`_ **[D]** **[A]**
-
-1. Yes
-
-### As a user that has used the wallet at least once, do you have NFT discovery enabled?
-_`Brave.Wallet.NFTDiscoveryEnabled`_ **[D]** **[A]**
-
-0. No
-1. Yes
-
 ### Do you have privacy report enabled?
 _`Brave.PrivacyHub.IsEnabled`_ **[A]**
 
@@ -422,16 +369,6 @@ _`Brave.Webcompat.UISource`_ **[D]** **[A]**
 ### If you’re a Brave Rewards user with a custodial account linked, is your Auto-Contribute feature ON?
 _`Brave.Rewards.AutoContributionsState.3`_ **[D]** **[A]**
 0. No
-1. Yes
-
-### If you created a wallet within the last week, did you make a deposit this week?
-_`Brave.Wallet.NewUserBalance`_ **[D]** **[A]**
-
-1) Yes
-
-### How you used the wallet in the past day?
-_`Brave.Wallet.UsageDaily`_ **[D]** **[A]**
-
 1. Yes
 
 ### Do you have cookie consent notice blocking enabled?
