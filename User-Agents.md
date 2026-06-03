@@ -11,8 +11,8 @@ Brave uses various [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTT
 | Windows (Desktop) | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36` | `"Brave";v="137", "Chromium";v="137", "Not/A)Brand";v="24"` | We don't include `Brave` in the Sec-CH-UA header sent to websites that discriminate against Brave users, see [here](https://github.com/brave/brave-browser/wiki/Detecting-Brave-(for-Websites)) |
 | Android (Mobile) | `Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36` | `"Brave";v="137", "Chromium";v="137", "Not/A)Brand";v="24"` | We don't include `Brave` in the Sec-CH-UA header sent to websites that discriminate against Brave users, see [here](https://github.com/brave/brave-browser/wiki/Detecting-Brave-(for-Websites)) |
 | Android (`Request Desktop Site`) | `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36` | `"Brave";v="137", "Chromium";v="137", "Not/A)Brand";v="24"` | We don't include `Brave` in the Sec-CH-UA header sent to websites that discriminate against Brave users, see [here](https://github.com/brave/brave-browser/wiki/Detecting-Brave-(for-Websites)) |
-| iOS (Mobile) | `Mozilla/5.0 (iPhone; CPU iPhone OS 18_4_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Brave/1 Mobile/15E148 Safari/604.1` | N/A | Client Hints are not available on iOS |
-| iOS (`Request Desktop Site`) | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Brave/1 Version/18.4.1 Safari/605.1.15` | N/A | Client Hints are not available on iOS |
+| iOS (Mobile) | `Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1 Brave` | N/A | Client Hints are not available on iOS |
+| iOS (`Request Desktop Site`) | `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15 Brave` | N/A | Client Hints are not available on iOS |
 
 
 
