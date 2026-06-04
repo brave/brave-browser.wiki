@@ -42,7 +42,7 @@ Privacy reviews scrutinise any new study with respect to its impact on the ident
 # Variations under the Hood
 The variations service consists of Chromium’s browser component and a server, which hosts a configuration file - also called seed file - containing definitions for all variations. Variations break down into studies, each containing a list of experiments. Each experiment can be thought of as a set of enabled and/or disabled features with parameters. As described in the previous section, there are strict rules around which studies can run in the browser.
 
-The browser pulls a new version of the seed file, once on startup and subsequently every 30 minutes. The seed file is then parsed internally by Chromium’s [variation service](https://source.chromium.org/chromium/chromium/src/+/master:components/variations/service/variations_service.h).
+The browser periodically pulls a new version of the seed file. The seed file is then parsed internally by Chromium's [variation service](https://source.chromium.org/chromium/chromium/src/+/master:components/variations/service/variations_service.h).
 
 ## Studies
 A study is a set of experiments conducted on clients according to filter rules concerning country, platform and version. In the case of an A/B test the experiment can be thought of as the group that the browser signs-up to with a defined probability, e.g. "Group A" and "Group B" with both a 50% chance of being selected.
@@ -65,3 +65,32 @@ A feature is the underlying abstraction that links code on the client to studies
 **Android:** Griffin studies can be applied on the first launch; a restart of the app is not required. For more information, see [PR #20244](https://github.com/brave/brave-core/pull/20244).
 
 **iOS:** Similar to Mac, Griffin studies will work, but not on the first launch; restarting the app is required. Available in version 1.63 or above as per [issue #34752](https://github.com/brave/brave-browser/issues/34752). Can follow [issue #44765](https://github.com/brave/brave-browser/issues/44765) for progress regarding `startup` support.
+
+## Seed Fetch Schedule
+
+The browser downloads a fresh seed file on a repeating schedule. The exact behavior differs by platform.
+
+**Desktop (Windows/Mac/Linux)**
+
+- **At startup:** a fetch fires immediately.
+- **Repeating:** every **30 minutes** thereafter; if a fetch fails, the next attempt is scheduled **5 minutes** later.
+
+**Mobile (Android/iOS)**
+
+No repeating timer. Instead:
+
+- **At startup:** fetches only if `now > last_fetch_time + 30 min` (throttled by a stored preference). On Android fresh installs, this fetch can block startup briefly, so the first launch uses Griffin.
+- **On foreground:** waits 5 seconds, then applies the same 30-minute throttle check.
+
+## Applying New Studies / Restart Requirement
+
+For an already-running browser, a restart is required to apply any newly downloaded variation change. This is true regardless of what changed: a new study, a filter, or a parameter value.
+
+Practical scenarios:
+
+| Scenario | When study is applied |
+|---|---|
+| **Windows stub (online) installer** | Studies downloaded during install; applied on **first launch** without a restart. |
+| **Windows standalone (offline) installer / Mac / Linux / iOS** | Seed is fetched on first launch, but studies are applied only after a **restart**. |
+| **Android** | Studies applied on **first launch**; no restart needed. |
+| **Existing install — seed updated in background** | New seed is downloaded automatically every ~30 minutes. Changes take effect only after the **next browser restart**. |
