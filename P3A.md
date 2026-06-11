@@ -908,6 +908,14 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 4. Homepage: DDG
 5. Homepage: other
 
+### If the Fresh NTP after Idle feature is enabled and you manually switched the opening screen setting this week, what was the switch?
+
+`Brave.NTP.OpeningScreenSwitch` **[A]**
+
+0. From "New tab after inactivity" to another setting
+1. From another setting to "New tab after inactivity"
+2. Other
+
 ## Today 
 
 ### Have you ever used Brave Today?
@@ -1679,6 +1687,34 @@ _`Brave.DayZero.Variant`_ **[D]** **[A]**
 
 0. No
 1. Yes
+
+## Email Aliases
+
+### If you copied an Email Alias to your clipboard in the past week, how many times did you perform the action?
+
+`Brave.EmailAliases.ClipboardCopyCount` **[D]**
+
+1. 1-5
+2. 6-15
+3. 15+
+
+### If you have email aliases enabled, how many notes do you have?
+
+`Brave.EmailAliases.NotesCount` **[D]**
+
+0. 0
+1. 1-5
+2. 6-15
+3. 15+
+
+### If you accessed the Email Aliases settings page for the first time ever, how did you access the page?
+
+`Brave.EmailAliases.SettingsPageMethod` **[D]**
+
+0. Context menu
+1. Autofill bubble
+2. App menu
+3. Manual navigation
 
 ## Metrics Proposed/Under Development
 
