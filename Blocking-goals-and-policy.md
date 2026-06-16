@@ -1,5 +1,3 @@
-# Privacy Protections In Brave
-
 Brave modifies how websites execute, and what network requests websites can make.  Brave does this to protect user privacy, improve website performance, and generally improve the experience for users.  This document describes both the policy Brave uses to decide what to block and modify, and the techniques Brave uses to approximate the policy in the browser.  We can only at best "approximate" the policy because of the wide variety in how websites work, and the efforts trackers go to circumvent user protections.
 
 ## Blocking Goals and Policy
