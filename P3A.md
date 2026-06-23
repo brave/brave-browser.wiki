@@ -235,7 +235,8 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 2. 21-40%
 3. 41-60%
 4. 61-80%
-5. 81-100%
+5. 81-95%
+6. 96-100%
 
 ### Did you use a Tor window in the past day?
 `Brave.Core.TorWindowUsed` **[D]**
