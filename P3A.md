@@ -228,7 +228,7 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 1. Yes
 
 ### In the past week, what percentage of your active browsing time was media playing?
-`Brave.Core.MediaSessionUsage` **[D]** **[A]**
+`Brave.Core.MediaSessionUsage.2` **[D]** **[A]**
 
 0. 0%
 1. 1-20%
