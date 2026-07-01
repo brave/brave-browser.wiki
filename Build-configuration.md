@@ -26,8 +26,6 @@ The following are used in official release builds:
   * safebrowsing_api_endpoint
   * service_key_aichat
   * service_key_stt
-  * updater_dev_endpoint
-  * updater_prod_endpoint
 * Android
   * brave_android_developer_options_code
   * brave_android_key_password
