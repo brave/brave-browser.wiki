@@ -1717,6 +1717,14 @@ _`Brave.DayZero.Variant`_ **[D]** **[A]**
 2. App menu
 3. Manual navigation
 
+## Web3
+
+### Did you interact with a dapp?
+
+`Brave.Web3.DappVisited` **[D]** **[A]**
+
+1. Yes
+
 ## Metrics Proposed/Under Development
 
 Metrics in various states of development can be found in the `brave-browser` issue log with the `feature/new-metric` label:
