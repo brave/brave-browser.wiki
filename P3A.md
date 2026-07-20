@@ -327,6 +327,12 @@ _`Brave.Core.FailedHTTPSUpgrades.2`_ **[D]** **[A]**
 3. Yes, with the legacy implementation.
 4. Yes, with Omaha 4.
 
+### Did you report the combined search study metric today?
+
+`Brave.Core.CombinedSearchStudy` **[D]** **[A]**
+
+0. Yes
+
 ## Welcome 
 
 ### What was the last screen that you viewed during the browser onboarding process?
@@ -789,14 +795,14 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 10. Naver
 11. Yahoo Japan
 
-### If you performed one or more background search queries in the past day, how many failures did you encounter?
-`Brave.Search.BackupResultsFailures` **[D]** **[A]**
+### In the past day, what percentage of background search result retrievals failed?
+`Brave.Search.BackupResultsFailures.2` **[D]** **[A]**
 
-0. 0
-1. 1
-2. 2
-3. 3-8
-4. 8+
+0. 0%
+1. 1-25%
+2. 26-50%
+3. 51-75%
+4. 76-100%
 
 ### If you have Brave/Google/Other set as your default engine, how many Brave search queries did you make in the past day?
 
