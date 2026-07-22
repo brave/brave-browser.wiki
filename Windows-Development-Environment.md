@@ -2,6 +2,10 @@ You should follow the steps from Chromium's [Checking out and Building Chromium 
 
 Before you begin, make sure your system satisfies the [system requirements](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md#system-requirements).
 
+## Developer Mode
+
+Enable [Developer Mode](https://learn.microsoft.com/en-us/windows/advanced-settings/developer-mode#enable-developer-mode) on machine.
+
 ## Antivirus
 
 [Exclusions should be added](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) for working directories in any active antivirus software ([Defender Antivirus](https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus) is enabled by default).
