@@ -26,6 +26,10 @@ After installing Git, configure it according to the ["Get the Code" section](htt
 
 Install Node.js v24+ from https://nodejs.org/.
 
+## PNPM
+
+Install pnpm v11+ via `npm install -g pnpm@latest` or other methods listed on https://pnpm.io/installation.
+
 ## Python
 
 Install Python v3 from https://www.python.org/downloads/windows/. When building, the system uses the `depot_tools` version of Python. Some legacy scripts require Python 2.7.
