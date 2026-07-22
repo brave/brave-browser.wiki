@@ -35,7 +35,7 @@ This are flags that you can use for rewards. Flags can help you out testing thin
 ### How to run it
 
 #### Running it from source
-`npm run start -- --rewards=[options]`
+`pnpm run start --rewards=[options]`
 
 #### Packaged version
 `[path-to-your-package] --rewards=[options]`
@@ -45,7 +45,7 @@ Option name | Option value | Description
 ------------ | ------------- | -------------
 staging | boolean | You can use this option for switching between production and staging servers
 reconcile-interval |integer | Define what the interval should be between monthly contributions in minutes.
-short-retries | boolean | Enables short retries intervals that can be used for testing contribution failures 
+short-retries | boolean | Enables short retries intervals that can be used for testing contribution failures
 current-country | string | Indicates the country that this installation should be considered. Currently, only "JP" is effective but any string value will be evaluated.
 
 ### Usage

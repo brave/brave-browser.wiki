@@ -16,7 +16,7 @@ If `window.web3` is accessed, then we show an infobar to install Crypto Wallets.
 
 A number of settings are kept relating to Crypto Wallets.
 
-Seed related keys: 
+Seed related keys:
 - `brave.wallet.aes_256_gcm_siv_nonce`
 - `brave.wallet.encrypted_seed`
 
@@ -61,12 +61,12 @@ You can see the list of extensions and versions that are being served via this e
 
 - Make sure all changes are committed to brave/ethereum-remote-client
 - Run the Jenkins job `brave-ethereum-remote-client-build`
-- In the `publish` phase it will ask for OTP, get it from 1password in the Developers Shared vault under "npm - devops"
-- Update the version pinned in brave-core-crx-packager [here](https://github.com/brave/brave-core-crx-packager/blob/master/package.json#L11) and in the lock file. 
+- In the `publish` phase it will ask for OTP, get it from 1password in the Developers Shared vault under "pnpm - devops"
+- Update the version pinned in brave-core-crx-packager [here](https://github.com/brave/brave-core-crx-packager/blob/master/package.json#L11) and in the lock file.
 - Commit and merge that change :)
 - Run the Jenkins job `brave-core-ext-ethereum-remote-client-update-publish-dev`
 
-There is no need to manually purge the dev updater cache, it does so every 5 - 15 minutes. 
+There is no need to manually purge the dev updater cache, it does so every 5 - 15 minutes.
 
 Send a message to #wallet something like this:
 
@@ -80,10 +80,10 @@ Milestone: https://github.com/brave/brave-browser/milestone/182?closed=1
 
 ### Testing
 
-It's a good idea to check the version number before and after you start QA'ing to make sure the new one is available. 
-Please note that the automatic version of extensions generated on the development server is different from the production server. 
+It's a good idea to check the version number before and after you start QA'ing to make sure the new one is available.
+Please note that the automatic version of extensions generated on the development server is different from the production server.
 
-To QA new Crypto Wallets releases use the development component updater with a fresh profile.  
+To QA new Crypto Wallets releases use the development component updater with a fresh profile.
 
 To do this you can use the command line argument `--use-dev-goupdater-url`.
 
@@ -91,9 +91,9 @@ You can use a clean profile without clearing with this as well: `--user-data-dir
 
 If you're using a development build, you can set the dev server via this npmrc environment in ~/.npmrc:
 
-`updater_dev_endpoint=https://go-updater-dev.bravesoftware.com/extensions` 
+`updater_dev_endpoint=https://go-updater-dev.bravesoftware.com/extensions`
 
-You can test a new profile using the dev component with something like this:   
+You can test a new profile using the dev component with something like this:
 `open -a Brave\ Browser\ Beta.app --args --use-dev-goupdater-url --user-data-dir=$(mktemp -d)`
 
 ### Sign off

@@ -29,7 +29,7 @@ For each chromium release, the chromium GRD and GRDP files that we wish to make 
   - Add a mapping to `get_original_grd` function in `brave/script/lib/transifex.py`
 - Add any whole-file string replacement rules to the `rebaseBraveStringFilesOnChromiumL10nFiles` function
   - Add any specific xml transforms to `chromium-rebase-l10n.py`
-- In Brave-Browser, run `npm run chromium_rebase_l10n`
+- In Brave-Browser, run `pnpm run chromium_rebase_l10n`
   - This will output a new or modified .grd[p] file which should be committed.
   - `_override.grd` files are generated automatically (please don't make edits to them). There are a [series of regex replacements done](https://github.com/brave/brave-core/blob/master/script/lib/grd_string_replacements.py) (ex: Chrome => Brave) and these `_override.grd` files will get overwritten each time.
 
@@ -79,7 +79,7 @@ https://github.com/brave/brave-browser/wiki/Information-for-localizers
   - `brave_generated_resources`, and
   - all `*_override` files.
   - Leave the rest unchecked!
-- The officially supported (by Chromium) languages are: 
+- The officially supported (by Chromium) languages are:
 <hr/>
 af, <b>am</b>, <b>ar</b>, as, az, be, <b>bg</b>, <b>bn</b>, bs, <b>ca</b>, <b>cs</b>, cy, <b>da</b>, <b>de</b>, <b>el</b>, <b>en-GB</b>, en, <b>es</b>, <b>es-419</b>, <b>et</b>, eu, <b>fa</b>, <b>fi</b>, <b>fil</b>, <b>fr-CA</b>, <b>fr</b>, <b>gl</b>, gu, <b>he</b>, <b>hi</b>, <b>hr</b>, <b>hu</b>, hy, <b>id</b>, is, <b>it</b>, <b>ja</b>, ka, kk, km, <b>kn</b>, <b>ko</b>, ky, lo, <b>lt</b>, <b>lv</b>, mk, ml, mn, mr, <b>ms</b>, my, ne, <b>nl</b>, <b>no</b>, pa, <b>pl</b>, <b>pt-BR</b>, <b>pt-PT</b>, or, <b>ro</b>, <b>ru</b>, si, <b>sk</b>, <b>sl</b>, sq, sr-Latn, <b>sr</b>, <b>sv</b>, <b>sw</b>, ta, te, <b>th</b>, <b>tr</b>, <b>uk</b>, ur, uz, <b>vi</b>, <b>zh-CN</b>, zh-HK, <b>zh-TW</b>, zu
 <hr/>
@@ -141,7 +141,7 @@ Vietnamese    (vi)
 ```
 
 - The total cost is usually in the hundreds to thousands range, but usually below 10k.  If it's above 10k then please get special approval and make sure everything is being selected correctly.
- 
+
 
 ## Information for localizers:
 This information can now be found [here](https://github.com/brave/brave-browser/wiki/Information-for-localizers)
@@ -164,12 +164,12 @@ To run these command you will need Python3 (3.10.x) with the following modules:
   * transifex-python==2.1.0
 
 ```
-npm run push_l10n
+pnpm run push_l10n
 ```
 
 Run this to pull down new xtb and translation files:
 
-`npm run pull_l10n`
+`pnpm run pull_l10n`
 
 Do a commit for all the string translation updates (`message.json` and/or `xtb` files).
 
@@ -182,13 +182,13 @@ These steps should be done any time we have new strings and any time we rebase o
 Pushing changes to Transifex:
 
 ```
-npm run push_l10n -- --extension=ethereum-remote-client
+pnpm run push_l10n --extension=ethereum-remote-client
 ```
 
 Pulling changes from Transifex:
 
 ```
-npm run pull_l10n -- --extension=ethereum-remote-client
+pnpm run pull_l10n --extension=ethereum-remote-client
 ```
 
 A rule for developing w/ strings for this extension: Never change a MetaMask source string text, instead change the l10n ID that's being used and add the string into `brave/app/_locales/en/messages.json`

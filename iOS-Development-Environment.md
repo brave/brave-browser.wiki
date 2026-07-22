@@ -2,7 +2,7 @@
 
 1. First follow the [macOS Development Environment](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment) prerequisites. (With one exception: iOS requires Xcode 26.0 and iOS Simulator 26.0)
 
-2. If you haven't already cloned brave-core, please follow the instructions in [brave-browser's README](https://github.com/brave/brave-browser/blob/master/README.md) to do so. Note: After cloning and running `npm run init -- --target_os=ios` you may need to have `depot_tools` in your PATH (e.g. `$ export PATH="$PATH:/path/to/src/brave/vendor/depot_tools"`)
+2. If you haven't already cloned brave-core, please follow the instructions in [brave-browser's README](https://github.com/brave/brave-browser/blob/master/README.md) to do so. Note: After cloning and running `pnpm run init --target_os=ios` you may need to have `depot_tools` in your PATH (e.g. `$ export PATH="$PATH:/path/to/src/brave/vendor/depot_tools"`)
 
 Note:
 
@@ -10,19 +10,19 @@ The iOS build used to be found in a separate [brave-ios](https://github.com/brav
 
 # Building
 
-Start Xcode with `npm run ios_bootstrap -- --open_xcodeproj`
+Start Xcode with `pnpm run ios_bootstrap --open_xcodeproj`
 
 Xcode will handle building `brave-core` for you based on the scheme and target you have picked. This means that if you build `Debug` to the iOS simulator, it will automatically build a Debug simulator build based on your host machines architecture (arm/intel). Note that this does mean that switching to a device build may incur a large build time if you haven't done so prior. You will also want to set the Destination to something that you have installed in `/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/`
 
 Note: Xcode builds brave-core using a **scheme pre-action**, which unfortunately does not show any progress indicator when you start the build aside from showing the "Stop" button. You can monitor progress from the build log until the pre-action completes.
 
-Alternatively, if you'd like you can still build brave-core yourself using the standard `npm run build` commands and Xcode will use the output. An example would be `npm run build -- Debug --target_os=ios --target_arch=arm64 --target_environment=simulator` will compile a BraveCore framework built for the iOS simulator using the Debug build configuration.
+Alternatively, if you'd like you can still build brave-core yourself using the standard `pnpm run build` commands and Xcode will use the output. An example would be `pnpm run build Debug --target_os=ios --target_arch=arm64 --target_environment=simulator` will compile a BraveCore framework built for the iOS simulator using the Debug build configuration.
 
 ### Building without brave-core
 
 If you are doing frontend only work or are making frequent small incremental fixes in the Xcode project only it may be annoying eating the cost of building core each time even when there are no changes. You can avoid this by using the `Debug (No Core)` Xcode scheme. This scheme will only update the symlink based on your selected target device and run a webpack.
 
-You can also use this scheme if you want to apply custom arguments to the build like providing `--offline` or `--force_gn_gen`, but keep in mind that switching from simulator to device and vice-versa you will need to remember to run builds for that particular configuration manually. 
+You can also use this scheme if you want to apply custom arguments to the build like providing `--offline` or `--force_gn_gen`, but keep in mind that switching from simulator to device and vice-versa you will need to remember to run builds for that particular configuration manually.
 
 ### Debugging
 

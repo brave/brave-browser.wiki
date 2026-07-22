@@ -18,7 +18,7 @@ Here are the full instructions:
 
 6. Start Brave in proxied mode and with the newly-added command-line parameter:
 
-       npm run start -- --proxy-server="socks5://localhost:9000" --safebrowsing-manual-extension-blocklist=jknemblkbdhdcpllfgbfekkdciegfboi
+       pnpm run start --proxy-server="socks5://localhost:9000" --safebrowsing-manual-extension-blocklist=jknemblkbdhdcpllfgbfekkdciegfboi
 
 7. Make sure that the `ChromeExtMalware` list in `brave://safe-browsing/#tab-db-manager` was downloaded successfully and has a non-zero size.
 8. Go to the Chrome Web Store to install this [manually-flagged extension](https://chrome.google.com/webstore/detail/suspicious-site-reporter/jknemblkbdhdcpllfgbfekkdciegfboi).

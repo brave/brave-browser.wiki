@@ -11,24 +11,24 @@ brave_unit_tests and brave_components_unittests. To run all of them use brave_al
 
 
 ```
-npm run test -- brave_all_unit_tests
+pnpm run test brave_all_unit_tests
 ```
 
 The above will run all unittests, but there are 2 different targets you can target:
 
 ```
-npm run test -- brave_unit_tests
+pnpm run test brave_unit_tests
 ```
 
 ```
-npm run test -- brave_components_unittests
+pnpm run test brave_components_unittests
 ```
 
 Typical output looks like this:
 
 
 ```
-$ npm run test -- brave_all_unit_tests
+$ pnpm run test brave_all_unit_tests
 
 > brave@1.0.0 test /Users/bbondy/projects/brave/brave
 > node ./scripts/commands.js test "brave_unit_tests"
@@ -58,18 +58,18 @@ Tests took 0 seconds.
 ## JavaScript unit tests
 You can run the JavaScript unit tests from the command line with:
 ```
-npm run test-unit
+pnpm run test-unit
 ```
 
 This will run all tests and additionally will provide a code coverage report. If you'd like to filter tests, you can do that like so:
 ```
-npm run test-unit -- --findRelatedTests ./components/test/object1_test.ts ./components/test/object2_test.ts ./components/test/object3_test.ts
+pnpm run test-unit --findRelatedTests ./components/test/object1_test.ts ./components/test/object2_test.ts ./components/test/object3_test.ts
 ```
 You basically provide the path to files you want to test as arguments after `--findRelatedTests`. Code coverage will also run in that case after the filtered tests.
 
 ## Running a subset of jest tests
 
-You can also run a subset of tests based on the changes you made by either: 
+You can also run a subset of tests based on the changes you made by either:
 - `-o` or `--onlyChanged` for tests affected by your current unstaged changes,
 - `--changedSince=<commitRef>` for tests affected since a given commitRef eg. master
 - `--onlyFailed` for tests that previously failed.
@@ -82,13 +82,13 @@ Find more information in the official [jest docs](https://jestjs.io/docs/cli#--o
 Browser tests compile a browser executable together with the test C++ code.  This type of test is useful for when you need to test something that requires most of the browser services started.
 
 ```
-npm run test -- brave_browser_tests
+pnpm run test brave_browser_tests
 ```
 
 Typical output looks like this:
 
 ```
-$ npm run test -- brave_browser_tests
+$ pnpm run test brave_browser_tests
 
 > brave@1.0.0 test /Users/bbondy/projects/brave/brave
 > node ./scripts/commands.js test "brave_browser_tests"
@@ -113,21 +113,21 @@ SUCCESS: all tests passed.
 ```
 # Filtering test targets
 
-`npm run test -- brave_browser_tests --filter=BraveContentSettingsObserverBrowserTest.*`
+`pnpm run test brave_browser_tests --filter=BraveContentSettingsObserverBrowserTest.*`
 
 # Running tests headless on Linux
 
 Make sure xvfb, openbox, and xcompmgr are installed; then run, e.g.:
 
-`./src/testing/xvfb.py npm run test -- brave_browser_tests`
+`./src/testing/xvfb.py pnpm run test brave_browser_tests`
 
 # Running tests in release mode
 
-`npm run test -- brave_browser_tests Release`
+`pnpm run test brave_browser_tests Release`
 
 # Disabling tests
 
-You can disable a flacky test by prefixing it with `DISABLED_`.  Whenever doing this though, make sure to post an issue to re-enable it and assign it to the owner of the test. 
+You can disable a flacky test by prefixing it with `DISABLED_`.  Whenever doing this though, make sure to post an issue to re-enable it and assign it to the owner of the test.
 
 ```
 - TEST(ExampleTest, CrashingTest) {
@@ -139,33 +139,33 @@ You can disable a flacky test by prefixing it with `DISABLED_`.  Whenever doing 
 Experimental support has been added to only run test affected by your changes since a `commitRef`.
 You can enable this via the `--base` flag:
 
-`npm run test -- brave_browser_tests --base=<commitRef>`
+`pnpm run test brave_browser_tests --base=<commitRef>`
 
 You can also just query the system to list out tests that are affected by your changes relative to eg. master:
 
-`npm run list_affected_tests -- --suite=brave_browser_tests --base=master`
+`pnpm run list_affected_tests --suite=brave_browser_tests --base=master`
 
 Which will list out all test targets that belong to the `brave_browser_tests` group.
 
-More options can be found via `npm run list_affected_tests -- --help`
+More options can be found via `pnpm run list_affected_tests --help`
 
 If you develop new features and tests, we higly recommend to validate that all source files and test-data is listed in your gn targets to ensure change detection works correctly.
 
 You can query the system without making actual changes via:
 
 ```
-npm run list_affected_tests -- --base=HEAD --files='path/to/file,path/to/second/test-data'
+pnpm run list_affected_tests --base=HEAD --files='path/to/file,path/to/second/test-data'
 ```
 
 If it doesn't return the test suites you expect it indicates that you have not listed the files in your gn dependency tree.
 
 # Other targets
 
-Other targets can be passed to `npm run test -- <suite>` such as running Chrome's tests.
+Other targets can be passed to `pnpm run test <suite>` such as running Chrome's tests.
 
 Example:
 
-`npm run test -- browser_tests` will run a lot of tests, but some will not pass.
+`pnpm run test browser_tests` will run a lot of tests, but some will not pass.
 
 # Useful Resources
 
@@ -179,11 +179,11 @@ Example:
 
 Run:
 
-`npm run test-security`
+`pnpm run test-security`
 
 Or if testing a non-Debug build:
 
-`npm run test-security -- --output_path="/path/to/brave/binary"`
+`pnpm run test-security --output_path="/path/to/brave/binary"`
 
 This will start the browser for 2 minutes. During that time, try doing some actions in Brave other than going to a webpage (since this will create a lot of false positives). For instance:
 1. open preferences and change some
@@ -193,10 +193,10 @@ This will start the browser for 2 minutes. During that time, try doing some acti
 
 Or manually:
 
-1. Download Brave or `npm start`
-2. Open it with these command line flags `--log-net-log=/path/to/somefile.json --net-log-capture-mode=IncludeSocketBytes`. for instance on my mac it's `open /Applications/Brave\ Browser.app --args --log-net-log=/Users/yan/chromelog4.json --net-log-capture-mode=IncludeSocketBytes`.  If you're using `npm start` add the arguments to `lib/start.js`.
+1. Download Brave or `pnpm start`
+2. Open it with these command line flags `--log-net-log=/path/to/somefile.json --net-log-capture-mode=IncludeSocketBytes`. for instance on my mac it's `open /Applications/Brave\ Browser.app --args --log-net-log=/Users/yan/chromelog4.json --net-log-capture-mode=IncludeSocketBytes`.  If you're using `pnpm start` add the arguments to `lib/start.js`.
 3. Try doing some actions in Brave other than going to a webpage.
-4. Close brave, open brave, go to chrome://net-internals and pick the option to import the JSON file from step 
+4. Close brave, open brave, go to chrome://net-internals and pick the option to import the JSON file from step
 5. Inspect requests that say `URL_REQUEST` and you can actually see what they are sent to.
 
 Note requests that return 307 are not actually sent over the network
@@ -226,20 +226,20 @@ If you want to run tests on specific emulator, follow these steps:
 `x86` emulators are recommended as `arm` emulators are extremely slow and tests will fail with timeout error.
 
 ```
-npm run init -- --target_os=android --target_arch=x86
-npm run build -- --target_os=android --target_arch=x86
+pnpm run init --target_os=android --target_arch=x86
+pnpm run build --target_os=android --target_arch=x86
 ```
 ## Running tests
 
-`npm run test -- brave_unit_tests --target_os=android --target_arch=x86`
+`pnpm run test brave_unit_tests --target_os=android --target_arch=x86`
 
 ## Upstream Chromium tests
 
 Brave runs most tests from upstream Chromium in CI (see `CI/run-upstream-tests` label). They can also be run locally like this:
 
 ```
-npm test browser_tests
-npm test unit_tests
+pnpm test browser_tests
+pnpm test unit_tests
 ```
 
 However, Brave also makes several changes to Chromium that may cause those tests to fail.
@@ -251,12 +251,12 @@ To disable particular upstream tests, add an entry to [brave-core/test/filters/]
 On CI you can enable code coverage reporting for linux-x64 builds with the `CI/enable-coverage` flag.
 Locally you can enable a code coverage instrumentation by supplying the `--use_code_coverage` flag to your build.
 If you intent to run browser tests we recommend to perform static build for performance reasons.
-After the building and testing you then can compile a report by calling `npm run coverage-report -- -C ../out/Static_<arch>/coverage/report`
+After the building and testing you then can compile a report by calling `pnpm run coverage-report -C ../out/Static_<arch>/coverage/report`
 
 ```
-npm run build -- Static --use_code_coverage
-npm run test -- Static unit_tests
-npm run coverage-report -C ../out/Static_<arch>/coverage/report
+pnpm run build Static --use_code_coverage
+pnpm run test Static unit_tests
+pnpm run coverage-report -C ../out/Static_<arch>/coverage/report
 ```
 
 To view the report in the browser you can spin up a web-server:

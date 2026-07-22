@@ -12,15 +12,15 @@ If you are using Ubuntu, also install:
 apt-get install build-essential python-setuptools python3-distutils
 ```
 
-You are now ready to clone and initialize the [`brave-core`](https://github.com/brave/brave-core) repo. Follow the "Clone and initialize" and "Build Brave" sections in the [`README.md`](https://github.com/brave/brave-core/blob/master/README.md) file. 
+You are now ready to clone and initialize the [`brave-core`](https://github.com/brave/brave-core) repo. Follow the "Clone and initialize" and "Build Brave" sections in the [`README.md`](https://github.com/brave/brave-core/blob/master/README.md) file.
 
-After `npm run init` is finished, there is one final step to finish installing build dependencies. This shell script only works on Debian and Ubuntu but check [system requirements](https://github.com/chromium/chromium/blob/master/docs/linux/build_instructions.md#system-requirements) for other distros: 
+After `pnpm run init` is finished, there is one final step to finish installing build dependencies. This shell script only works on Debian and Ubuntu but check [system requirements](https://github.com/chromium/chromium/blob/master/docs/linux/build_instructions.md#system-requirements) for other distros:
 
 ```
 ./src/build/install-build-deps.sh # for Linux
 ```
 
-You might also want to try `./src/build/install-build-deps.sh --unsupported` if the above command displays an error about using a non-supported Linux distribution. 
+You might also want to try `./src/build/install-build-deps.sh --unsupported` if the above command displays an error about using a non-supported Linux distribution.
 
 # Build Acceleration
 

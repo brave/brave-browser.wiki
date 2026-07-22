@@ -1,7 +1,7 @@
 Chromium has a system of presubmit checks which contains a lot of Chromium-specific validators we can use. The system is greatly explained here: https://www.chromium.org/developers/how-tos/depottools/presubmit-scripts/
 
 ## Presubmit checks in Brave
-To run presubmits in Brave: `npm run presubmit`, the result will be printed to the console.
+To run presubmits in Brave: `pnpm run presubmit`, the result will be printed to the console.
 
 There're few options you may find useful:
 ```

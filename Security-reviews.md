@@ -17,7 +17,7 @@ If a code change (pull request, commit, etc.) satisfies ANY of the following, it
 13. It adds a new way of collecting data from A/B tests (not through Griffin or Crash Reports).
 14. It saves data on a user's device and/or later retrieves it for purposes that are not strictly necessary (such as analytics). Further guidance on this is coming but please message Yan/Pat in the meantime if you need clarity.
 15. **[Browser-only]** It involves adding or updating mojo APIs / IPC, or adding new WebUIs such as chrome:// or chrome-untrusted:// pages.
-16. Please check in with security team and IT support on Slack before publishing new packages on npm/etc or transferring repos to the Brave github repo. We should make sure https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist is followed and that packages are published in Brave's organization scope so we can keep track of them.
+16. Please check in with security team and IT support on Slack before publishing new packages on pnpm/etc or transferring repos to the Brave github repo. We should make sure https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist is followed and that packages are published in Brave's organization scope so we can keep track of them.
 
 If you are not sure whether you need a security review, you should probably ask for one just to play it safe.
 

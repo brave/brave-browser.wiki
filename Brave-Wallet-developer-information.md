@@ -1,4 +1,4 @@
-The following information is mostly useful to Brave developers. 
+The following information is mostly useful to Brave developers.
 
 Please see https://github.com/brave/brave-browser/wiki/Brave-Wallet for general information about the Brave Wallet.
 
@@ -8,7 +8,7 @@ Please see https://github.com/brave/brave-browser/wiki/Ethereum-Provider-API for
 ## Architecture
 
 The Brave Wallet is natively implemented as part of [brave-core](https://github.com/brave/brave-core).
-Front ends of the Brave Wallet include the Brave desktop WebUI page and panel, Android native UI, and iOS native UI. 
+Front ends of the Brave Wallet include the Brave desktop WebUI page and panel, Android native UI, and iOS native UI.
 These front ends communicate with the Brave Wallet through the [Brave Wallet mojo interface](https://github.com/brave/brave-core/blob/master/components/brave_wallet/common/brave_wallet.mojom).
 
 Most front end functionality is accomplished through one of the following singleton controllers:
@@ -20,13 +20,13 @@ Most front end functionality is accomplished through one of the following single
 - `EthTxController`: For transaction management such as creation, broadcasting, and storing transactions.
 - `BraveWalletService`: For basically everything else including the default wallet setting, user assets, permission checks, importing functionality and much more.
 
-Each controller typically also has an `Observer` named after it which allows the front end to update dynamically as changes are made in other places (such as settings). 
+Each controller typically also has an `Observer` named after it which allows the front end to update dynamically as changes are made in other places (such as settings).
 
 For each renderer there is also a `BraveWalletProvider` which is used by the renderer process for interaction from `window.ethereum`.
 
 ## Debugging Dapps
 
-You can debug Dapps that aren't compatible with our wallet but do work with MetaMask by using a Proxy object. 
+You can debug Dapps that aren't compatible with our wallet but do work with MetaMask by using a Proxy object.
 It may also be useful to add logging for the method name in `components/brave_wallet/renderer/brave_wallet_js_handler.cc`.
 
 Paste this into the console of the Dapp that isn't working:
@@ -58,11 +58,11 @@ const handler = {
 const ethereumProxy = new Proxy(window.ethereum, handler);
 window.ethereum = ethereumProxy
 ```
-Note: This won't work if you have default wallet set to `Brave Wallet`. It needs to be set to `Brave Wallet (Prefer extensions)` because otherwise `window.ethereum` is not writable. 
+Note: This won't work if you have default wallet set to `Brave Wallet`. It needs to be set to `Brave Wallet (Prefer extensions)` because otherwise `window.ethereum` is not writable.
 
 ## HD Wallet
 
-Bitcoin and Ethereum generate addresses in different ways, but they share the same key derivation implementations as BIP-32 compatible wallets. 
+Bitcoin and Ethereum generate addresses in different ways, but they share the same key derivation implementations as BIP-32 compatible wallets.
 
 The Brave wallet implements BIP-32 (HD wallet), BIP-39 (Mnemonic keywords), BIP-43 (Multipurpose HD wallet structure), and BIP-44 (Multicurrency and multi account wallets).
 
@@ -90,11 +90,11 @@ Private key: m/44'/60'/0'/N/0
 Public key: M/44'/60'/0'/N/0
 
 
-The mnemonic words are encrypted with AES-GCM symmetric encryption and stored in preferences with the user passphrase. 
+The mnemonic words are encrypted with AES-GCM symmetric encryption and stored in preferences with the user passphrase.
 
 Which account paths are created / derived are stored in preferences as well. We will support discovery of them when restoring too via https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki#account-discovery
 
-Bitcoin and Ethereum use an elliptic curve named secp256k1. We use Boring SSL in Brave, but that library does not support secp256k1.  Instead we use `libsecp256k1` from [Bitcoin Core](https://github.com/bitcoin/bitcoin). 
+Bitcoin and Ethereum use an elliptic curve named secp256k1. We use Boring SSL in Brave, but that library does not support secp256k1.  Instead we use `libsecp256k1` from [Bitcoin Core](https://github.com/bitcoin/bitcoin).
 
 
 ## Address formats
@@ -124,7 +124,7 @@ Keccak256("") =
 c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470
 
 SHA3("") =
-a7ffc6f8bf1ed76651c14756a061d662f580ff4de43b49fa82d80a4b80f8434a 
+a7ffc6f8bf1ed76651c14756a061d662f580ff4de43b49fa82d80a4b80f8434a
 ```
 
 ## JSON RPC API
@@ -132,7 +132,7 @@ a7ffc6f8bf1ed76651c14756a061d662f580ff4de43b49fa82d80a4b80f8434a
 The following JSON RPC API is exposed:
 https://eth.wiki/json-rpc/API#json-rpc-methods
 
-This API will be used by the in page provider (`window.ethereum` object) and also exposed to the Brave Wallet WebUI via mojo.  
+This API will be used by the in page provider (`window.ethereum` object) and also exposed to the Brave Wallet WebUI via mojo.
 
 
 ## Testing Dapp providers
@@ -150,11 +150,11 @@ For example if you add z.com as 127.0.0.1 in your hosts file and then start it o
 
 ## Bump Solana Web3 script process (This requires a security review)
 1. Bump `package.json` in brave-core
-2. `npm install` to get the bumped version in node_modules
+2. `pnpm install` to get the bumped version in node_modules
 3. Clone https://github.com/brave-experiments/Javascript-Secure-Plugin
 4. Copy `node_modules/@solana/web3.js/lib/index.iife.min.js` into the above repo as `solana-web3.js`
-5. `npm install` and `npm run build` in the plugin repo
-6. Edit the `Build/test.js` to remove lines **above** `var __webpack_exports__ = {};` and the last line `/******/ })()` 
+5. `pnpm install` and `pnpm run build` in the plugin repo
+6. Edit the `Build/test.js` to remove lines **above** `var __webpack_exports__ = {};` and the last line `/******/ })()`
 7. Add Brave license and `/* Auto generated from @solana/web3.js 1.47.1 index.iife.min.js */` (replace 1.47.1 with the bumped version)
 8. Copy `Build/test.js` to brave-core in `components/brave_wallet/resources/solana_web3_script.js`
 9. sync and build brave-core

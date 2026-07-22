@@ -11,7 +11,7 @@ Similar to:
 
 If you experience something like the above, consider checking your processes and check if another browser instance is using the same profile. You can run `ps aux |grep Brave-Browser-Development` and check the console output. If something appears to you, try running `pkill -f Brave-Browser-Development` to kill these processes or consider restarting your machine and try again.
 
-## `badTimezone` errors during `npm run init`
+## `badTimezone` errors during `pnpm run init`
 
 If you get errors like these while initializing the repo:
 
@@ -42,7 +42,7 @@ and put the following in `~/.boto`:
 
     [Boto]
 
-## `npm run sync -- --all` fails
+## `pnpm run sync --all` fails
 
 Did you remember to do a `git pull` of the main `brave-browser` repository first?
 
@@ -50,17 +50,17 @@ If it's still not working, try deleting your `src/out` directory.
 
 ## Rustup error on build:
 
-If you see the following `rustup` error while running `npm run build`:
+If you see the following `rustup` error while running `pnpm run build`:
 
 ```
-FAILED: gen/challenge_bypass_ristretto/out/x86_64-unknown-linux-gnu/release/libchallenge_bypass_ristretto.a 
+FAILED: gen/challenge_bypass_ristretto/out/x86_64-unknown-linux-gnu/release/libchallenge_bypass_ristretto.a
 python ../../brave/script/cargo.py --rustup_home=../../brave/build/rustup/ --cargo_home=../../brave/build/rustup/ --manifest_path=../../brave/vendor/challenge_bypass_ristretto_ffi/Cargo.toml --build_path=gen/challenge_bypass_ristretto/out --target=x86_64-unknown-linux-gnu --is_debug=false --rust_flags=
 Traceback (most recent call last):
   File "../../brave/script/cargo.py", line 104, in <module>
     sys.exit(main())
 ```
 
-remove `src/out`, `src/brave/vendor`, `src/brave/build/`, run `npm run init` and start the build again.
+remove `src/out`, `src/brave/vendor`, `src/brave/build/`, run `pnpm run init` and start the build again.
 
 ## Rust error on build
 

@@ -4,7 +4,7 @@ If you have an unexplained build error and you suspect the fresh repo clone woul
 few important details:
 > 1. if you run it in `src/brave`, then it will also nuke .env, so make sure to restore it afterwards.
 > 2. if you run it in `src/`, then it will nuke src/brave.
-> 
+>
 > so the full cleanup flow is something like this:
 > ```
 > mv src/brave src_brave
@@ -13,7 +13,7 @@ few important details:
 > git -C src/brave clean -dffx
 > # restore brave/.env
 > cd src/brave
-> npm run init
+> pnpm run init
 > ...
 > ```
 

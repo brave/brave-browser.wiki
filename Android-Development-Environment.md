@@ -12,7 +12,7 @@ If you are using Ubuntu, additionally install:
 apt-get install build-essential python-setuptools python3-distutils
 ```
 
-You are now ready to clone and initialize this repo. After `npm run init` is finished, there is one final step to finish installing build dependencies. This shell script only works on Debian and Ubuntu but check [system requirements](https://github.com/chromium/chromium/blob/master/docs/linux/build_instructions.md#system-requirements) for other distros: 
+You are now ready to clone and initialize this repo. After `pnpm run init` is finished, there is one final step to finish installing build dependencies. This shell script only works on Debian and Ubuntu but check [system requirements](https://github.com/chromium/chromium/blob/master/docs/linux/build_instructions.md#system-requirements) for other distros:
 
 ```
 ./src/build/install-build-deps.sh --android # for Android
@@ -31,8 +31,8 @@ Please refer to [this document](https://github.com/brave/brave-browser/wiki/Buil
 # Sync and build
 
 ```sh
-npm run sync -- --target_os=android
-npm run build -- --target_os=android
+pnpm run sync --target_os=android
+pnpm run build --target_os=android
 ```
 
 # Troubleshooting
@@ -46,17 +46,17 @@ On debug build for Android lint may crash with error `java.lang.OutOfMemoryError
 
 In order to make sure the output format is apk, add `--target_android_output_format=apk` to build command:
 ```
-npm run build -- Debug --target_os=android --target_arch=arm --target_android_output_format=apk
+pnpm run build Debug --target_os=android --target_arch=arm --target_android_output_format=apk
 ```
 
 To change target SDK level, add `--target_android_base`, e.g.:
 ```
-npm run build -- Debug --target_os=android --target_arch=arm --target_android_output_format=apk --target_android_base=mono
+pnpm run build Debug --target_os=android --target_arch=arm --target_android_output_format=apk --target_android_base=mono
 ```
 
 # Installing a build on Android
 
-You must have built with `--target_android_output_format=apk`. 
+You must have built with `--target_android_output_format=apk`.
 
 
 Both for devices and if you have a started emulator:
@@ -67,7 +67,7 @@ Or
 
 ` adb install ./src/out/android_Debug_x86/apks/Bravex86.apk `
 
-To run an emulator, using Android Studio is the easiest way. 
+To run an emulator, using Android Studio is the easiest way.
 
 `sudo snap install android-studio --classic`
 
@@ -93,7 +93,7 @@ https://chromium.googlesource.com/chromium/src/+/master/docs/android_debugging_i
 This document provides helpful links and guidance for working with WSL (Windows Subsystem for Linux) when developing Android apps on Windows.
 
 ## WSL Installation
-- Set up WSL by following the official Microsoft guide:  
+- Set up WSL by following the official Microsoft guide:
   [Microsoft Docs - WSL Setup](https://docs.microsoft.com/en-us/windows/wsl/setup/environment)
 
 ## Easier ADB Integration on WSL2

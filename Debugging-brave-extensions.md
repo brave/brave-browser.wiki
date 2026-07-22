@@ -9,4 +9,4 @@ The visual parts of the extension could be debugged via usual way by clicking "I
 
 To debug background scripts, go to `brave://inspect/#extensions` and select the extension you're looking to debug. A popup will open with background information. If the extension uses Redux, you should see the current store state.
 
-Note that, at the time of this writing, you will need to do a build `npm run build` to see changes applied before debugging.
+Note that, at the time of this writing, you will need to do a build `pnpm run build` to see changes applied before debugging.

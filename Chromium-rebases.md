@@ -2,21 +2,21 @@
 
 1. Create a new cloned directory and install the necessary node modules.
 
-&emsp;`npm install`
+&emsp;`pnpm install`
 
 2. Since this is a new clone, you won't have a `src` directory so run `init` to create that.
 
-&emsp;`npm run init`
+&emsp;`pnpm run init`
 
 3. Branch off the latest Chromium rebase branch or master, whichever is applicable.
 
 3. Open `package.json` in `src/brave/` and change the string at the path `config.projects.chrome.tag` to the new Chromium version, then commit the changes to that file with the comment `Update from Chromium XXX to Chromium YYY.`
 
-4. Run `npm run sync` to make sure that the Chromium repository at `src/` is at the right version, the right internal dependencies are set to the expected versions, and the patches from Brave applied as expected.
+4. Run `pnpm run sync` to make sure that the Chromium repository at `src/` is at the right version, the right internal dependencies are set to the expected versions, and the patches from Brave applied as expected.
 
 5. If all patches apply correctly, simply run
 
-&emsp;`npm run update_patches`
+&emsp;`pnpm run update_patches`
 
 &emsp;then, commit the changes with the comment `Updated patches from Chromium XXX to Chromium YYY.`
 
@@ -26,11 +26,11 @@
 
 1. Resolve errors for each patch that didn't apply.
 
-&emsp;The most common situations are: 
+&emsp;The most common situations are:
  * The file being patched got moved/renamed -> rename the patch accordingly.
  * The content of the file changed so that the lines surrounding the patched in lines don't match -> adjust the patch to fit the new content.
  Once the patch is fixed, apply it, then, update:
- 
+
  ```
   cd src
   git apply -3 brave/patches/patch_name.patch
@@ -43,13 +43,13 @@
 
 2. Once all patching errors have been resolved, run update:
 
-&emsp;`npm run update_patches`
+&emsp;`pnpm run update_patches`
 
 &emsp;This will update patches that applied correctly in the first place. Commit the changes with the comment `Updated patches from Chromium XXX to Chromium YYY.`
 
 3. Since the `init` was interrupted by patching errors run `sync`:
 
-&emsp;`npm run sync`
+&emsp;`pnpm run sync`
 
 **Note:** Be careful when applying `tools/gritsettings/resource_ids`, sometimes the IDs can change and you should update the Brave one to be the same as the Chromium one.
 
@@ -60,7 +60,7 @@ Update `grd` and `grdp` files from the Chromium ones:
 
 ```
 cd ..
-npm run chromium_rebase_l10n
+pnpm run chromium_rebase_l10n
 ```
 ```
 Note: Filled some custom strings to brave_strings.grd by https://github.com/brave/brave-core/pull/214/commits/256f5aa8e781d266ad23f863ac7b613615ad2a5a
@@ -104,7 +104,7 @@ Once the new Rust packages are ready, sync should be able to pick them up and th
 
 Do a build like normal, fix errors as they come up.
 
-`npm run build`
+`pnpm run build`
 
 If there's anything that should be called out as a non-trivial change, you should do it as a separate commit.
 
@@ -119,7 +119,7 @@ git log
 ```
 
 ```
-git commit -a --fixup 1234567 
+git commit -a --fixup 1234567
 git rebase -i --autosquash @~3
 ```
 
@@ -136,9 +136,9 @@ Make an appropriate fix for each situation.
 
 Build unit and browser tests as usual:
 
-`npm run test -- brave_unit_tests`
+`pnpm run test brave_unit_tests`
 
-`npm run test -- brave_browser_tests`
+`pnpm run test brave_browser_tests`
 
 Use the same commit practices as for fixing the main build.
 
@@ -171,7 +171,7 @@ https://cs.chromium.org/search/?q=%22destination:+GOOGLE_OWNED_SERVICE%22&sq=pac
 ## Notify Security team of feature changes
 
 - [ ] Check with the Security team regarding any potentially relevant changes in feature behaviors or defaults. Specifically, post a link to changes in https://chromium.googlesource.com/chromium/src/+diff/[PreviousVersion]..[NewVersion]/content/public/common/content_features.cc
-in #security-discussion Slack channel. 
+in #security-discussion Slack channel.
 
 - [ ] In addition to new/changed features, check brave://components to see if there are any new components. For example, [this GitHub issue](https://github.com/brave/brave-browser/issues/11544) lists components that slipped in during the rebasing process or that we failed to triage in the past. There's an issue created to automate this process which you [can find here](https://github.com/brave/brave-browser/issues/11811).
 
@@ -243,7 +243,7 @@ Settings:
 The build jobs produce installers that you can retrieve from the following places (you'll need to modify these links slightly, as they include build and version number information; they're provided here only as an example):
 
 ##### MacOS installers
-* https://build-artifacts.brave.com/test-brave-browser-build-macos-x64/600/Brave-Browser-Nightly-x64.dmg 
+* https://build-artifacts.brave.com/test-brave-browser-build-macos-x64/600/Brave-Browser-Nightly-x64.dmg
 * https://build-artifacts.brave.com/test-brave-browser-build-macos-arm64/153/Brave-Browser-Nightly-arm64.dmg
 
 ##### Linux installers
