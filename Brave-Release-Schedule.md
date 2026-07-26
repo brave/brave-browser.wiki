@@ -52,22 +52,37 @@ The following is our automated schedule for creating and uploading builds to our
 
 | Version | Chromium | Migration Date      | Release Date        | Comments                                   |
 |:-------:|:--------:|---------------------|---------------------|--------------------------------------------|
-| 1.83.x  |    141   | September 24, 2025  | October 2, 2025     | Rescheduled. Originally scheduled to release on `September 30, 2025`. |
-| 1.84.x  |    142   | October 22, 2025    | October 29, 2025    | Rescheduled. Originally scheduled to release on `October 28, 2025`. |
-| 1.85.x  |    143   | November 19, 2025   | December 3, 2025    | Rescheduled. Originally scheduled to release on `December 2, 2025`. |
-| 1.86.x  |    144   | January 8, 2026     | January 15, 2026    | Rescheduled. Originally scheduled to release on `January 13, 2026`. |
-| 1.87.x  |    145   | February 4, 2026    | February 12, 2026   | Rescheduled. Originally scheduled to release on `February 10, 2026`. |
-| 1.88.x  |    146   | March 4, 2026       | March 11, 2026      | Rescheduled. Originally scheduled to release on `March 10, 2026`. |
-| 1.89.x  |    147   | April 1, 2026       | April 9, 2026       | Rescheduled. Originally scheduled to release on `April 7, 2026`. |
-| 1.90.x  |    148   | April 29, 2026      | May 7, 2026         | Rescheduled. Originally scheduled to release on `May 5, 2026`. |
-| 1.91.x  |    149   | May 27, 2026        | June 4, 2026        | Rescheduled. Originally scheduled to release on `June 2, 2026`. |
 | 1.92.x  |    150   | June 24, 2026       | July 2, 2026        | Rescheduled. Originally scheduled to release on `June 30, 2026`. |
 | 1.93.x  |    151   | July 22, 2026       | July 30, 2026       | Rescheduled. Originally scheduled to release on `July 28, 2026`. |
 | 1.94.x  |    152   | August 19, 2026     | August 25, 2026     |                                            |
-| 1.95.x  |    153   | September 16, 2026  | September 22, 2026  |                                            |
-| 1.96.x  |    154   | October 14, 2026    | October 20, 2026    |                                            |
-| 1.97.x  |    155   | November 11, 2026   | November 17, 2026   |                                            |
-| 1.98.x  |    156   | December 16, 2026   | January 5, 2027     |                                            |
+| 1.95.x  |    153   | September 2, 2026   | September 8, 2026   |                                            |
+| 1.96.x  |    154   | September 16, 2026  | September 22, 2026  |                                            |
+| 1.97.x  |    155   | September 30, 2026  | October 6, 2026     |                                            |
+| 1.98.x  |    156   | October 14, 2026    | October 20, 2026    |                                            |
+| 1.99.x  |    157   | October 28, 2026    | November 3, 2026    |                                            |
+| 1.100.x |    158   | November 11, 2026   | November 17, 2026   |                                            |
+| 1.101.x |    159   | December 2, 2026    | December 8, 2026    |                                            |
+| 1.102.x |    160   | December 16, 2026   | January 5, 2027     |                                            |
+| 1.103.x |    161   | January 13, 2027    | January 19, 2027    |                                            |
+| 1.104.x |    162   | January 27, 2027    | February 2, 2027    |                                            |
+| 1.105.x |    163   | February 10, 2027   | February 16, 2027   |                                            |
+| 1.106.x |    164   | February 24, 2027   | March 2, 2027       |                                            |
+| 1.107.x |    165   | March 10, 2027      | March 16, 2027      |                                            |
+| 1.108.x |    166   | March 24, 2027      | March 30, 2027      |                                            |
+| 1.109.x |    167   | April 7, 2027       | April 13, 2027      |                                            |
+| 1.110.x |    168   | April 21, 2027      | April 27, 2027      |                                            |
+| 1.111.x |    169   | May 5, 2027         | May 11, 2027        |                                            |
+| 1.112.x |    170   | May 19, 2027        | May 25, 2027        |                                            |
+| 1.113.x |    171   | June 2, 2027        | June 8, 2027        |                                            |
+| 1.114.x |    172   | June 16, 2027       | June 22, 2027       |                                            |
+| 1.115.x |    173   | June 30, 2027       | July 6, 2027        |                                            |
+| 1.116.x |    174   | July 14, 2027       | July 20, 2027       |                                            |
+| 1.117.x |    175   | July 28, 2027       | August 3, 2027      |                                            |
+| 1.118.x |    176   | August 11, 2027     | August 17, 2027     |                                            |
+| 1.119.x |    177   | August 25, 2027     | August 31, 2027     |                                            |
+| 1.120.x |    178   | September 8, 2027   | September 14, 2027  |                                            |
+| 1.121.x |    179   | September 22, 2027  | September 28, 2027  |                                            |
+| 1.122.x |    180   | October 6, 2027     | October 12, 2027    |                                            |
 
 **`Note:`** As announced via https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html, we'll be getting minor chromium bumps every Tuesday. These releases will sometime also include `P1` & `P2` issues that are deemed important enough to get out ASAP rather than waiting for a major release. For example, HackerOne reports or other issues that are affecting users in a major way.
 
