@@ -93,24 +93,40 @@ The following is our automated schedule for creating and uploading builds to our
 
 ### Number of days between each release on Release channel
 
+### Number of days between each release on Release channel
+
 | Version         | # of days between releases| Comments                                   |
 |:---------------:|:-------------------------:|---------------------------------------------
-| 1.82.x - 1.83.x | 28 days                   |                                            |
-| 1.83.x - 1.84.x | 28 days                   |                                            |
-| 1.84.x - 1.85.x | 35 days                   |                                            |
-| 1.85.x - 1.86.x | 42 days                   |                                            |
-| 1.86.x - 1.87.x | 28 days                   |                                            |
-| 1.87.x - 1.88.x | 28 days                   |                                            |
-| 1.88.x - 1.89.x | 28 days                   |                                            |
-| 1.89.x - 1.90.x | 28 days                   |                                            |
-| 1.90.x - 1.91.x | 28 days                   |                                            |
-| 1.91.x - 1.92.x | 28 days                   |                                            |
 | 1.92.x - 1.93.x | 28 days                   |                                            |
 | 1.93.x - 1.94.x | 28 days                   |                                            |
-| 1.94.x - 1.95.x | 28 days                   |                                            |
-| 1.95.x - 1.96.x | 28 days                   |                                            |
-| 1.96.x - 1.97.x | 28 days                   |                                            |
-| 1.97.x - 1.98.x | 49 days                   |                                            |
+| 1.94.x - 1.95.x | 14 days                   |                                            |
+| 1.95.x - 1.96.x | 14 days                   |                                            |
+| 1.96.x - 1.97.x | 14 days                   |                                            |
+| 1.97.x - 1.98.x | 14 days                   |                                            |
+| 1.98.x - 1.99.x | 14 days                   |                                            |
+| 1.99.x - 1.100.x| 14 days                   |                                            |
+| 1.100.x - 1.101.x| 21 days                  |                                            |
+| 1.101.x - 1.102.x| 28 days                  |                                            |
+| 1.102.x - 1.103.x| 14 days                  |                                            |
+| 1.103.x - 1.104.x| 14 days                  |                                            |
+| 1.104.x - 1.105.x| 14 days                  |                                            |
+| 1.105.x - 1.106.x| 14 days                  |                                            |
+| 1.106.x - 1.107.x| 14 days                  |                                            |
+| 1.107.x - 1.108.x| 14 days                  |                                            |
+| 1.108.x - 1.109.x| 14 days                  |                                            |
+| 1.109.x - 1.110.x| 14 days                  |                                            |
+| 1.110.x - 1.111.x| 14 days                  |                                            |
+| 1.111.x - 1.112.x| 14 days                  |                                            |
+| 1.112.x - 1.113.x| 14 days                  |                                            |
+| 1.113.x - 1.114.x| 14 days                  |                                            |
+| 1.114.x - 1.115.x| 14 days                  |                                            |
+| 1.115.x - 1.116.x| 14 days                  |                                            |
+| 1.116.x - 1.117.x| 14 days                  |                                            |
+| 1.117.x - 1.118.x| 14 days                  |                                            |
+| 1.118.x - 1.119.x| 14 days                  |                                            |
+| 1.119.x - 1.120.x| 14 days                  |                                            |
+| 1.120.x - 1.121.x| 14 days                  |                                            |
+| 1.121.x - 1.122.x| 14 days                  |                                            |
 
 # Beta channel migration dates:
 
