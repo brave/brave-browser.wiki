@@ -84,7 +84,7 @@ The following is our automated schedule for creating and uploading builds to our
 | 1.121.x |    179   | September 22, 2027  | September 28, 2027  |                                            |
 | 1.122.x |    180   | October 6, 2027     | October 12, 2027    |                                            |
 
-**`Note:`** As announced via https://developer.chrome.com/blog/chrome-two-week-release, we'll be shipping a stable release every two weeks rather than the previous ~4 week cycles with minor bumps in-between.
+**`Note:`** As announced via https://developer.chrome.com/blog/chrome-two-week-release, we'll be shipping a stable release every two weeks rather than the previous ~3 week cycles with minor bumps in-between.
 
 - All dates are approximate and are subject to change.
 - `Migration Date` is also the cutoff date to add strings that need to be translated for the release. 
