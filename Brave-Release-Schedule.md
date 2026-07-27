@@ -15,7 +15,7 @@
 
 Currently published version numbers can be seen at https://versions.brave.com/
 
-- **`Major Release frequency`**: ~3 weeks based on the Brave release schedule.
+- **`Major Release frequency`**: ~2 weeks based on the Brave release schedule.
 - **`Minor Chromium/Security releases`**: ~once a week on all channels. Within ~24hrs on the `release` channel after a new Chromium as been released as per the weekly [Chromium schedule](https://security.googleblog.com/2023/08/an-update-on-chrome-security-updates.html).
 - **`Chemspill/Hotfix frequency`**: As needed 
 - Every major release is tied to a fuzzy [Chromium release date](https://chromiumdash.appspot.com/schedule).
