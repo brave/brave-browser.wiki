@@ -289,6 +289,9 @@ See the [Brave Release Schedule](https://github.com/brave/brave-browser/wiki/Bra
 | 1.89.x  | 147               | February 4, 2026    |                                           |
 | 1.90.x  | 148               | March 4, 2026       |                                           |
 | 1.91.x  | 149               | April 1, 2026       |                                           |
+| 1.92.x  | 150               | April 29, 2026      |                                           |
+| 1.93.x  | 151               | May 27, 2026        |                                           |
+| 1.94.x  | 152               | June 24, 2026       |                                           |
 
 # Nightly channel dates:
 
