@@ -923,6 +923,12 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 1. From another setting to "New tab after inactivity"
 2. Other
 
+### Do you have sponsored sites shown on your New Tab Page?
+
+`Brave.NTP.ShowSponsoredSites` **[D]** **[A]**
+
+0. No
+
 ## Today 
 
 ### Have you ever used Brave Today?
