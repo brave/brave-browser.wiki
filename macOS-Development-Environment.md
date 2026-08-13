@@ -8,6 +8,8 @@ You will need the prerequisites below to build Brave on macOS 10.15+ and there a
 
 * Node.js v24+ - `brew install nvm` and `nvm install v24 && nvm alias default v24/* && nvm use default`.
 
+* [pnpm](http://pnpm.io/) - Available via `brew install pnpm` *or* `npm install -g pnpm` *or* see https://pnpm.io/installation 
+
 # Other tips
 
 - Make sure to disable Spotlight completely or enable privacy for the build directory (see `System Preferences -> Spotlight -> Privacy`); otherwise, excessive indexing will slow the build.
