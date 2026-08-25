@@ -7,6 +7,27 @@ Griffin is Brave's version of Google's Finch - a backend for Chromium's variatio
 ## Staged Rollouts
 Griffin lets Brave roll out features gradually. Staged rollouts are a way to test feature changes on a progressively increasing fraction of the user population. That way product risk is reduced by detecting unintended side effects, like website compatibility issues, early on before rolling them out to the whole user base.
 
+### Best practices (WIP by [@bsclifton](https://github.com/bsclifton))
+1. Create your Chromium feature.
+    - You'll likely want it off by default.
+    - You can expose it via brave://flags for testing purposes while it's under development.
+2. When you're ready for a bigger audience, enable the feature on Nightly and/or Beta via Griffin.
+    - Always enable Nightly before considering Beta.
+    - If there are doubts or risk, start with a low percentage. Then increase. 10 => 25% => 50% => 100%.
+    - If it's low risk, consider a higher percentage. 25% => 50 => 100%.
+    - If you're unsure, ask the **uplift-team** for guidance.
+    - When you're ready, create a PR in the [variations repo](https://github.com/brave/brave-variations/) and share in #griffin channel on Slack tagging **uplift-team**.
+    - You can manually test the PR yourself locally using the [`--variations-pr` command line param](https://github.com/brave/brave-core/blob/1b44683c818c7e42c5df0f3fb066f29be864860f/components/variations/switches.h#L11-L14). For example, `--variations-pr=1234` to enable the seed from pull request 1234.
+3. As train migrations happen, the feature will eventually land in Release channel.
+    - We can enable via Griffin for release channel and do a gradual rollout if needed.
+    - If we're comfortable, Griffin isn't required. We can simply enable the feature by default in the code instead.
+    - Or we can do both!
+5. Eventually, we should make a decision about the feature:
+    - If we want the feature, enable the feature in the code by default.
+    - If we don't want the feature, let's remove the feature from the code.
+    - In either case, let's update the study in Griffin to have a `max_version` value set under filters. No need to delete the experiment.
+6. When release channel has the feature enabled by default, we can remove the guards around the feature and remove the feature itself.
+
 ## Private Statistical Experiments
 Griffin allows random browser assignment into groups, each of which then executes variant-conditional code. While it doesn't do telemetry itself, Griffin enables Brave to do statistical experiments using privacy-preserving analytics ([P3A](https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Brave)). Statistical experiments or A/B tests are a form of randomized controlled trials (RCTs) and a popular method to compare different variations of a product. The goal is to detect a meaningful difference between the variations, e.g. a significant drop in the number of crashes. **If you disable P3A in Brave, you disable reporting on statistical experiments.**
 
