@@ -435,8 +435,8 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 1. Standard
 2. Strict
 
-### Do you have "Upgrade connections to HTTPS" set to strict for at least one site?
-`Brave.Shields.UpgradeHTTPSPerSite` **[D]** **[A]**
+### Do you have "Upgrade connections to HTTPS" set to a non-default setting for at least one site?
+`Brave.Shields.UpgradeHTTPSPerSite.2` **[D]** **[A]**
 
 1. Yes
 
