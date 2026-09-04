@@ -445,6 +445,156 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 
 1. Yes
 
+### What percentage of measurements in the past week did the Canvas fingerprint input change?
+`Brave.Shields.FPInput.Canvas` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Device Memory fingerprint input change?
+`Brave.Shields.FPInput.DeviceMemory` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Device pixel ratio fingerprint input change?
+`Brave.Shields.FPInput.DevicePixelRatio` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Fonts fingerprint input change?
+`Brave.Shields.FPInput.Fonts` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Hardware concurrency fingerprint input change?
+`Brave.Shields.FPInput.HardwareConcurrency` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Languages fingerprint input change?
+`Brave.Shields.FPInput.Languages` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Screen available size fingerprint input change?
+`Brave.Shields.FPInput.ScreenAvailSize` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Screen pixel depth fingerprint input change?
+`Brave.Shields.FPInput.ScreenPixelDepth` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Screen size fingerprint input change?
+`Brave.Shields.FPInput.ScreenSize` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Timezone fingerprint input change?
+`Brave.Shields.FPInput.Timezone` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the User agent fingerprint input change?
+`Brave.Shields.FPInput.UserAgent` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the Web Audio fingerprint input change?
+`Brave.Shields.FPInput.WebAudio` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the WebGL extensions fingerprint input change?
+`Brave.Shields.FPInput.WebGLExtensions` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the WebGL renderer fingerprint input change?
+`Brave.Shields.FPInput.WebGLRenderer` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
+### What percentage of measurements in the past week did the WebGL vendor fingerprint input change?
+`Brave.Shields.FPInput.WebGLVendor` **[D]** **[A]**
+
+0. 0%
+1. 1-5%
+2. 6-20%
+3. 21-80%
+4. 81-95%
+5. 96-100%
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
