@@ -83,12 +83,15 @@ _Google does not receive any information about which client is performing these 
 - [Plugin updates are proxied](https://github.com/brave/brave-core/pull/680)
 - [Certificate revocation requests are proxied](https://github.com/brave/brave-core/pull/997)
 - [Requests for CRLSets are proxied](https://github.com/brave/brave-core/pull/1581)
-- [Requests for component updates are proxied](https://github.com/brave/brave-core/pull/1581)
+- [Requests for component updates are proxied**](https://github.com/brave/brave-core/pull/1581)
 - [Requests for spellcheck dictionaries are proxied](https://github.com/brave/brave-core/pull/11917)
 - [Requests in devtools are proxied](https://github.com/brave/brave-core/pull/5500)
 - [Requests for Search Engine page favicon (Android) are proxied](https://github.com/brave/brave-core/pull/30734)
 
 Brave does not proxy extensions hosted on Chrome Web Store, since the user chooses to install these.
+
+_**If the Widevine setting inside brave://settings/extensions is enabled then Brave is required to go through Google servers_
+_to install the DRM specific components like [widevine_cdm_component_installer](https://source.chromium.org/chromium/chromium/src/+/main:chrome/browser/component_updater/widevine_cdm_component_installer.cc;l=61) due to restrictions enforced by its ToS._
 
 #### Proxied endpoints
 - `https://dl.google.com/release2/chrome_component/*crl-set*`
