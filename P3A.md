@@ -1024,6 +1024,63 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 4. 81-95%
 5. 96-100%
 
+### How many Brave queries did you make in the past day?
+
+`Brave.Search.SERPBrave` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3
+4. 4
+5. 5
+6. 6
+7. 7
+8. 8
+9. 9-12
+10. 13-17
+11. 18+
+
+### How many Google queries did you make in the past day?
+
+`Brave.Search.SERPGoogle` **[D]** **[A]**
+
+1. 1
+2. 2
+3. 3
+4. 4
+5. 5
+6. 6
+7. 7
+8. 8
+9. 9-13
+10. 14-21
+11. 22-34
+12. 35+
+
+### How many non-Brave/Google queries did you make in the past day?
+
+`Brave.Search.SERPOther` **[D]** **[A]**
+
+1. 1
+2. 2
+3. 3
+4. 4
+5. 5+
+
+### How many search queries did you make between 1 - 28 days ago?
+
+`Brave.Search.SERPStale` **[D]** **[A]**
+
+1. 1
+2. 2
+3. 3
+4. 4
+5. 5
+6. 6-10
+7. 11-15
+8. 16+
+
 ## NTP 
 
 ### How many new tab pages did you load in the past day? 
@@ -1072,12 +1129,6 @@ _`Brave.Search.WebDiscoveryAndAds`_ **[D]**
 0. From "New tab after inactivity" to another setting
 1. From another setting to "New tab after inactivity"
 2. Other
-
-### Do you have sponsored sites enabled on your New Tab Page?
-
-`Brave.NTP.ShowSponsoredSites` **[D]** **[A]**
-
-0. No
 
 ## Today 
 
@@ -1718,6 +1769,19 @@ _`Brave.AIChat.ContextMenu.LastUsageTime`_ **[D]**
 3. 11-20
 4. 21+
 
+### If you used Leo in the past week, how many conversations do you have in your history?
+
+`Brave.AIChat.ConversationCount` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2-10
+3. 11-20
+4. 21-30
+5. 31-40
+6. 41-50
+7. 51+
+
 ## Sidebar 
 
 ### Do you have the Sidebar setting set to "Always" or "On mouseover"?
@@ -1851,6 +1915,12 @@ _`Brave.DayZero.Variant`_ **[D]** **[A]**
 0. No
 1. Yes
 
+### Do you have sponsored ads enabled?
+
+`Brave.Ads.SponsoredEnabled` **[D]** **[A]**
+
+0. No
+
 ## Email Aliases
 
 ### If you copied an Email Alias to your clipboard in the past week, how many times did you perform the action?
@@ -1886,6 +1956,104 @@ _`Brave.DayZero.Variant`_ **[D]** **[A]**
 `Brave.Web3.DappVisited` **[D]** **[A]**
 
 1. Yes
+
+## Wallet
+
+### Did you create a new wallet, or unlock your Brave Wallet, in the past day/week/month?
+
+`Brave.Wallet.UsageDaily`, `Brave.Wallet.UsageWeekly`, `Brave.Wallet.UsageMonthly` **[D]** **[A]**
+
+1. Yes
+
+## Captcha
+
+### How many CAPTCHAs did you see in the last day?
+
+`Brave.CaptchaCount.Total` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by Google?
+
+`Brave.CaptchaCount.Google` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by CloudFlare?
+
+`Brave.CaptchaCount.Cloudflare` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by hCAPTCHA?
+
+`Brave.CaptchaCount.hCaptcha` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs did you have to manually click on in the last day?
+
+`Brave.CaptchaCount.Total.UserActivated` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by Google that you had to manually click on?
+
+`Brave.CaptchaCount.Google.UserActivated` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by CloudFlare that you had to manually click on?
+
+`Brave.CaptchaCount.Cloudflare.UserActivated` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
+
+### How many CAPTCHAs were initiated by hCAPTCHA that you had to manually click on?
+
+`Brave.CaptchaCount.hCaptcha.UserActivated` **[D]** **[A]**
+
+0. 0
+1. 1
+2. 2
+3. 3-5
+4. 6-10
+5. 11+
 
 ## Metrics Proposed/Under Development
 
