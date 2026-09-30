@@ -41,13 +41,15 @@ This is the preferred way to do it!
 ![Uplift your pull request with Jenkins](http://media.clifton.io/brave/wiki/jenkins-uplift-pr.png)
 
 ### Running locally
-If you don't want to use Jenkins, you can run the script locally. This is a great option if you want to help fix bugs with the script or add a new feature 😄 
+This is not recommended unless you want to help fix bugs with the script or add a new feature 😄 
 
 #### Getting started
 There's a script available in brave-core which helps automate the tedious task of creating all the pull requests:
 `./script/uplift.py`
 
-In order to use this, you'll need to create a GitHub personal access token
+In order to use this, you'll need to create a GitHub token. Back when the script was created (2019), we used personal access tokens. **These are not recommended anymore**. If you want to help make edits to the script, we should find a new best practice for using a token and update this wiki.
+
+For posterity, the way this wiki originally captured steps for personal access token (not recommended!) would be:
 - visit https://github.com/settings/tokens
 - click `Generate new token`
 - set the scopes (if needed). If you're not sure what to do, you can always change them later
@@ -114,7 +116,7 @@ This will show the raw responses sent back from GitHub
 
 ## Getting help
 - Hit up [@bsclifton](https://github.com/bsclifton) (`@clifton` on Slack)
-- On Slack, ask in `#brave-core` or `#continuous-integration-guest`
+- On Slack, ask in `#browser-dev` or `#devops`
 
 ### Command line help
 You can run the script with `--help` to see all the available inputs:
