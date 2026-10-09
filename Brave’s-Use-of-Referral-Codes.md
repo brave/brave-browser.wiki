@@ -5,6 +5,7 @@ Referral codes, or ref codes for short, are 6-character alphanumeric codes used 
 * On Windows and macOS, these codes are either hard-coded in the build or embedded in the binary’s filename and then extracted from the filename on first run.
 * On iOS, when a user visits a referral page and chooses to visit the App Store to install Brave, their IP address is hashed and temporarily saved with the 6 digit referral code. When the user launches Brave on iOS for the first time, the app makes a request and matches their IP address hashes to identify the referral code they used to install Brave. At this time, the IP hash entry is permanently deleted.
 * On Android, when a user visits a referral page, the website redirects to Google Play with the corresponding ref code. When a user launches Brave on Android for the first time, we retrieve the corresponding ref code from the source of installation.
+    * We are experimenting with using GBRAID for privacy-preserving referral attribution on Android. See [Brave's Use of GBRAID](#gbraid), below.
 
 Referral codes are not personally identifiable and are not unique to a user unless they are the only person who has downloaded Brave from a particular source. The codes are saved in browser state and may be included in pings for up to 90 days after install, at which point they are deleted.
 
@@ -114,3 +115,49 @@ finalized_ts | Timestamp of successful confirmation | Confirmation
 eyeshade_confirmed | Boolean (default False) indicating eyeshade transfer status | Creation / Eyeshade transfer
 eyeshade_confirmed_ts | Timestamp of successful Eyeshade transfer | Eyeshade transfer
 iptags | JSON structure containing ip derived data | Creation
+
+# GBRAID
+
+> [!IMPORTANT]  
+> This is an experimental feature limited to Android. We are watching the results of this experiment closely, for both efficacy as well as safety. Report any issues or concerns in [brave/brave-browser](https://github.com/brave/brave-browser).
+
+## What is a GBRAID?
+
+[GBRAID](https://support.google.com/google-ads/answer/16297842?hl=en) (Google Browser-based Remarketing Anonymous Identifier) is a URL parameter introduced by Google to help measure ad performance in a privacy-preserving way, which has been confirmed [by Brave's research](https://github.com/brave/brave-browser/issues/47387).
+
+Unlike traditional click IDs (e.g. GCLID) GBRAID uses aggregated rather than user-level tracking, meaning it respects user privacy choices while still giving advertisers a signal for measuring campaign performance.
+
+## Why does Brave use GBRAID?
+
+Brave uses GBRAID to measure and improve the performance of Brave Browser advertising campaigns, including combating fraud. The high-level flow is as follows:
+
+1. Google Ads delivers an ad about Brave Browser to a user.  
+2. The user taps the ad and is redirected to the Brave Browser app Google Play listing and installs the app.  
+3. On the first opening of Brave Browser, the app calls the [Google Play Install Referrer API](https://developer.android.com/google/play/installreferrer) to retrieve privacy-preserving GBRAID.  
+4. At some time after the app has been installed, the user performs a pre-defined conversion event. e.g. opens the Brave Browser app for a second time.  
+5. Brave Browser reports to Brave's [usage service](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) that a conversion has occurred. This includes the GBRAID value and basic platform information, but **no further detail about user behavior**.  
+6. Brave servers relay that information to Google Ads' [App Conversion Tracking and Remarketing API](https://developers.google.com/app-conversion-tracking/api/privacy-compliant-guide), while ensuring that information is fully de-identified.  
+7. Google Ads uses aggregate information to optimize Brave's ad campaign.
+
+Once the conversion event has been reported, the GBRAID value is deleted from the local installation.
+
+## Can I opt out?
+
+Yes. To disable GBRAID reporting, go to Settings \> "Brave Shields & privacy" and disable "Automatically send daily usage ping to Brave". 
+
+This setting will disable ordinary daily usage pings as well as GBRAID reporting. Disabling daily usage pings irreversibly deletes the GBRAID value from the device. Therefore, GBRAID reporting will be disabled even if daily usage pings are re-enabled.
+
+## What data is sent with the GBRAID?
+
+* GBRAID value, itself. This is a non-identifying advertising campaign identifier.  
+* The Brave Browser application version e.g. 1.95.102  
+* The OS Version (major and minor) e.g. 14.0  
+* The OS SDK Version e.g. 1.75.0
+
+That's all. We use a blank or fixed value for other fields specified in Google APIs, including `gclid` variants.
+
+### How is this data processed server-side?
+
+The server relays the above information to Google Ads' [App Conversion Tracking and Remarketing API](https://developers.google.com/app-conversion-tracking/api/privacy-compliant-guide), along with Brave's Google Ads' credentials. No other information about the client is included.
+
+We do not record or retain any of this data.
