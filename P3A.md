@@ -595,6 +595,26 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 4. 81-95%
 5. 96-100%
 
+## Image metadata
+
+### How many downloaded images contained the Facebook tracking metadata and we stripped?
+`Brave.Shields.DownloadFBMDStripped` **[D]**
+
+1. 1-5
+2. 6-10
+3. 11-20
+4. 21-30
+5. 31+
+
+### How many uploaded images contained the Facebook tracking metadata and we stripped?
+`Brave.Shields.UploadFBMDStripped` **[D]**
+
+1. 1-5
+2. 6-10
+3. 11-20
+4. 21-30
+5. 31+
+
 ## Rewards 
 
 ### How much BAT, excluding grants, is in your wallet?
