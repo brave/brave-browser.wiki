@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. First follow the [macOS Development Environment](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment) prerequisites. (With one exception: iOS requires Xcode 26.0 and iOS Simulator 26.0)
+1. First follow the [macOS Development Environment](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment) prerequisites. (With one exception: iOS requires Xcode 27.2 and iOS Simulator 27.2)
 
 2. If you haven't already cloned brave-core, please follow the instructions in [brave-browser's README](https://github.com/brave/brave-browser/blob/master/README.md) to do so. Note: After cloning and running `pnpm run init --target_os=ios` you may need to have `depot_tools` in your PATH (e.g. `$ export PATH="$PATH:/path/to/src/brave/vendor/depot_tools"`)
 
