@@ -138,6 +138,7 @@ _to install the DRM specific components like [widevine_cdm_component_installer](
     * [hardwareConcurrency](https://github.com/brave/brave-browser/issues/10808)
     * [deviceMemory](https://github.com/brave/brave-browser/issues/12348)
 - The list of hostnames with pinned CA certificates is replaced with a [Brave-specific one](https://github.com/brave/brave-core/blob/master/chromium_src/net/tools/transport_security_state_generator/input_file_parsers.cc).
+    - Certificate pinning is [enabled for iOS](https://github.com/brave/brave-core/blob/master/build/args/ios_defaults.gni). Due to iOS constraints, certificate pinning applies only to connections internal to the browser; not pages visited by the user (i.e. WebView).
 - [Restore gesture requirement for async clipboard write access](https://github.com/brave/brave-browser/issues/16890)
 - [Dangerous download warnings are always shown when Safe Browsing is OFF](https://github.com/brave/brave-browser/issues/28079), but [a flag to disable the warnings](https://github.com/brave/brave-core/pull/18877) is available for advanced users.
 - [Functionality from the Chromium side panel has been merged into the Brave Sidebar](https://github.com/brave/brave-core/pull/13769).
