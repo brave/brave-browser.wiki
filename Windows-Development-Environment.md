@@ -24,7 +24,7 @@ After installing Git, configure it according to the ["Get the Code" section](htt
 
 ## Node.js
 
-Install Node.js v24+ from https://nodejs.org/.
+Install Node.js v26 from https://nodejs.org/.
 
 ## PNPM
 
