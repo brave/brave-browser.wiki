@@ -133,13 +133,14 @@ Brave uses GBRAID to measure and improve the performance of Brave Browser advert
 
 1. Google Ads delivers an ad about Brave Browser to a user.  
 2. The user taps the ad and is redirected to the Brave Browser app Google Play listing and installs the app.  
-3. On the first opening of Brave Browser, the app calls the [Google Play Install Referrer API](https://developer.android.com/google/play/installreferrer) to retrieve privacy-preserving GBRAID.  
-4. At some time after the app has been installed, the user performs a pre-defined conversion event. e.g. opens the Brave Browser app for a second time.  
-5. Brave Browser reports to Brave's [usage service](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) that a conversion has occurred. This includes the GBRAID value and basic platform information, but **no further detail about user behavior**.  
-6. Brave servers relay that information to Google Ads' [App Conversion Tracking and Remarketing API](https://developers.google.com/app-conversion-tracking/api/privacy-compliant-guide), while ensuring that information is fully de-identified.  
-7. Google Ads uses aggregate information to optimize Brave's ad campaign.
+3. On the first opening of Brave Browser, the app calls the [Google Play Install Referrer API](https://developer.android.com/google/play/installreferrer) to retrieve privacy-preserving GBRAID.
+4. Brave Browser reports to Brave's [usage service](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) that an install has occurred. This does not include any detail about user behavior. (Details [below](#gbraid-data))
+5. At some time after the app has been installed, the user performs a pre-defined conversion event. e.g. opens the Brave Browser app for a second time.  
+6. Brave Browser reports to Brave's [usage service](https://github.com/brave/brave-browser/wiki/Brave%E2%80%99s-Capture-of-Usage-Data) that a conversion has occurred. This does not include any detail about user behavior. (Details [below](#gbraid-data))
+7. Brave servers relay that information to Google Ads' [App Conversion Tracking and Remarketing API](https://developers.google.com/app-conversion-tracking/api/privacy-compliant-guide), while ensuring that information is fully de-identified.  
+8. Google Ads uses aggregate information to optimize Brave's ad campaign.
 
-Once the conversion event has been reported, the GBRAID value is deleted from the local installation.
+Once the conversion event has been reported, the GBRAID value and installation timestamp are deleted from the local installation.
 
 ## Can I opt out?
 
@@ -147,12 +148,14 @@ Yes. To disable GBRAID reporting, go to Settings \> "Brave Shields & privacy" an
 
 This setting will disable ordinary daily usage pings as well as GBRAID reporting. Disabling daily usage pings irreversibly deletes the GBRAID value from the device. Therefore, GBRAID reporting will be disabled even if daily usage pings are re-enabled.
 
-## What data is sent with the GBRAID?
+<a name="gbraid-data"></a>
+## What data is sent with the GBRAID? 
 
 * GBRAID value, itself. This is a non-identifying advertising campaign identifier.  
 * The Brave Browser application version e.g. 1.95.102  
 * The OS Version (major and minor) e.g. 14.0  
 * The OS SDK Version e.g. 1.75.0
+* A timestamp of when Brave Browser was installed.
 
 That's all. We use a blank or fixed value for other fields specified in Google APIs, including `gclid` variants.
 
