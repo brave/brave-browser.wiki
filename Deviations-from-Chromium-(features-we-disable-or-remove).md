@@ -53,6 +53,7 @@ After the gclient sync runs and fetches all the code (including `brave-core`), t
 - [Remove dl.google.com repository from Linux packages](https://github.com/brave/brave-core/pull/1078)
 - [Disable metrics reporting](https://github.com/brave/brave-core/pull/2029)
 - [Disable Reporting API](https://github.com/brave/brave-browser/issues/7956). Note that the JS API for Reporting API ([ReportingObserver](https://developer.mozilla.org/en-US/docs/Web/API/ReportingObserver)) is enabled but is a no-op in Brave, see below.
+    - As of Brave 1.102, the [Reporting API can be enabled](https://github.com/brave/brave-browser/issues/17020) with brave://flag/#brave-reporting-API
 - [Disable Motion Sensors](https://github.com/brave/brave-browser/issues/4789)
 - [Disable navigator.credentials](https://github.com/brave/brave-browser/issues/13#issuecomment-376991976)
 - [Disable Android OTP integration](https://github.com/brave/brave-core/blob/master/app/brave_main_delegate.cc)
