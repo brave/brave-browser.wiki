@@ -38,3 +38,32 @@ Anybody can suggest new additions to the list by [submitting a PR](https://githu
 - Avoid changing the last element of JSON arrays to make `git blame` easier. Add to the beginning instead.
 - Keep the test entries last in the file.
 - Look for the parameters in the [Adguard list](https://github.com/AdguardTeam/AdguardFilters/tree/master/TrackParamFilter/sections) to see whether any of them are commented-out in that list due to breakage.
+
+# Copy clean link from JS (JS API permission)
+In addition to the user-initiated actions above (right-click, Share, Ctrl+C), Brave can also clean URLs that a web page itself writes to the clipboard through the JavaScript clipboard API — for example when you click a site's own "Copy link" or "Share" button. In that case the user never interacts with Brave's menus, so the cleaning happens transparently as the page copies the link.
+
+Because this lets page script trigger clipboard rewriting, it is gated behind an explicit, manually-curated safelist rather than applying everywhere. A page's URL must match an entry in the js_api permission list for its clipboard writes to be sanitized; on all other pages, JS clipboard writes are left untouched. When a page is permitted, the copied URL is cleaned using the exact same filters described in [Writing new filters](https://github.com/brave/brave-browser/wiki/Copy-clean-link/_edit#writing-new-filters) above.
+
+The feature is disabled by default and can be toggled via brave://flags/#brave-clean-link-js-api (desktop only: Windows, Linux, and macOS).
+
+## How it works
+The page writes a URL to the clipboard via the JS clipboard API (typically a site's own copy/share button).
+Brave checks whether the page's current URL matches the js_api permission list.
+If it matches, the URL is run through the normal clean-link filters before landing in the clipboard; if nothing changes, the original text is kept as-is.
+Note: cleaning is based solely on the page URL matching the permission, so a copied value that merely looks like a matching URL (e.g. a password) will also be cleaned — there is no way to distinguish the clipboard context.
+Permission list format
+Permissions live in clean-urls-permissions.json as a dictionary with a js_api array of URL patterns:
+
+
+{
+  "js_api": [
+    "*://*.youtube.com/*"
+  ]
+}
+Adding a new site
+Anybody can suggest a new site by submitting a PR that adds a pattern to the js_api list, following the same workflow as the filters.
+
+Only add a site whose own copy/share buttons produce URLs that the clean-link filters can meaningfully clean.
+Include an example URL and the page that triggers the copy in the PR and/or commit message.
+Prefer narrowly-scoped patterns over broad ones; avoid overly generic scopes.
+The permission only enables cleaning — the actual parameters removed still come from the clean-link filter list, so make sure a matching filter exists (or add one).
