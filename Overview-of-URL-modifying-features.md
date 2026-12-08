@@ -1,6 +1,4 @@
-# Overview of URL modifying features in Brave Browsers
-
-_Updated Dec 4, 2026_
+# Overview of URL modifying features in Brave Browser
 
 There are 3 different "URL cleaning" behaviors in Brave Browser:
 
