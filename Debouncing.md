@@ -13,9 +13,9 @@ Filter List issues: https://github.com/brave/adblock-lists/issues?q=is%3Aissue+l
 
 # Security-related redirectors
 
-Some redirectors, from well-known companies like Facebook, Google, and also other security focused services like [Proofpoint's urldefense[dot]com](https://zenweb.proofpoint.com/urldefense?locale=en-US) are used to check outbound links for malicious URLs and content before letting users proceed. In addition, the extra confirmation page before leaving helps mitigate the threat of phishing attacks disguising the true origin of a landing page, e.g. `https://facebook.com/l.php?url=https://attacker.com/facebook-phishing.html`. 
+Some redirectors, from well-known companies like Facebook, Google, and also other security focused services like [Proofpoint's urldefense[dot]com](https://zenweb.proofpoint.com/urldefense?locale=en-US) are used to check outbound links for malicious URLs and content before letting users proceed. Redirectors of this nature are currently out-of-scope for Brave Browser's debouncer. (History: [issue](https://github.com/brave/brave-browser/issues/23026), [pull request](https://github.com/brave/adblock-lists/pull/862))
 
-As a result of a [Hacker One report](https://github.com/brave/brave-browser/issues/23026), we [removed](https://github.com/brave/adblock-lists/pull/862) some high-profile redirectors from our list. This kind of redirectors/bouncers are currently out-of-scope for the debouncer.
+Some redirectors implement authenticity checks to prevent being an [open redirect](https://community.owasp.org/attacks/open_redirect). This helps to mitigate the threat of phishing attacks which rely on disguising the true destination and exploiting users' trust in the redirectors' site. _Brave Browser's debouncer inherently negates these protections_, in favor of protecting users from tracking. The mere presence of of URL authenticity checks is not sufficient for a redirector to be classified as a "security-related redirector", though it can be a factor (particularly if the host is one that end users' might consider "trustworthy" by reputation).
 
 # Types of rules
 
