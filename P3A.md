@@ -445,155 +445,149 @@ _`Brave.Shields.DomainAdsSettingsAboveGlobal`_ **[D]** **[A]** **[iOS]**
 
 1. Yes
 
-### What percentage of measurements in the past week did the Canvas fingerprint input change?
-`Brave.Shields.FPInput.Canvas` **[D]** **[A]**
+### How many unique Canvas fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.Canvas.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Device Memory fingerprint input change?
-`Brave.Shields.FPInput.DeviceMemory` **[D]** **[A]**
+### How many unique Device memory fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.DeviceMemory.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Device pixel ratio fingerprint input change?
-`Brave.Shields.FPInput.DevicePixelRatio` **[D]** **[A]**
+### How many unique Device pixel ratio fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.DevicePixelRatio.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Fonts fingerprint input change?
-`Brave.Shields.FPInput.Fonts` **[D]** **[A]**
+### How many unique Fonts fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.Fonts.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Hardware concurrency fingerprint input change?
-`Brave.Shields.FPInput.HardwareConcurrency` **[D]** **[A]**
+### How many unique Hardware concurrency fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.HardwareConcurrency.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Languages fingerprint input change?
-`Brave.Shields.FPInput.Languages` **[D]** **[A]**
+### How many unique Languages fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.Languages.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Screen available size fingerprint input change?
-`Brave.Shields.FPInput.ScreenAvailSize` **[D]** **[A]**
+### How many unique Screen available size fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.ScreenAvailSize.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Screen pixel depth fingerprint input change?
-`Brave.Shields.FPInput.ScreenPixelDepth` **[D]** **[A]**
+### How many unique Screen pixel depth fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.ScreenPixelDepth.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Screen size fingerprint input change?
-`Brave.Shields.FPInput.ScreenSize` **[D]** **[A]**
+### How many unique Screen size fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.ScreenSize.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Timezone fingerprint input change?
-`Brave.Shields.FPInput.Timezone` **[D]** **[A]**
+### How many unique Timezone fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.Timezone.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the User agent fingerprint input change?
-`Brave.Shields.FPInput.UserAgent` **[D]** **[A]**
+### How many unique User agent fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.UserAgent.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the Web Audio fingerprint input change?
-`Brave.Shields.FPInput.WebAudio` **[D]** **[A]**
+### How many unique Web Audio fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.WebAudio.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the WebGL extensions fingerprint input change?
-`Brave.Shields.FPInput.WebGLExtensions` **[D]** **[A]**
+### How many unique WebGL extensions fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.WebGLExtensions.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the WebGL renderer fingerprint input change?
-`Brave.Shields.FPInput.WebGLRenderer` **[D]** **[A]**
+### How many unique WebGL renderer fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.WebGLRenderer.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
-### What percentage of measurements in the past week did the WebGL vendor fingerprint input change?
-`Brave.Shields.FPInput.WebGLVendor` **[D]** **[A]**
+### How many unique WebGL vendor fingerprint inputs were encountered in the past week?
+`Brave.Shields.FPInput.WebGLVendor.2` **[D]** **[A]**
 
-0. 0%
-1. 1-5%
-2. 6-20%
-3. 21-80%
-4. 81-95%
-5. 96-100%
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
+
+### In the past week, how many unique values were encountered when hashing the concatenation of all of the fingerprint inputs?
+`Brave.Shields.FPInput.Combined.2` **[D]** **[A]**
+
+1. 1
+2. 2-5
+3. 6-11
+4. 12-15
+5. 16+
 
 ## Image metadata
 
