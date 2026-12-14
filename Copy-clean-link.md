@@ -67,3 +67,27 @@ Only add a site whose own copy/share buttons produce URLs that the clean-link fi
 Include an example URL and the page that triggers the copy in the PR and/or commit message.
 Prefer narrowly-scoped patterns over broad ones; avoid overly generic scopes.
 The permission only enables cleaning — the actual parameters removed still come from the clean-link filter list, so make sure a matching filter exists (or add one).
+
+# Web Share API
+
+In addition to cleaning URLs that a page writes to the clipboard (see [Copy clean link from JS](#copy-clean-link-from-js-js-api-permission) above), Brave can also clean the URL a page passes to the [Web Share API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API) via `navigator.share()`. Sites often use this for their own "Share" / "Share via…" buttons, which hand a page-supplied URL straight to the OS share sheet — the same kind of attribution-parameter exfiltration surface as a JS clipboard write.
+
+Because the surface is the same, Web Share reuses the **exact same** clean-link JS policy as clipboard cleaning:
+
+- Same feature flag: `brave://flags/#brave-clean-link-js-api` (disabled by default; desktop only: Windows, Linux, and macOS)
+- Same `js_api` permission list in `clean-urls-permissions.json`
+- Same clean-link filters described in [Writing new filters](#writing-new-filters)
+
+If the page is not on the permission list, or the flag is off, the shared URL is left untouched.
+
+## How it works
+
+The page calls `navigator.share({ url: ... })` (typically a site's own share button). Brave checks whether the page's current URL matches the `js_api` permission list. If it matches, the shared URL is run through the normal clean-link filters **before** it is forwarded to the OS share sheet; if nothing changes, the original URL is kept as-is.
+
+Cleaning is applied once at the start of the share operation so both the direct share path and the Safe Browsing–deferred path receive the sanitized URL. Upstream still validates the page-supplied URL; only the value handed to the platform share sheet is replaced.
+
+Adding a site for Web Share uses the same `js_api` permission list and workflow as clipboard cleaning — there is no separate Web Share allowlist. Prefer narrowly scoped patterns, include an example shared URL and the page that triggers `navigator.share()` in the PR, and ensure a matching clean-link filter exists (or add one).
+
+### Example
+
+On a permitted site such as `x.com`, choosing **Share post via…** and then **Copy** from the native share sheet should yield a URL without tracking parameters such as `a`, `s`, and `t`.
