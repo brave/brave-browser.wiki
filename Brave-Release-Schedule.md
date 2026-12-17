@@ -28,8 +28,8 @@ Information about channel differences available in the [Release Channel Descript
 
 | **Channel**     | Release |  Beta  | Nightly |
 | --------------- | ------- | ------ | ------- |
-| **Milestone**   | 1.101.x  | 1.102.x    | 1.103.x |
-| **Branch name** | 1.101.x | 1.102.x    | master |
+| **Milestone**   | 1.102.x  | 1.103.x    | 1.104.x |
+| **Branch name** | 1.102.x | 1.103.x    | master |
 
 Note: These versions represent which channel our CI builds things on. It may not reflect exactly the version on release channel for example. This would happen if for example Release above said `0.58.x` and it was in RC but on our website we still offered `0.57.x`.
 
